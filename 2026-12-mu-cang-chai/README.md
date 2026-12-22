@@ -4,7 +4,7 @@
 
 | File | Nội dung |
 | --- | --- |
-| `index.html` | Trang kế hoạch: lịch trình, bản đồ lộ trình từng ngày, hoa nở, thời tiết, xe, chi phí, danh sách việc cần làm. Có nút chuyển giữa hai phương án đi (sáng thứ Sáu hoặc đêm thứ Năm); lịch trình, xe, bản đồ và chi phí đổi theo |
+| `index.html` | Trang kế hoạch: lịch trình, bản đồ lộ trình từng ngày, hoa nở, thời tiết, xe, chi phí, danh sách việc cần làm. Có nút chuyển giữa ba phương án đi (đêm thứ Năm, sáng sớm thứ Sáu, 9h sáng thứ Sáu); lịch trình, xe, bản đồ và chi phí đổi theo |
 | `map-data.json` | Dữ liệu bản đồ cho trang: đường, sông, địa danh (OpenStreetMap) và tuyến từng chặng (OSRM) |
 | `README.md` | Bản chữ của kế hoạch (file này) |
 
@@ -12,9 +12,10 @@ Bản đồ trong `index.html` tải `map-data.json` nên cần mở qua web ser
 
 ## Tóm tắt
 
-Có hai phương án đi; chiều về giống nhau: limousine 13h hoặc xe giường nằm 15h Chủ nhật 27/12, bắt xe ở Ngã Ba Kim.
+Có ba phương án đi; chiều về giống nhau: limousine 13h hoặc xe giường nằm 15h Chủ nhật 27/12, bắt xe ở Ngã Ba Kim.
 
 - **Đi sáng thứ Sáu 25/12:** limousine 5h sáng, xuống Ngã Ba Kim khoảng 10h30, rồi xe ôm 4 km lên homestay.
+- **Đi muộn thứ Sáu 25/12:** giường nằm Thế Anh 9h sáng từ bến Mỹ Đình (ô số 30), xuống Ngã Ba Kim khoảng 13h30–14h, lên homestay là nhận phòng luôn. Không phải dậy sớm và rẻ nhất, đổi lại chiều ngày đầu chỉ kịp ngắm hoa quanh bản.
 - **Đi đêm thứ Năm 24/12:** giường nằm Hưng Thành – Hà Trang 19h30 từ bến Mỹ Đình, xuống Ngã Ba Kim khoảng 2h–3h sáng, nghỉ ở văn phòng nhà xe tới sáng, 7h30 lên homestay. Có thêm trọn buổi sáng thứ Sáu và rẻ hơn khoảng 300–400 nghìn, đổi lại ngủ trên xe và phải chờ tới 14h nhận phòng (xem lịch ngày đầu ở phần Lịch trình).
 - **Hoa:** khu La Pán Tẩn quanh homestay đang nở đều và đẹp (bài ngày 21/12). Garrya chưa nở hết.
 - **Thời tiết:** 25/12 có thể mưa phùn, 26/12 sáng sương mù, sáng 27/12 trời quang nhưng chỉ khoảng 2°C.
@@ -32,7 +33,7 @@ Có hai phương án đi; chiều về giống nhau: limousine 13h hoặc xe gi�
 
 ## Xe từ Hà Nội
 
-Đi sáng thì limousine 5h là lựa chọn hợp nhất: qua đèo Khau Phạ lúc trời sáng, tới nơi trước giờ ăn trưa. Đi đêm thì chọn Hưng Thành – Hà Trang 19h30, vì nhà xe có văn phòng ở Ngã Ba Kim cho khách nghỉ miễn phí tới sáng. Giờ tới Ngã Ba Kim là ước tính; mọi xe đều chạy qua Ngã Ba Kim trên quốc lộ 32.
+Đi sáng thì limousine 5h là lựa chọn hợp nhất: qua đèo Khau Phạ lúc trời sáng, tới nơi trước giờ ăn trưa. Đi đêm thì chọn Hưng Thành – Hà Trang 19h30, vì nhà xe có văn phòng ở Ngã Ba Kim cho khách nghỉ miễn phí tới sáng. Đi muộn thì chọn giường nằm Thế Anh 9h, tới vừa giờ nhận phòng. Giờ tới Ngã Ba Kim là ước tính; mọi xe đều chạy qua Ngã Ba Kim trên quốc lộ 32.
 
 ### Chiều đi, sáng thứ Sáu 25/12
 
@@ -40,7 +41,17 @@ Có hai phương án đi; chiều về giống nhau: limousine 13h hoặc xe gi�
 | --- | --- | --- | --- | --- |
 | Limousine Mù Cang Chải, 032 996 1420 | 5h00 (Giải Phóng, GO! Thăng Long, Nội Bài 6h00) | 10h00–10h30 | 650.000đ | Khuyên dùng |
 | An Bình Limousine, 0988 050 310 | 5h30 | 10h30–11h00 | 650.000–700.000đ | Bài 23/11 gọi là "Bình An", ghi 5h00, 700.000đ, đón ở Bách Khoa, Rạp xiếc TW, Big C, Nội Bài; hỏi lại khi gọi |
-| Giường nằm Thế Anh (Mỹ Đình, ô 30), 1900 5268 | 9h00 hoặc 10h00 | 14h00–15h00 | 250.000–350.000đ | Rẻ, tới gần đúng giờ nhận phòng |
+
+### Chiều đi muộn, thứ Sáu 25/12
+
+| Nhà xe | Giờ rời Hà Nội | Tới Ngã Ba Kim (ước tính) | Giá/người/chiều | Ghi chú |
+| --- | --- | --- | --- | --- |
+| Giường nằm Thế Anh (Mỹ Đình, ô số 30), 1900 5268 | 9h00, có chuyến 10h00 | 13h30–14h (qua điểm dù lượn khoảng 13h00) | 250.000–350.000đ | Khuyên dùng. Tới vừa giờ nhận phòng, không phải dậy sớm |
+| Giường nằm Thảo Nguyên, 0972 226 565 / 0942 226 565 | 10h00, Mỹ Đình | 14h30–15h (qua điểm dù lượn khoảng 14h00) | 300.000–400.000đ | |
+| Giường nằm Việt Phương, 0988 060 271 / 0974 185 649 | 14h00, Mỹ Đình, chạy cao tốc | khoảng 18h30, trời đã tối | 280.000đ | Chỉ nên đi nếu chủ nhà ra đón; đừng tự đi xe ôm lên dốc lúc tối |
+| Xe ghép Đức Thọ 0383 088 088, Huy Anh 0962 191 531 | tuỳ, đón tận nơi | tuỳ giờ đi | 600.000–800.000đ | Hỏi có chở thẳng lên homestay không |
+
+Điểm dù lượn cách Ngã Ba Kim khoảng 15 km đường đèo, nên giờ tới Ngã Ba Kim lấy giờ qua điểm dù lượn trong bảng nhà xe cộng khoảng 30 phút.
 
 ### Chiều đi, tối thứ Năm 24/12
 
@@ -100,7 +111,17 @@ Ngày đầu và ngày cuối ngắm hoa quanh homestay; ngày giữa đi vòng 
 8. 16h45 lên Đồi Mâm Xôi ngắm hoàng hôn nếu trời không quá nhiều mây, về trước 17h30.
 9. Tối ăn cơm nhà, ngủ sớm.
 
-Thứ Bảy và Chủ nhật giống nhau ở cả hai phương án.
+### Thứ Sáu 25/12 (phương án đi muộn)
+
+1. 8h30 có mặt ở bến Mỹ Đình, ô số 30. Ăn sáng trước; xe Thế Anh chạy 9h00. Mang đồ ăn nhẹ và nước cho đường dài.
+2. Khoảng 13h qua đèo Khau Phạ.
+3. 13h30–14h xuống Ngã Ba Kim.
+4. 14h chủ nhà đón hoặc xe ôm lên homestay (4 km), nhận phòng luôn.
+5. 15h00–16h30 khu hoa La Pán Tẩn quanh bản, đi khu gần.
+6. 16h45 ngắm hoàng hôn ở Đồi Mâm Xôi hoặc ngay ở homestay, về trước 17h30.
+7. Tối ăn cơm nhà.
+
+Thứ Bảy và Chủ nhật giống nhau ở cả ba phương án. Đi muộn thì sáng Chủ nhật nên dành trọn cho khu hoa La Pán Tẩn.
 
 ### Thứ Bảy 26/12: vòng thị trấn
 
@@ -131,7 +152,7 @@ Muốn ở trọn Chủ nhật: gửi đồ ở homestay, chiều đi dù lượ
 | Ngày | Tuyến | Khoảng cách |
 | --- | --- | --- |
 | Thứ Sáu 25/12, đi sáng | Hà Nội (GO! Thăng Long) → Nội Bài → Ngã Ba Kim → homestay → Đồi Mâm Xôi → homestay | khoảng 303 km |
-| Đêm 24 → thứ Sáu 25/12, đi đêm | Bến xe Mỹ Đình → cầu Thăng Long → cao tốc → Ngã Ba Kim → homestay → Đồi Mâm Xôi → homestay | khoảng 291 km |
+| Đêm 24 → thứ Sáu 25/12, đi đêm; hoặc thứ Sáu 25/12, đi muộn | Bến xe Mỹ Đình → cầu Thăng Long → cao tốc → Ngã Ba Kim → homestay → Đồi Mâm Xôi → homestay | khoảng 291 km |
 | Thứ Bảy 26/12 | Homestay → thị trấn (nhà hàng Thùy Linh) → Dế Xu Phình → homestay | khoảng 46 km |
 | Chủ nhật 27/12 | Homestay → Đồi Mâm Xôi → homestay → Ngã Ba Kim → Nội Bài → Hà Nội | khoảng 304 km |
 
@@ -188,17 +209,17 @@ Nguồn: [Open-Meteo](https://open-meteo.com/) tại đúng toạ độ homestay
 
 ## Chi phí dự kiến
 
-Ngoài tiền phòng đã đặt, đi một mình cần khoảng 2,75–3,55 triệu nếu đi sáng 25/12 bằng limousine, hoặc 2,4–3,25 triệu nếu đi đêm 24/12 bằng giường nằm. Chiều về tính limousine 13h cho cả hai; tự thuê một xe máy, không chia với ai.
+Ngoài tiền phòng đã đặt, đi một mình cần khoảng 2,4–3,25 triệu nếu đi đêm 24/12, 2,75–3,55 triệu nếu đi sáng sớm 25/12 bằng limousine, hoặc 2,35–3,2 triệu nếu đi muộn 9h sáng 25/12. Chiều về tính limousine 13h cho cả ba; tự thuê một xe máy, không chia với ai.
 
-| Khoản (đ) | Đi sáng 25, limousine | Đi đêm 24, giường nằm |
-| --- | --- | --- |
-| Xe chiều đi | 650.000–700.000 | 250.000–350.000 |
-| Xe về, limousine 13h | 650.000–700.000 | 650.000–700.000 |
-| Xe ôm Ngã Ba Kim – homestay, 2 lượt | 200.000–400.000 | 200.000–400.000 |
-| Xe máy 2 ngày và xăng | 400.000–600.000 | 400.000–600.000 |
-| Vé vườn hoa, điểm tham quan, gửi xe | 150.000–250.000 | 150.000–250.000 |
-| Ăn uống 2,5 ngày | 700.000–900.000 | 750.000–950.000 |
-| **Tổng** | **2.750.000–3.550.000** | **2.400.000–3.250.000** |
+| Khoản (đ) | Đi đêm 24, giường nằm | Đi sáng 25, limousine | Đi muộn 25, giường nằm |
+| --- | --- | --- | --- |
+| Xe chiều đi | 250.000–350.000 | 650.000–700.000 | 250.000–350.000 |
+| Xe về, limousine 13h | 650.000–700.000 | 650.000–700.000 | 650.000–700.000 |
+| Xe ôm Ngã Ba Kim – homestay, 2 lượt | 200.000–400.000 | 200.000–400.000 | 200.000–400.000 |
+| Xe máy 2 ngày và xăng | 400.000–600.000 | 400.000–600.000 | 400.000–600.000 |
+| Vé vườn hoa, điểm tham quan, gửi xe | 150.000–250.000 | 150.000–250.000 | 150.000–250.000 |
+| Ăn uống 2,5 ngày | 750.000–950.000 | 700.000–900.000 | 700.000–900.000 |
+| **Tổng** | **2.400.000–3.250.000** | **2.750.000–3.550.000** | **2.350.000–3.200.000** |
 
 Đi đêm có thêm bữa sáng ở Ngã Ba Kim, chưa tính phụ thu nhận phòng sớm nếu có. Về bằng giường nằm An Bình 15h (350.000đ) thì bớt khoảng 300.000–350.000đ. Khoản thêm nếu muốn: bay dù lượn từ 2.190.000đ, vé Garrya kèm bữa trưa 1.000.000đ. Giá ăn uống theo [bài review tháng 8/2026](https://www.facebook.com/phuotluon/posts/1588666239289466/): sáng 30.000–40.000đ, trưa 80.000–100.000đ, tối khoảng 150.000đ.
 
