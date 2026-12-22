@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kế hoạch Mù Cang Chải 25–27/12</title>
+<meta name="claude:search" content="Trang kế hoạch chuyến đi Mù Cang Chải ba ngày mùa hoa tớ dày, ở homestay vùng La Pán Tẩn. Người xem đọc lịch trình từng giờ, chọn xe khách đi và về Hà Nội, xem hoa đang nở ở đâu, thời tiết, chi phí và tick danh sách việc cần làm, đồ cần mang. Có bản đồ kéo thả, phóng to như Google Maps, vẽ tuyến đường từng ngày đi và về với các điểm dừng đánh số và nút mở chỉ đường. Nền tối, tranh minh hoạ núi, biển mây, mặt trời mọc và cây hoa hồng, tiêu đề lớn, mốc giờ màu hồng, tiêu đề mục trong ô vàng. Giống một tấm poster lịch trình du lịch tự túc.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{color-scheme:dark;--bg:#0e1614;--bg2:#141f1c;--warm:#2a1a17;--ink:#f4ede4;--dim:#b9b1a6;--pink:#ff86ae;--yel:#ffd84d;--sky:#8fd3ff;--mint:#7fe0b8;--peach:#ffb27a;--line:#2b3834}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,input:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--bg2)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+
+nav.top{display:flex;align-items:center;gap:12px;background:#0a100e;border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav.top .scroll{display:flex;gap:2px;flex:1}
+nav.top .scroll a{color:var(--c);font-weight:600;text-decoration:none;padding:14px 10px;min-height:48px;display:flex;align-items:center}
+nav.top .scroll a:hover{text-decoration:underline}
+.docbtn{flex:none;border:1.5px solid var(--ink);border-radius:8px;padding:9px 14px;font-weight:600;text-decoration:none;white-space:nowrap}
+@media(min-width:900px){nav.top{position:sticky;top:0;z-index:5}}
+
+.hero{position:relative;display:flex;min-height:clamp(470px,60vh,640px);background:#0d1a21;overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .in{position:relative;width:100%;max-width:calc(1240px + 2 * max(5vw,16px));margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,16px) clamp(250px,34vw,300px)}
+h1{font-weight:800;font-size:clamp(36px,5vw,52px);line-height:1.05;margin:0 0 14px;max-width:16ch}
+.sub{font-size:clamp(17px,1.6vw,20px);font-weight:600;max-width:46ch;margin:0}
+.sub b{color:var(--yel)}
+.lb{font:600 19px "Be Vietnam Pro",sans-serif;fill:#fff6ec;paint-order:stroke;stroke:#0e1614;stroke-width:5px;stroke-linejoin:round}
+.lb.on{fill:#33303a;stroke:#f5e6db}
+
+.figs{background:var(--warm)}
+.cap{margin:0 0 12px;color:#e9d9cf;font-weight:600}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:18px 28px}
+.nums b{display:block;font-size:clamp(34px,4.4vw,52px);line-height:1.05;font-weight:800;color:var(--pink)}
+.nums span{color:#e9d9cf}
+
+h2{display:inline-block;background:var(--yel);color:#141414;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.1;padding:6px 14px;margin:0 0 16px}
+h2.t{display:block;background:none;color:var(--yel);padding:0;font-size:clamp(24px,2.6vw,30px)}
+.lead{color:var(--dim);max-width:68ch;margin:0 0 22px}
+.note{color:var(--dim);font-size:15px;margin:14px 0 0;max-width:72ch}
+.two{display:grid;gap:40px}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.two.even{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.ck{list-style:none;margin:0;padding:0;display:grid;column-gap:32px}
+@media(min-width:760px){.ck.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:11px 0;min-height:48px;cursor:pointer;border-top:1px solid var(--line)}
+.ck input{width:22px;height:22px;accent-color:var(--pink);margin:2px 0 0;flex:none;cursor:pointer}
+.ck input:checked+span{color:var(--dim);text-decoration:line-through}
+
+.days{display:grid;gap:36px}
+@media(min-width:1000px){.days{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}}
+.day h3{font-size:26px;line-height:1.1;margin:0;font-weight:800;color:var(--c)}
+.day .meta{margin:6px 0 12px;color:var(--dim)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:4px 12px;padding:13px 0;border-top:1px solid var(--line)}
+.tl time{font-weight:800;font-size:21px;color:var(--pink);line-height:1.25}
+.tl b{display:block;font-weight:600;font-size:17px;line-height:1.35}
+.tl p{margin:4px 0 0;color:var(--dim);font-size:15px}
+.tl .chip{margin-left:6px;vertical-align:2px}
+
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--cc);color:#141414;white-space:nowrap}
+.fl{list-style:none;margin:0;padding:0}
+.fl li{padding:14px 0;border-top:1px solid var(--line)}
+.fl .r{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.fl b{font-size:18px;font-weight:600}
+.fl p{margin:5px 0 0;color:var(--dim);font-size:15px}
+
+.sun{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 20px}
+.sun b{display:block;font-size:clamp(32px,3.6vw,44px);font-weight:800;line-height:1.05;color:var(--peach)}
+.sun span{color:var(--dim)}
+.wx{list-style:none;margin:0;padding:0}
+.wx li{display:grid;grid-template-columns:5.8em minmax(0,1fr);gap:4px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.wx .d{font-weight:600}
+.track{position:relative;height:34px;background:#1d2a27;border-radius:6px}
+.bar{position:absolute;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,var(--sky),var(--peach));display:flex;justify-content:space-between;align-items:center;padding:0 7px;font-weight:800;font-size:14px;color:#10161a;white-space:nowrap}
+.wx p{grid-column:2;margin:0;color:var(--dim);font-size:15px}
+.axis{display:grid;grid-template-columns:5.8em minmax(0,1fr);gap:12px;color:var(--dim);font-size:13px;padding-top:6px}
+.axis div{display:flex;justify-content:space-between}
+
+.bus{list-style:none;margin:0;padding:0}
+.bus li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:4px 12px;padding:15px 0;border-top:1px solid var(--line)}
+.bus time{font-weight:800;font-size:24px;line-height:1.2;color:var(--pink)}
+.bus .n{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.bus b{font-size:18px;font-weight:600}
+.bus p{margin:4px 0 0;color:var(--dim);font-size:15px}
+.bus p.pr{color:var(--ink);font-weight:600;font-size:16px}
+.bus a{color:var(--sky);font-weight:600}
+
+.route{list-style:none;margin:6px 0 28px;padding:0;display:grid}
+.route li{position:relative;padding:0 0 22px 30px;border-left:3px solid var(--pink)}
+.route li:last-child{border-color:transparent}
+.route li::before{content:"";position:absolute;left:-10px;top:3px;width:17px;height:17px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 4px var(--bg)}
+.route li.end::before{background:var(--yel)}
+.route time{display:block;color:var(--pink);font-weight:800;font-size:15px}
+.route b{display:block;font-weight:800;font-size:20px;line-height:1.2}
+.route span{color:var(--dim);font-size:15px}
+@media(min-width:820px){.route{grid-template-columns:repeat(5,minmax(0,1fr))}.route li{padding:30px 14px 0 0;border-left:0;border-top:3px solid var(--pink)}.route li::before{left:0;top:-10px}}
+
+.opts{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.opt{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.opt h3{margin:0;font-size:19px;font-weight:600}
+.opt .p{font-size:30px;font-weight:800;line-height:1.15;color:var(--pink);margin:6px 0}
+.opt p{margin:0;color:var(--dim);font-size:15px}
+ul.plain{margin:0;padding-left:20px}
+ul.plain li{margin:0 0 10px}
+ul.plain li::marker{color:var(--pink)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.links a{border:1.5px solid var(--sky);color:var(--sky);border-radius:8px;padding:10px 14px;font-weight:600;text-decoration:none;min-height:44px}
+
+.tot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 18px}
+.tot b{display:block;font-size:clamp(30px,3.6vw,44px);font-weight:800;line-height:1.05;color:var(--pink)}
+.tot span{color:var(--dim)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:600;font-size:14px}
+td+td,th+th{white-space:nowrap}
+tr.sum td{font-weight:800;color:var(--yel);border-bottom:0}
+
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:8px 0;border-top:1px solid var(--line)}
+.src a{color:var(--sky)}
+footer{color:var(--dim);font-size:15px}
+
+.mapbox{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#ece8df}
+.mtabs{display:flex;gap:8px;padding:10px;background:#0a100e;overflow-x:auto}
+.mtabs button{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid #3a4743;background:transparent;color:var(--ink);font:600 15px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.mtabs button[aria-pressed=true]{background:var(--ink);color:#141414;border-color:var(--ink)}
+.mtabs button:focus-visible,#mside button:focus-visible,.gm:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.mtabs i{width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px #fff}
+.mgrid{display:grid}
+@media(min-width:900px){.mgrid{grid-template-columns:minmax(0,1fr) 360px}}
+#map{height:clamp(380px,62vh,620px);background:#ece8df;font-family:"Be Vietnam Pro",system-ui,sans-serif}
+#map .msg{display:grid;place-items:center;height:100%;color:#3c4043;font-weight:600;padding:20px;text-align:center}
+#mside{background:#fff;color:#202124;padding:18px 18px 22px}
+@media(min-width:900px){#mside{max-height:clamp(380px,62vh,620px);overflow:auto}}
+#mside h3{margin:0;font-size:20px;line-height:1.2;font-weight:800}
+#mside .sum{color:#5f6368;margin:4px 0 12px;font-size:15px}
+#mside .stops{list-style:none;margin:0;padding:0}
+#mside button.s{all:unset;box-sizing:border-box;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;width:100%;padding:7px 6px;border-radius:8px;cursor:pointer}
+#mside button.s:hover{background:#f1f3f4}
+#mside .no{width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center;box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(0,0,0,.15)}
+#mside time{font-weight:800;font-size:15px;color:#202124}
+#mside b{display:block;font-weight:600;font-size:16px;line-height:1.3}
+#mside p{margin:2px 0 0;color:#5f6368;font-size:14px;line-height:1.45}
+#mside li.leg{margin-left:19px;border-left:3px dotted var(--c);padding:4px 0 4px 22px;color:#5f6368;font-size:14px}
+#mside .day{all:unset;box-sizing:border-box;display:block;width:100%;padding:12px;border-radius:10px;border:1px solid #dadce0;margin:0 0 10px;cursor:pointer}
+#mside .day:hover{background:#f1f3f4}
+#mside .day b{display:flex;align-items:center;gap:8px}
+#mside .day i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.mbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.gm{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;background:#1a73e8;color:#fff;font:600 15px "Be Vietnam Pro",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.gm.o{background:#fff;color:#1a73e8;border:1.5px solid #dadce0}
+.pin{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;font:800 12px/24px "Be Vietnam Pro",sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45);white-space:nowrap}
+.pin.w{width:auto;min-width:28px;padding:0 6px;border-radius:14px}
+.pin.dot{width:16px;height:16px}
+.via{position:absolute;transform:translate(-50%,-50%);width:12px;height:12px;border-radius:50%;background:#fff;border:2.5px solid #5f6368}
+#map.z-lo .leaflet-tooltip.st,#map.z-lo .leaflet-tooltip.vt{display:none}
+#map .leaflet-popup-content{font:14px/1.45 "Be Vietnam Pro",sans-serif;color:#202124}
+#map .leaflet-popup-content hr{border:0;border-top:1px solid #e0e0e0;margin:6px 0}
+.pl{position:absolute;transform:translate(-50%,-50%);font:600 12px "Be Vietnam Pro",sans-serif;color:#4d5156;white-space:nowrap;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;pointer-events:none}
+.pl.city{font-size:15px;font-weight:800;color:#202124}
+.pl.town{font-size:13px;color:#3c4043}
+.pl.peak{color:#6b5a3e}
+.leaflet-tooltip.tag{font:700 13px "Be Vietnam Pro",sans-serif;color:#202124;padding:3px 8px;border-radius:6px}
+@media(max-width:600px){table{font-size:13px}}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Các mục">
+  <div class="scroll">
+    <a href="#lam-ngay" style="--c:var(--yel)">Làm ngay</a>
+    <a href="#lich-trinh" style="--c:var(--pink)">Lịch trình</a>
+    <a href="#ban-do" style="--c:var(--sky)">Bản đồ</a>
+    <a href="#hoa" style="--c:var(--peach)">Hoa nở</a>
+    <a href="#thoi-tiet" style="--c:var(--sky)">Thời tiết</a>
+    <a href="#xe" style="--c:var(--mint)">Xe đi về</a>
+    <a href="#len-homestay" style="--c:var(--yel)">Lên homestay</a>
+    <a href="#chi-phi" style="--c:var(--pink)">Chi phí</a>
+    <a href="#do-mang" style="--c:var(--peach)">Đồ mang</a>
+    <a href="#nguon" style="--c:var(--sky)">Nguồn</a>
+  </div>
+  <a class="docbtn" href="https://claude.ai/artifact/8k1XbxqB1tpuMwxNt1CnpD">Bản tài liệu</a>
+</nav>
+
+<header class="hero">
+  <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#0d1a21"/><stop offset=".42" stop-color="#23404a"/><stop offset=".6" stop-color="#93705f"/><stop offset=".74" stop-color="#ec9b78"/><stop offset=".88" stop-color="#f8d19b"/>
+      </linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#ffe7b0" stop-opacity=".8"/><stop offset="1" stop-color="#ffe7b0" stop-opacity="0"/></radialGradient>
+      <g id="tree">
+        <ellipse cx="8" cy="2" rx="46" ry="6" fill="#08100c" opacity=".55"/>
+        <path d="M-6 0C-4-22-7-42-2-60h6c-1 18 3 38 6 60z" fill="#3b2521"/>
+        <path d="M-1-38c-12-10-22-18-34-28M2-46c12-10 24-18 36-24" stroke="#3b2521" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <g fill="#b9456f"><circle cx="-34" cy="-66" r="22"/><circle cx="-4" cy="-78" r="27"/><circle cx="28" cy="-68" r="22"/><circle cx="-16" cy="-54" r="18"/><circle cx="12" cy="-52" r="18"/></g>
+        <g fill="#f07aa3"><circle cx="-30" cy="-72" r="20"/><circle cx="0" cy="-84" r="25"/><circle cx="31" cy="-74" r="19"/><circle cx="-12" cy="-62" r="17"/><circle cx="15" cy="-60" r="16"/><circle cx="-44" cy="-80" r="12"/><circle cx="42" cy="-86" r="11"/></g>
+        <g fill="#ffc3d6"><circle cx="10" cy="-98" r="9"/><circle cx="38" cy="-86" r="7"/><circle cx="-22" cy="-86" r="7"/><circle cx="22" cy="-74" r="6"/></g>
+      </g>
+    </defs>
+    <rect width="1440" height="600" fill="url(#sky)"/>
+    <g fill="#fff" opacity=".7">
+      <circle cx="980" cy="40" r="1.6"/><circle cx="1060" cy="92" r="1.2"/><circle cx="1150" cy="30" r="1.8"/><circle cx="1230" cy="120" r="1.2"/><circle cx="1310" cy="58" r="1.6"/><circle cx="1400" cy="140" r="1.2"/><circle cx="900" cy="130" r="1.2"/><circle cx="1360" cy="210" r="1"/><circle cx="1110" cy="180" r="1"/><circle cx="820" cy="70" r="1.4"/><circle cx="700" cy="150" r="1"/><circle cx="1260" cy="250" r="1"/>
+    </g>
+    <circle cx="790" cy="392" r="190" fill="url(#glow)"/>
+    <circle cx="790" cy="392" r="30" fill="#fff1cf"/>
+    <path d="M0 380C80 352 150 330 230 342C300 352 350 312 430 300C510 290 560 330 620 352C680 372 730 400 790 404C850 402 900 370 960 340C1030 306 1090 300 1160 322C1230 344 1300 320 1360 312C1400 308 1430 318 1440 322V600H0Z" fill="#b88475"/>
+    <path d="M0 430C90 410 160 400 240 412C320 424 380 396 460 392C540 388 600 420 660 432C720 444 780 438 840 428C920 414 980 404 1060 414C1140 424 1200 400 1280 396C1360 392 1410 408 1440 414V600H0Z" fill="#687478"/>
+    <path d="M0 452C60 444 110 448 170 442C240 436 290 446 360 440C430 434 480 444 560 438C640 432 700 446 780 440C860 434 920 444 1000 438C1080 432 1140 444 1220 438C1300 432 1380 442 1440 438V600H0Z" fill="#f5e6db" opacity=".95"/>
+    <path d="M0 452C60 444 110 448 170 442C240 436 290 446 360 440C430 434 480 444 560 438C640 432 700 446 780 440C860 434 920 444 1000 438C1080 432 1140 444 1220 438C1300 432 1380 442 1440 438" fill="none" stroke="#fffaf4" stroke-width="3"/>
+    <path d="M0 470C60 452 140 440 230 446C320 452 380 466 460 470C540 474 610 480 700 496V600H0Z" fill="#36553f"/>
+    <g fill="none" stroke="#4f7352" stroke-width="2.5" opacity=".9">
+      <path d="M10 482C110 462 250 458 380 478"/><path d="M20 498C150 478 300 474 470 492"/><path d="M30 514C170 494 330 490 560 508"/>
+    </g>
+    <path d="M960 600V520C990 470 1060 440 1140 438C1220 436 1300 462 1340 500L1360 600Z" fill="#3c5d43"/>
+    <path d="M960 600V520C990 470 1060 440 1120 438C1080 470 1050 530 1040 600Z" fill="#2c4733"/>
+    <g fill="none" stroke="#5a7d55" stroke-width="2.5">
+      <path d="M1000 500C1040 466 1100 452 1150 452C1210 452 1270 470 1310 500"/><path d="M990 520C1040 484 1100 470 1150 470C1215 470 1280 490 1320 520"/><path d="M985 542C1040 506 1100 490 1150 490C1220 490 1290 512 1330 545"/>
+    </g>
+    <path d="M1150 438C1220 436 1300 462 1340 500" fill="none" stroke="#7aa070" stroke-width="3"/>
+    <path d="M0 520C100 506 220 500 330 510C430 520 520 498 600 478C640 468 700 464 740 470C790 478 820 500 900 506C1000 514 1100 516 1200 522C1300 528 1380 518 1440 512V600H0Z" fill="#15241c"/>
+    <path d="M0 520C100 506 220 500 330 510C430 520 520 498 600 478C640 468 700 464 740 470C790 478 820 500 900 506C1000 514 1100 516 1200 522C1300 528 1380 518 1440 512" fill="none" stroke="#3a5641" stroke-width="3"/>
+    <path d="M704 470C730 492 690 512 724 532C760 552 720 576 748 600" fill="none" stroke="#8b7d68" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 8" opacity=".85"/>
+    <ellipse cx="694" cy="469" rx="46" ry="4" fill="#08100c" opacity=".6"/>
+    <polygon points="648,468 648,450 664,446 664,468" fill="#553c2e"/>
+    <rect x="664" y="446" width="58" height="22" fill="#7b5a43"/>
+    <polygon points="640,452 662,430 714,428 732,448 664,450" fill="#2d2622"/>
+    <polygon points="714,428 732,448 720,448 706,431" fill="#6a594d"/>
+    <path d="M662 430H714" stroke="#9a8576" stroke-width="2"/>
+    <rect x="672" y="454" width="10" height="8" fill="#ffcf73"/><rect x="704" y="454" width="10" height="8" fill="#ffcf73"/><rect x="689" y="454" width="9" height="14" fill="#3a2a20"/>
+    <use href="#tree" transform="translate(390 470) scale(.42)"/>
+    <use href="#tree" transform="translate(455 474) scale(.36)"/>
+    <use href="#tree" transform="translate(1050 470) scale(.4)"/>
+    <use href="#tree" transform="translate(110 514) scale(1.05)"/>
+    <use href="#tree" transform="translate(300 512) scale(1.2)"/>
+    <use href="#tree" transform="translate(520 505) scale(1.25)"/>
+    <use href="#tree" transform="translate(880 510) scale(1.1)"/>
+    <use href="#tree" transform="translate(1120 524) scale(1.35)"/>
+    <use href="#tree" transform="translate(1360 518) scale(1)"/>
+    <g fill="#ffb3c9"><ellipse cx="560" cy="540" rx="4" ry="2.5"/><ellipse cx="610" cy="566" rx="3.5" ry="2"/><ellipse cx="850" cy="552" rx="4" ry="2.5"/><ellipse cx="930" cy="578" rx="3.5" ry="2"/><ellipse cx="470" cy="572" rx="3.5" ry="2"/><ellipse cx="1180" cy="572" rx="4" ry="2.5"/></g>
+    <text class="lb" x="790" y="342" text-anchor="middle">Mặt trời mọc 6h39</text>
+    <text class="lb" x="692" y="412" text-anchor="middle">Top view La Pan Tan · 1.375 m</text>
+    <path d="M692 418V426" stroke="#fff6ec" stroke-width="2"/>
+    <text class="lb" x="884" y="384" text-anchor="middle">Hoa tớ dày</text>
+    <text class="lb on" x="790" y="470" text-anchor="middle">Biển mây</text>
+    <text class="lb" x="1150" y="426" text-anchor="middle">Đồi Mâm Xôi</text>
+    <text class="lb" x="728" y="574" text-anchor="end">4 km xuống Ngã Ba Kim</text>
+  </svg>
+  <div class="in">
+    <h1>Mù Cang Chải mùa hoa tớ dày</h1>
+    <p class="sub">Ở <b>Top view La Pan Tan</b>, <b>thứ Sáu 25/12 → Chủ nhật 27/12</b>. Đi limousine <b>5h sáng</b>, xuống <b>Ngã Ba Kim</b>, lên thêm <b>4 km</b>.</p>
+  </div>
+</header>
+
+<section class="band figs">
+  <div class="wrap">
+    <p class="cap">Đi limousine · nhận phòng thứ Sáu 25/12, trả phòng Chủ nhật 27/12 trước 12h</p>
+    <div class="nums">
+      <div><b>5h00</b><span>rời Hà Nội</span></div>
+      <div><b>10h30</b><span>xuống Ngã Ba Kim (ước tính)</span></div>
+      <div><b>4 km</b><span>dốc lên homestay</span></div>
+      <div><b>14h</b><span>nhận phòng</span></div>
+      <div><b>650k</b><span>vé mỗi chiều</span></div>
+      <div><b>13h00</b><span>xe về, Chủ nhật</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="lam-ngay">
+  <div class="wrap">
+    <h2>Làm ngay hôm nay</h2>
+    <p class="lead">Xe tuyến Mù Cang Chải hay hết chỗ dịp cuối tuần, mà 25/12 vừa là thứ Sáu vừa là Giáng sinh. Dấu tick được lưu trên máy này.</p>
+    <ul class="ck cols" id="todo"></ul>
+  </div>
+</section>
+
+<section class="band alt" id="lich-trinh">
+  <div class="wrap">
+    <h2>Lịch trình 3 ngày</h2>
+    <p class="lead">Ngày đầu và ngày cuối ngắm hoa quanh homestay, ngày giữa đi vòng thị trấn. Trời tối nhanh sau 17h30, nên về tới chỗ ở trước giờ đó.</p>
+    <div class="days" id="days"></div>
+    <p class="note">Tuỳ chọn: bay dù lượn ở đèo Khau Phạ giá từ 2.190.000đ cho 15 phút (bài 11/12/2026), phải đặt trước và tuỳ thời tiết. Sáng 26/12 dự báo sương mù, nên hỏi khung giờ chiều.</p>
+  </div>
+</section>
+
+<section class="band" id="ban-do">
+  <div class="wrap">
+    <h2>Bản đồ lộ trình</h2>
+    <p class="lead">Chọn ngày để xem tuyến đi; kéo và phóng to bản đồ như Google Maps, bấm một điểm trong danh sách để bay tới đó. Nút "Mở trong Google Maps" mở chỉ đường thật trên điện thoại.</p>
+    <div class="mapbox">
+      <div class="mtabs" id="mtabs">
+        <button type="button" id="day-0" data-d="0" aria-pressed="true">Cả chuyến</button>
+        <button type="button" id="day-1" data-d="1" aria-pressed="false" style="--c:#1a73e8"><i></i>T6 25/12 · Đi</button>
+        <button type="button" id="day-2" data-d="2" aria-pressed="false" style="--c:#e8710a"><i></i>T7 26/12 · Thị trấn</button>
+        <button type="button" id="day-3" data-d="3" aria-pressed="false" style="--c:#c2185b"><i></i>CN 27/12 · Về</button>
+      </div>
+      <div class="mgrid">
+        <div id="map"><div class="msg" id="mmsg">Đang tải bản đồ…</div></div>
+        <aside id="mside"></aside>
+      </div>
+    </div>
+    <p class="note">Tuyến đường lấy từ dữ liệu OpenStreetMap; số km là đường xe chạy. Xe khách được vẽ theo đường ngắn nhất (cao tốc Nội Bài – Lào Cai, Văn Chấn, Nghĩa Lộ, Tú Lệ, đèo Khau Phạ), nhà xe có thể đi khác. Mồ Dề, Đồi Móng Ngựa và các vườn hoa La Pán Tẩn chưa có vị trí chính xác trên OpenStreetMap nên không đánh dấu; dùng nút tìm trên Google Maps.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div id="hoa">
+      <h2>Hoa đang nở ở đâu</h2>
+      <p class="lead">Khu La Pán Tẩn, ngay quanh homestay, đang đẹp nhất theo các bài từ 18 đến 21/12.</p>
+      <ul class="fl" id="flowers"></ul>
+      <p class="note">Mỗi vườn hoa thường thu 10.000–20.000đ/người, một điểm có thể có vài nhà thu riêng. Xem ảnh mới trước khi đi trong nhóm <a href="https://www.facebook.com/groups/217535659524050/">Mù Cang Chải Review Tất Tần Tật</a>.</p>
+    </div>
+    <div id="thoi-tiet">
+      <h2 class="t">Trời lạnh dần, sáng Chủ nhật 2°C</h2>
+      <div class="sun">
+        <div><b>6h39</b><span>mặt trời mọc</span></div>
+        <div><b>17h27</b><span>mặt trời lặn</span></div>
+      </div>
+      <ul class="wx" id="wx"></ul>
+      <div class="axis"><span></span><div><span>0°C</span><span>10°C</span><span>20°C</span></div></div>
+      <p class="note">Dự báo <a href="https://open-meteo.com/">Open-Meteo</a> lập ngày 22/12 tại toạ độ homestay, còn có thể đổi; xem lại trước khi đi.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band figs" id="xe">
+  <div class="wrap">
+    <h2>Xe đi và về Hà Nội</h2>
+    <p class="lead" style="color:#e9d9cf">Mọi xe đều chạy qua Ngã Ba Kim trên quốc lộ 32; nói với nhà xe cho xuống và đón ở đó. Giờ tới và giờ qua Ngã Ba Kim là ước tính.</p>
+    <div class="two even">
+      <div><h2 class="t">Chiều đi</h2><ul class="bus" id="go"></ul></div>
+      <div><h2 class="t">Chiều về, Chủ nhật 27/12</h2><ul class="bus" id="back"></ul></div>
+    </div>
+    <p class="note" style="color:#e9d9cf">Giờ chạy và số điện thoại theo <a href="https://www.mebayluon.com/blog/xe-di-mu-cang-chai">bảng nhà xe của Mebayluon</a> (cập nhật 2026); giá limousine 700.000đ theo <a href="https://www.facebook.com/huyenkhanhthitravel/posts/3220800874977174/">bài ngày 23/11/2026</a>. Gọi xác nhận lại giờ và điểm đón khi đặt.</p>
+  </div>
+</section>
+
+<section class="band" id="len-homestay">
+  <div class="wrap">
+    <h2>Từ Hà Nội lên homestay</h2>
+    <ol class="route">
+      <li><time>5h00</time><b>Hà Nội</b><span>Giải Phóng hoặc GO! Thăng Long</span></li>
+      <li><time>6h00</time><b>Nội Bài</b><span>Điểm đón cuối ở Hà Nội</span></li>
+      <li><time>khoảng 9h</time><b>Tú Lệ, đèo Khau Phạ</b><span>Đoạn đèo dài, ai say xe uống thuốc trước</span></li>
+      <li><time>10h00–10h30</time><b>Ngã Ba Kim</b><span>Xuống xe, ăn trưa sớm</span></li>
+      <li class="end"><time>+4 km</time><b>Homestay</b><span>Đường bê tông dốc, 10–15 phút xe máy</span></li>
+    </ol>
+    <div class="two">
+      <ul class="plain">
+        <li>Nhờ chủ nhà đón ở Ngã Ba Kim (hỏi giá trước) hoặc đi xe ôm. Một khách trên Booking ghi đường vào hơi khó và trả 200.000đ xe ôm.</li>
+        <li>Tới trước 14h thì gửi hành lý ở homestay rồi đi dạo quanh bản.</li>
+        <li>Độ cao khoảng 1.375 m. Đồi Mâm Xôi cách khoảng 1,4 km đường chim bay, 4 km đường xe.</li>
+        <li>Chủ nhà (anh Chay) chở khách đi các điểm quanh bản, giúp mua vé xe và nấu cơm nhà; khách khen món gà đen.</li>
+      </ul>
+      <div>
+        <p style="margin:0;color:var(--dim)">Khoảng cách đo theo đường trên OpenStreetMap; thời gian thực tế lâu hơn vì dốc.</p>
+        <div class="links">
+          <a href="https://www.google.com/maps?q=21.790728,104.165239">Vị trí homestay trên Google Maps</a>
+          <a href="https://www.booking.com/hotel/vn/top-view-la-pan-tan-mu-cang-chai1.vi.html">Trang phòng trên Booking</a>
+        </div>
+      </div>
+    </div>
+    <h2 class="t" style="margin-top:36px">Đi lại trên đó: tự lái hay xe ôm</h2>
+    <div class="opts" id="opts"></div>
+    <p class="note">Có thể kết hợp: tự lái trên quốc lộ 32, gửi xe ở chân dốc rồi đi xe ôm lên điểm. Bài ngày 4/12/2026 ghi Trống Tông và Mồ Dề chỉ vào được bằng xe máy.</p>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap two even">
+    <div id="chi-phi">
+      <h2>Chi phí mỗi người</h2>
+      <div class="tot">
+        <div><b>2,55–3,25tr</b><span>đi limousine</span></div>
+        <div><b>1,75–2,55tr</b><span>đi giường nằm</span></div>
+      </div>
+      <table>
+        <thead><tr><th>Khoản</th><th>Limousine</th><th>Giường nằm</th></tr></thead>
+        <tbody id="cost"></tbody>
+      </table>
+      <p class="note">Chưa gồm tiền phòng; tính 2 người đi chung một xe máy. Khoản thêm: dù lượn từ 2,19tr, vé Garrya kèm bữa trưa 1tr. Giá ăn theo <a href="https://www.facebook.com/phuotluon/posts/1588666239289466/">bài review tháng 8/2026</a>: sáng 30–40k, trưa 80–100k, tối khoảng 150k.</p>
+    </div>
+    <div id="do-mang">
+      <h2>Đồ mang theo</h2>
+      <ul class="ck" id="pack"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two even">
+    <div>
+      <h2>Lưu ý an toàn</h2>
+      <ul class="plain" id="safe"></ul>
+    </div>
+    <div id="nguon">
+      <h2 class="t">Nguồn đã đọc</h2>
+      <ul class="src" id="src"></ul>
+      <p class="note">Không tìm được bài Threads công khai nào hữu ích: Threads phải đăng nhập mới tìm kiếm được, và công cụ tìm kiếm không trả về bài phù hợp.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band alt">
+  <div class="wrap">Lập ngày 22/12/2026 từ bài Facebook, trang Booking, bảng nhà xe Mebayluon và dự báo Open-Meteo. Bản chi tiết để sửa và bình luận: <a href="https://claude.ai/artifact/8k1XbxqB1tpuMwxNt1CnpD">Kế hoạch Mù Cang Chải 25–27/12/2026</a>.</div>
+</footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const tel = p => `<a href="tel:${p.replace(/\s/g, '')}">${p}</a>`;
+const fb = 'https://www.facebook.com/';
+
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem('mcc-ticks') || '{}') || {}; } catch (e) { saved = {}; }
+const checklist = (sel, items) => {
+  const key = sel.slice(1);
+  $(sel).innerHTML = items.map((t, i) => `<li><label><input type="checkbox" id="${key}-${i}"${saved[key + '-' + i] ? ' checked' : ''}><span>${t}</span></label></li>`).join('');
+};
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.type !== 'checkbox') return;
+  saved[t.id] = t.checked;
+  try { localStorage.setItem('mcc-ticks', JSON.stringify(saved)); } catch (err) {}
+});
+
+checklist('#todo', [
+  'Gọi đặt vé chiều đi và chiều về. Nói rõ xuống xe và đón ở Ngã Ba Kim.',
+  'Nhắn homestay qua Booking: giờ đến, nhờ đón ở Ngã Ba Kim (hỏi giá), gửi đồ nếu đến trước 14h.',
+  'Đặt bữa tối ở homestay cho tối 25 và 26/12.',
+  'Hỏi homestay thuê xe máy hoặc xe ôm dẫn đường.',
+  'Rút tiền mặt cho vé vườn hoa, xe ôm, ăn uống.',
+  'Tải bản đồ ngoại tuyến khu Mù Cang Chải trong Google Maps, lưu vị trí homestay.'
+]);
+
+const days = [
+  {c: 'var(--sky)', h: 'Thứ Sáu 25/12', s: 'Lên đường, hoa La Pán Tẩn · 10–18°C, có thể mưa phùn', r: [
+    ['5h00', 'Lên limousine', 'Đón ở Giải Phóng hoặc GO! Thăng Long, Nội Bài 6h00. Khoảng 9h qua Tú Lệ và đèo Khau Phạ.'],
+    ['10h30', 'Xuống Ngã Ba Kim, ăn trưa sớm', 'Giờ tới ước tính, khoảng 10h00–10h30.'],
+    ['12h', 'Lên homestay, gửi đồ', 'Chủ nhà đón hoặc xe ôm 4 km. Nhận phòng từ 14h.'],
+    ['14h30', 'Khu hoa La Pán Tẩn quanh bản', '2 lối vào, 2 khu chụp; vé 20.000đ vào khu + 20.000đ chụp. Hỏi chủ nhà đường vào bản Trống Tông.'],
+    ['17h', 'Ngắm hoàng hôn', 'Từ homestay hoặc Đồi Mâm Xôi.'],
+    ['19h', 'Cơm nhà ở homestay', 'Khách cũ khen món gà đen.']
+  ]},
+  {c: 'var(--peach)', h: 'Thứ Bảy 26/12', s: 'Vòng thị trấn · 4–12°C, sáng sương mù', r: [
+    ['7h', 'Ăn sáng, chờ sương tan', 'Dự báo sáng có sương mù dày.'],
+    ['8h', 'Theo quốc lộ 32 lên thị trấn', 'Khoảng 21 km, xe máy hoặc xe ôm.'],
+    ['8h45', 'Mý Háng – Mồ Dề, Đồi Móng Ngựa', 'Mý Háng nở sớm nên có thể đã tàn bớt. Móng Ngựa dốc cao, đi xe ôm từ chân dốc.'],
+    ['10h30', 'Tớ dày ven sông Nậm Kim, bản Thái', 'Video 21/12: hàng cây cạnh trung tâm xã sắp nở.'],
+    ['11h30', 'Ăn trưa ở thị trấn', 'Bài review gợi ý quán Thùy Linh, Quyền Hường.'],
+    ['14h', 'Chọn một trong hai', 'Háng Gàng: khoảng 17 km từ trung tâm theo hướng Kim Nọi, vắng khách, chỉ đi nếu tay lái vững và rời đó trước 15h30. Hoặc quay về hướng Ngã Ba Kim lên Sống lưng khủng long ở Dế Xu Phình (vé 20.000đ, cách homestay khoảng 7 km) ngắm hoàng hôn.'],
+    ['17h30', 'Về tới homestay', 'Không chạy đường đèo khi trời tối.']
+  ]},
+  {c: 'var(--mint)', h: 'Chủ nhật 27/12', s: 'Bình minh, về Hà Nội · 2–15°C, trời quang', r: [
+    ['6h15', 'Ngắm bình minh', 'Từ homestay hoặc Mâm Xôi. Khoảng 2°C, có thể có biển mây.'],
+    ['8h', 'Quay lại khu hoa La Pán Tẩn', 'Khu chưa đi hôm đầu, chụp nắng sáng.'],
+    ['11h', 'Thu dọn, trả xe máy', 'Trả phòng trước 12h.'],
+    ['12h', 'Xuống Ngã Ba Kim ăn trưa', ''],
+    ['13h30', 'Bắt limousine về Hà Nội', 'Xe rời thị trấn 13h00, qua Ngã Ba Kim khoảng 13h20–13h40 (ước tính). Hoặc giường nằm An Bình 15h00.']
+  ]}
+];
+$('#days').innerHTML = days.map(d => `<article class="day" style="--c:${d.c}"><h3>${d.h}</h3><p class="meta">${d.s}</p><ol class="tl">${d.r.map(([t, b, p]) => `<li><time>${t}</time><div><b>${b}</b>${p ? `<p>${p}</p>` : ''}</div></li>`).join('')}</ol></article>`).join('');
+
+const flowers = [
+  ['La Pán Tẩn, gồm bản Trống Tông', 'Đang đẹp', 'var(--pink)', 'Nở đều và đẹp; 2 lối vào, vé 20.000đ vào khu + 20.000đ chụp.', [['Bài 21/12', 'ntd.836/posts/29704553455865299/'], ['video 18/12', 'bui.kimda/videos/1066514316492877/']]],
+  ['Thị trấn, ven sông Nậm Kim', 'Sắp nở', 'var(--yel)', 'Hàng cây cạnh trung tâm xã, dành cho ai không muốn lên núi.', [['Video 21/12', 'cung.hoang.902604/videos/1150087350989822/']]],
+  ['Garrya', 'Chưa nở hết', 'var(--yel)', 'Vé tham quan kèm bữa trưa 1.000.000đ/người.', [['Bài 21/12', 'ntd.836/posts/29704553455865299/']]],
+  ['Mý Háng – Mồ Dề', 'Có thể tàn bớt', '#c9c1b6', 'Nở sớm nhất, đang rộ ngày 14/12.', [['Bài 14/12', 'groups/217535659524050/permalink/1642539983690270/']]],
+  ['Háng Gàng', 'Chưa có tin', '#c9c1b6', 'Chưa thấy cập nhật năm nay; năm trước đẹp dịp Tết Dương lịch.', [['Review 1/2026', 'iVIVU/posts/1317980717032844/']]]
+];
+$('#flowers').innerHTML = flowers.map(([n, c, cc, p, l]) => `<li><div class="r"><b>${n}</b><span class="chip" style="--cc:${cc}">${c}</span></div><p>${p} ${l.map(([t, u]) => `<a href="${fb}${u}">${t}</a>`).join(', ')}</p></li>`).join('');
+
+const fmt = n => String(n).replace('.', ',');
+const wx = [
+  ['T6 25/12', 10, 17.5, 'Có thể mưa phùn (57%), dưới 1 mm; chiều nhiều mây.'],
+  ['T7 26/12', 3.9, 12.4, 'Sáng sương mù dày, chiều nhìn xa.'],
+  ['CN 27/12', 2.2, 14.6, 'Trời quang, sáng sớm rất lạnh.']
+];
+$('#wx').innerHTML = wx.map(([d, lo, hi, n]) => `<li><span class="d">${d}</span><div class="track"><div class="bar" style="left:${lo / 20 * 100}%;width:${(hi - lo) / 20 * 100}%"><span>${fmt(lo)}°</span><span>${fmt(hi)}°</span></div></div><p>${n}</p></li>`).join('');
+
+const bus = r => `<li><time>${r.t}</time><div><div class="n"><b>${r.n}</b>${r.rec ? '<span class="chip" style="--cc:var(--yel)">Khuyên dùng</span>' : ''}</div><p class="pr">${r.p}</p><p>${r.a}</p>${r.note ? `<p>${r.note}</p>` : ''}<p>Gọi: ${r.ph.map(tel).join(' · ')}</p></div></li>`;
+$('#go').innerHTML = [
+  {t: '5h00', n: 'Limousine Mù Cang Chải', rec: 1, p: '650.000đ', a: 'Thứ Sáu 25/12. Đón ở Giải Phóng, GO! Thăng Long; Nội Bài 6h00. Tới Ngã Ba Kim khoảng 10h00–10h30.', ph: ['032 996 1420']},
+  {t: '5h30', n: 'An Bình Limousine', p: '650.000–700.000đ', a: 'Thứ Sáu 25/12. Tới Ngã Ba Kim khoảng 10h30–11h00.', note: 'Bài 23/11 gọi là “Bình An”, ghi 5h00, 700.000đ, đón ở Bách Khoa, Rạp xiếc TW, Big C, Nội Bài; hỏi lại khi gọi.', ph: ['0988 050 310']},
+  {t: '9h00', n: 'Giường nằm Thế Anh', p: '250.000–350.000đ', a: 'Thứ Sáu 25/12, bến Mỹ Đình ô 30; có chuyến 10h00. Tới Ngã Ba Kim khoảng 14h00–15h00.', note: 'Rẻ, tới gần đúng giờ nhận phòng.', ph: ['1900 5268']},
+  {t: '19h30', n: 'Giường nằm Hưng Thành – Hà Trang', p: '250.000–350.000đ', a: 'Tối thứ Năm 24/12, bến Mỹ Đình. Tới Ngã Ba Kim khoảng 2h00–3h00 sáng 25/12.', note: 'Có văn phòng ở Ngã Ba Kim cho khách nghỉ tới sáng; mệt, phải chờ tới 14h nhận phòng.', ph: ['0975 559 911', '0969 535 757']}
+].map(bus).join('');
+$('#back').innerHTML = [
+  {t: '13h00', n: 'Limousine (cả hai hãng trên)', rec: 1, p: '650.000–700.000đ', a: 'Qua Ngã Ba Kim khoảng 13h20–13h40; về Hà Nội khoảng 18h30–19h30.', ph: ['032 996 1420', '0988 050 310']},
+  {t: '15h00', n: 'Giường nằm An Bình, chỉ Chủ nhật', p: '350.000đ', a: 'Qua Ngã Ba Kim khoảng 15h20–15h40; về Hà Nội khoảng 22h.', ph: ['0988 050 310']},
+  {t: '19h00', n: 'Giường nằm Thế Anh', p: '250.000–350.000đ', a: 'Qua Ngã Ba Kim khoảng 19h20–19h40; về Hà Nội 2h–3h sáng thứ Hai.', ph: ['1900 5268']},
+  {t: '21h00', n: 'Giường nằm Hưng Thành – Hà Trang', p: '250.000–350.000đ', a: 'Qua Ngã Ba Kim khoảng 21h20–21h40; về Hà Nội 4h–5h sáng thứ Hai.', ph: ['0975 559 911']}
+].map(bus).join('');
+
+$('#opts').innerHTML = [
+  ['Thuê xe máy tự lái', '150–250k/ngày', 'Thêm xăng khoảng 50k/ngày. Chọn xe số hoặc côn khoẻ, thử phanh và lốp trước khi nhận; xe yếu chở 2 người không lên nổi dốc.'],
+  ['Xe ôm từng điểm', '100–200k', 'Mỗi người mỗi điểm. Hợp với điểm dốc như Móng Ngựa, hoặc khi chỉ đi 1–2 điểm.'],
+  ['Xe ôm kèm chụp ảnh', 'khoảng 1,5tr/ngày', 'Nếu từ 2 người (bài 23/11/2026). Có ảnh đẹp, không phải tự lái.']
+].map(([h, p, d]) => `<div class="opt"><h3>${h}</h3><p class="p">${p}</p><p>${d}</p></div>`).join('');
+
+$('#cost').innerHTML = [
+  ['Xe Hà Nội ⇄ Mù Cang Chải', '1,3–1,4tr', '500–700k'],
+  ['Xe ôm Ngã Ba Kim ⇄ homestay', '200–400k', '200–400k'],
+  ['Xe máy 2 ngày và xăng, chia đôi', '200–300k', '200–300k'],
+  ['Vé vườn hoa, điểm tham quan', '150–250k', '150–250k'],
+  ['Ăn uống 2,5 ngày', '700–900k', '700–900k']
+].map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('') + '<tr class="sum"><td>Tổng</td><td>2,55–3,25tr</td><td>1,75–2,55tr</td></tr>';
+
+checklist('#pack', [
+  'Áo phao hoặc áo khoác dày, áo giữ nhiệt',
+  'Mũ len, găng tay, khăn, tất dày',
+  'Giày đế bám cho đường dốc',
+  'Áo mưa mỏng',
+  'Thuốc say xe cho đoạn đèo Khau Phạ',
+  'Sạc dự phòng, kem chống nắng, son dưỡng',
+  'Tiền mặt, CCCD, bằng lái xe máy nếu tự lái',
+  'Quần áo màu sặc sỡ để chụp với hoa'
+]);
+
+$('#safe').innerHTML = [
+  `Chỉ đặt xe qua số điện thoại chính thức của nhà xe. <a href="${fb}groups/217535659524050/permalink/1113828276561446/">Bài cảnh báo trong nhóm</a> nói có người giả nhà xe nhận cọc; đừng chuyển tiền cho tài khoản lạ trong bình luận.`,
+  'Không chạy xe máy khi trời tối: trời tối nhanh sau 17h30, trên đèo hay có sương mù.',
+  'Xuống dốc bằng số thấp, phanh đều, đội mũ bảo hiểm. Tay lái chưa vững thì đi xe ôm, đừng liều.',
+  'Đi xe ôm hay ô tô thì hỏi giá trước khi lên xe.',
+  'Xin phép trước khi chụp ảnh người dân; trả vé vườn đúng giá và không bẻ cành hoa.'
+].map(t => `<li>${t}</li>`).join('');
+
+$('#src').innerHTML = [
+  ['Top view La Pan Tan trên Booking', 'https://www.booking.com/hotel/vn/top-view-la-pan-tan-mu-cang-chai1.vi.html'],
+  ['Tổng hợp xe đi Mù Cang Chải, Mebayluon', 'https://www.mebayluon.com/blog/xe-di-mu-cang-chai'],
+  ['Di chuyển từ Hà Nội đi chụp hoa tớ dày, 23/11/2026', fb + 'huyenkhanhthitravel/posts/3220800874977174/'],
+  ['Kinh nghiệm đi ngắm hoa tớ dày, 4/12/2026', fb + 'man.tuong.967/posts/2084525748892220/'],
+  ['Gợi ý lịch trình mùa hoa, 11/12/2026', fb + 'groups/217535659524050/permalink/1639394697338132/'],
+  ['Review tự túc 3N2Đ, 12/12/2026', fb + 'hongha.vth/posts/28982636801414347/'],
+  ['Hoa Mý Háng, 14/12/2026', fb + 'groups/217535659524050/permalink/1642539983690270/'],
+  ['Hoa La Pán Tẩn, 18/12/2026', fb + 'bui.kimda/videos/1066514316492877/'],
+  ['Review 2N1Đ, hoa La Pán Tẩn và Garrya, 21/12/2026', fb + 'ntd.836/posts/29704553455865299/'],
+  ['Hoa ven sông Nậm Kim, 21/12/2026', fb + 'cung.hoang.902604/videos/1150087350989822/'],
+  ['Review mùa hoa Tết Dương lịch, 12/1/2026', fb + 'iVIVU/posts/1317980717032844/'],
+  ['Chi phí 3N2Đ mùa lúa, 6/8/2026', fb + 'phuotluon/posts/1588666239289466/'],
+  ['Kinh nghiệm săn hoa và cảnh báo lừa đảo nhà xe, 1/2025', fb + 'groups/217535659524050/permalink/1113828276561446/'],
+  ['Dự báo thời tiết Open-Meteo', 'https://open-meteo.com/']
+].map(([t, u]) => `<li><a href="${u}">${t}</a></li>`).join('');
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const msg = document.getElementById('mmsg');
+const side = document.getElementById('mside');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const P = {
+  hn: [21.00700, 105.79299, 'Hà Nội'],
+  nb: [21.21889, 105.80446, 'Sân bay Nội Bài'],
+  nbk: [21.76722, 104.17265, 'Ngã Ba Kim'],
+  hs: [21.790728, 104.165239, 'Top view La Pan Tan'],
+  mx: [21.79408, 104.15191, 'Đồi Mâm Xôi'],
+  tt: [21.84948, 104.09256, 'Thị trấn Mù Cang Chải'],
+  dx: [21.77018, 104.15176, 'Dế Xu Phình']
+};
+const VIA = [[21.56558, 104.57894, 'Văn Chấn'], [21.59607, 104.51354, 'Nghĩa Lộ'], [21.79017, 104.30013, 'Tú Lệ'], [21.75094, 104.23901, 'Đèo Khau Phạ', 'bottom'], [21.755, 104.26459, 'Điểm bay dù lượn', 'top']];
+const SKIP = new Set(['Ngã Ba Kim', 'Dế Xu Phình', 'Mù Cang Chải', 'Tú Lệ', 'Văn Chấn', 'Phường Nghĩa Lộ', 'Phường Cầu Thia', 'Phường Trung Tâm']);
+const LOCAL = [[21.745, 104.075], [21.86, 104.31]];
+const DAYS = [null,
+  {n: 'Thứ Sáu 25/12: Hà Nội → homestay', c: '#1a73e8', via: 1,
+   s: [['hn', '5h00', 'Hà Nội', 'Đón ở Giải Phóng hoặc GO! Thăng Long; điểm trên bản đồ là GO! Thăng Long.'],
+       ['nb', '6h00', 'Sân bay Nội Bài', 'Điểm đón cuối ở Hà Nội.'],
+       ['nbk', '10h00–10h30', 'Ngã Ba Kim', 'Xuống xe, ăn trưa sớm. Trên đường qua Văn Chấn, Nghĩa Lộ, Tú Lệ khoảng 9h, rồi đèo Khau Phạ.'],
+       ['hs', '12h', 'Top view La Pan Tan', 'Gửi đồ, nhận phòng 14h. 14h30 đi khu hoa quanh bản.'],
+       ['mx', '17h', 'Đồi Mâm Xôi', 'Ngắm hoàng hôn.'],
+       ['hs', '18h', 'Về homestay', 'Ăn tối ở homestay.']],
+   l: ['hn-nb', 'nb-nbk', 'nbk-hs', 'hs-mx', 'hs-mx'],
+   g: ['hn', ['nb', 'nbk', 'hs'], 'mx'],
+   x: [['Hoa tớ dày La Pán Tẩn Mù Cang Chải', 'Tìm vườn hoa La Pán Tẩn']]},
+  {n: 'Thứ Bảy 26/12: vòng thị trấn', c: '#e8710a',
+   s: [['hs', '8h', 'Top view La Pan Tan', 'Ăn sáng, chờ sương tan.'],
+       ['tt', '8h45–14h', 'Thị trấn Mù Cang Chải', 'Mồ Dề – Mý Háng, Đồi Móng Ngựa, hàng tớ dày ven sông Nậm Kim; ăn trưa ở nhà hàng Thùy Linh (điểm trên bản đồ).'],
+       ['dx', '15h–17h', 'Dế Xu Phình', 'Sống lưng khủng long, vé 20.000đ, ngắm hoàng hôn. Điểm trên bản đồ là bản Dế Xu Phình.'],
+       ['hs', '17h30', 'Về homestay', 'Không chạy đường đèo khi trời tối.']],
+   l: ['hs-tt', 'tt-dx', 'dx-hs'],
+   g: ['hs', ['tt', 'dx'], 'hs'],
+   x: [['Đồi Móng Ngựa Mù Cang Chải', 'Tìm Đồi Móng Ngựa'], ['Mồ Dề Mù Cang Chải', 'Tìm Mồ Dề'], ['Sống lưng khủng long Mù Cang Chải', 'Tìm Sống lưng khủng long']]},
+  {n: 'Chủ nhật 27/12: homestay → Hà Nội', c: '#c2185b', via: 1,
+   s: [['hs', '6h', 'Top view La Pan Tan', 'Dậy sớm, ngoài trời khoảng 2°C.'],
+       ['mx', '6h15–7h15', 'Đồi Mâm Xôi', 'Ngắm bình minh.'],
+       ['hs', '8h–12h', 'Homestay và khu hoa quanh bản', 'Chụp nắng sáng, trả xe máy, trả phòng trước 12h.'],
+       ['nbk', '12h–13h40', 'Ngã Ba Kim', 'Ăn trưa, đón limousine qua khoảng 13h20–13h40.'],
+       ['nb', 'khoảng 18h', 'Sân bay Nội Bài', ''],
+       ['hn', '18h30–19h30', 'Hà Nội', 'Điểm trả khách hỏi lại nhà xe.']],
+   l: ['hs-mx', 'hs-mx', 'nbk-hs', 'nbk-nb', 'nb-hn'],
+   g: ['hs', ['nbk', 'nb'], 'hn']}
+];
+const dec = (a, s) => { let x = 0, y = 0; const o = []; for (let i = s; i < a.length; i += 2) { x += a[i]; y += a[i + 1]; o.push([y / 1e5, x / 1e5]); } return o; };
+const ll = k => P[k][0] + ',' + P[k][1];
+const gdir = ([o, w, d]) => `https://www.google.com/maps/dir/?api=1&origin=${ll(o)}&destination=${ll(d)}&waypoints=${w.map(ll).join('%7C')}&travelmode=driving`;
+const gq = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+const fmtKm = k => String(k).replace('.', ',') + ' km';
+let D = null, map = null, view = null, RR = null, legLine = {}, markers = {}, cur = 0;
+const km = x => D ? Math.round(x.l.reduce((s, k) => s + D.routes[k].km, 0)) : 0;
+
+function renderSide(d) {
+  if (!d) {
+    side.innerHTML = '<h3>Cả chuyến 25–27/12</h3><p class="sum">Nét liền là chiều đi, nét đứt hồng là chiều về. Bấm một ngày để xem tuyến và điểm dừng.</p>' +
+      [1, 2, 3].map(i => { const x = DAYS[i], k = km(x); return `<button type="button" class="day" data-d="${i}" style="--c:${x.c}"><b><i></i>${x.n}</b><p>${k ? 'Khoảng ' + k + ' km đường xe · ' : ''}${x.s.length} điểm dừng</p></button>`; }).join('') +
+      '<div class="mbtns"><button type="button" class="gm o" data-local="1">Xem vùng Mù Cang Chải</button></div>';
+    return;
+  }
+  const x = DAYS[d], k = km(x);
+  let h = `<h3>${x.n}</h3><p class="sum">${k ? 'Khoảng ' + k + ' km đường xe' : ''}</p><ol class="stops" style="--c:${x.c}">`;
+  x.s.forEach(([key, t, n, note], i) => {
+    h += `<li><button type="button" class="s" data-k="${key}"><span class="no">${i + 1}</span><span><time>${t}</time><b>${n}</b>${note ? `<p>${note}</p>` : ''}</span></button></li>`;
+    if (i < x.l.length) h += `<li class="leg">${D ? fmtKm(D.routes[x.l[i]].km) : ''}</li>`;
+  });
+  h += `</ol><div class="mbtns"><a class="gm" href="${gdir(x.g)}">Mở trong Google Maps</a>${x.via ? '<button type="button" class="gm o" data-local="1">Xem vùng Mù Cang Chải</button>' : ''}${(x.x || []).map(([q, t]) => `<a class="gm o" href="${gq(q)}">${t}</a>`).join('')}</div>`;
+  side.innerHTML = h;
+}
+
+function drawDay(d) {
+  view.clearLayers(); markers = {};
+  const pts = [];
+  (d ? [d] : [1, 2, 3]).forEach(i => {
+    const x = DAYS[i], seen = new Set(), thin = !d && i === 3;
+    x.l.forEach(k => {
+      if (seen.has(k)) return; seen.add(k);
+      const line = legLine[k]; pts.push(...line);
+      if (!thin) L.polyline(line, {renderer: RR, color: '#fff', weight: 9, opacity: .95, interactive: false}).addTo(view);
+      L.polyline(line, {renderer: RR, color: x.c, weight: thin ? 3.5 : 5.5, dashArray: thin ? '8 7' : null, interactive: false}).addTo(view);
+    });
+  });
+  const marks = {};
+  if (d) DAYS[d].s.forEach(([k, t, n, note], i) => (marks[k] = marks[k] || {n, items: []}).items.push([i + 1, t, n, note]));
+  else ['hn', 'nb', 'nbk', 'hs', 'mx', 'tt', 'dx'].forEach(k => marks[k] = {n: P[k][2], items: []});
+  if (!d || DAYS[d].via) VIA.forEach(([a, b, n, dir = 'right']) => L.marker([a, b], {icon: L.divIcon({className: '', iconSize: [0, 0], html: '<div class="via"></div>'}), keyboard: false, interactive: false}).bindTooltip(esc(n), {permanent: true, direction: dir, offset: dir === 'right' ? [8, 0] : [0, dir === 'top' ? -8 : 8], className: 'tag vt'}).addTo(view));
+  Object.entries(marks).forEach(([k, m]) => {
+    const lab = m.items.map(it => it[0]).join('·');
+    const html = d ? `<div class="pin${lab.length > 2 ? ' w' : ''}" style="--c:${DAYS[d].c}">${lab}</div>` : `<div class="pin dot" style="--c:${k === 'hs' ? '#c2185b' : '#3c4043'}"></div>`;
+    const mk = L.marker([P[k][0], P[k][1]], {icon: L.divIcon({className: '', iconSize: [0, 0], html}), keyboard: false, riseOnHover: true});
+    const far = k === 'hn' || k === 'nb' || k === 'hs';
+    const left = k === 'mx';
+    mk.bindTooltip(esc(m.n), {permanent: true, direction: left ? 'left' : 'right', offset: [left ? -14 : 14, 0], className: 'tag' + (far ? '' : ' st')});
+    mk.bindPopup(m.items.length ? m.items.map(([no, t, n, note]) => `<b>${no}. ${t}</b> · ${n}${note ? '<br>' + note : ''}`).join('<hr>') : `<b>${esc(m.n)}</b>`);
+    mk.addTo(view); markers[k] = mk;
+  });
+  const narrow = map.getSize().x < 520;
+  map.fitBounds(L.latLngBounds(pts), {paddingTopLeft: narrow ? [20, 20] : [40, 30], paddingBottomRight: narrow ? [70, 20] : [120, 30]});
+}
+
+function select(d) {
+  cur = d;
+  document.querySelectorAll('#mtabs button').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === d)));
+  renderSide(d);
+  if (map) drawDay(d);
+}
+
+document.getElementById('mtabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) select(+b.dataset.d); });
+side.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.d) { select(+b.dataset.d); return; }
+  if (!map) return;
+  if (b.dataset.local) map.flyToBounds(LOCAL, {duration: .8});
+  else if (b.dataset.k && markers[b.dataset.k]) {
+    const m = markers[b.dataset.k];
+    map.once('moveend', () => m.openPopup());
+    map.flyTo(m.getLatLng(), 15, {duration: .8});
+  }
+});
+
+function build() {
+  msg.remove();
+  map = L.map('map', {scrollWheelZoom: false, zoomSnap: .5, minZoom: 7, maxZoom: 17, maxBounds: [[20.4, 103.4], [22.4, 106.4]]}).setView([21.79, 104.17], 12);
+  map.attributionControl.setPrefix(false).addAttribution('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://openmaptiles.org/">OpenMapTiles</a> · <a href="https://openfreemap.org/">OpenFreeMap</a> · tuyến <a href="https://project-osrm.org/">OSRM</a>');
+  map.on('click', () => map.scrollWheelZoom.enable());
+  map.on('mouseout', () => map.scrollWheelZoom.disable());
+  const R = L.canvas({padding: .4});
+  const base = L.layerGroup().addTo(map), hi = L.layerGroup(), trk = L.layerGroup();
+  const LAND = ['#cde3bd', '#efe9cf', '#e2ddd3'], land = [[], [], []];
+  D.land.forEach(a => land[a[0]].push(dec(a, 1)));
+  land.forEach((p, i) => p.length && L.polygon(p, {renderer: R, stroke: false, fillColor: LAND[i], fillOpacity: 1, interactive: false}).addTo(hi));
+  const water = {10: [], 14: []};
+  D.water.forEach(a => water[a[0]].push(dec(a, 1)));
+  const wopt = {renderer: R, stroke: false, fillColor: '#a8d4f2', fillOpacity: 1, interactive: false};
+  if (water[10].length) L.polygon(water[10], wopt).addTo(base);
+  if (water[14].length) L.polygon(water[14], wopt).addTo(hi);
+  const riv = {};
+  D.rivers.forEach(a => (riv[a[0] + '_' + a[1]] = riv[a[0] + '_' + a[1]] || []).push(dec(a, 2)));
+  Object.entries(riv).forEach(([k, p]) => { const [big, z] = k.split('_').map(Number); L.polyline(p, {renderer: R, color: '#8cc3ea', weight: big ? 3 : 1.4, interactive: false}).addTo(z === 10 ? base : hi); });
+  const RS = {motorway: [5, '#f2a33a', '#c47a1a'], trunk: [4.5, '#fcd669', '#d39f33'], primary: [4, '#fde9a6', '#cdb06a'], secondary: [3.5, '#fff', '#c6bdaf'], tertiary: [3, '#fff', '#c6bdaf'], minor: [2.4, '#fff', '#cbc3b5'], service: [2, '#fff', '#cbc3b5'], track: [1.6, '#a1906f', null, '5 4'], path: [1.2, '#ad9f84', null, '2 4']};
+  const rd = {};
+  D.roads.forEach(a => (rd[a[0] + '_' + a[1]] = rd[a[0] + '_' + a[1]] || []).push(dec(a, 2)));
+  const keys = Object.keys(rd).sort((a, b) => b.split('_')[0] - a.split('_')[0]);
+  for (const pass of [0, 1]) for (const k of keys) {
+    const [ci, z] = k.split('_').map(Number), cls = D.cls[ci], [w, fill, cas, dash] = RS[cls];
+    const grp = z === 10 ? base : (cls === 'track' || cls === 'path') ? trk : hi;
+    if (pass === 0 && cas) L.polyline(rd[k], {renderer: R, color: cas, weight: w + 2, interactive: false}).addTo(grp);
+    if (pass === 1) L.polyline(rd[k], {renderer: R, color: fill, weight: w, dashArray: dash || null, interactive: false}).addTo(grp);
+  }
+  const lab = {city: L.layerGroup(), town: L.layerGroup(), village: L.layerGroup()};
+  const label = (lat, lon, cls, text, g) => L.marker([lat, lon], {interactive: false, keyboard: false, icon: L.divIcon({className: '', iconSize: [0, 0], html: `<span class="pl ${cls}">${esc(text)}</span>`})}).addTo(lab[g]);
+  D.places.forEach(([n, c, lon, lat]) => { if (SKIP.has(n)) return; const g = c === 'city' ? 'city' : c === 'town' ? 'town' : 'village'; label(lat, lon, g, n, g); });
+  D.peaks.forEach(([n, e, lon, lat]) => label(lat, lon, 'peak', '▲ ' + n, 'village'));
+  map.createPane('rt').style.zIndex = 450;
+  RR = L.canvas({pane: 'rt', padding: .4});
+  Object.entries(D.routes).forEach(([k, r]) => legLine[k] = dec(r.c, 0));
+  view = L.layerGroup().addTo(map);
+  const vis = () => {
+    const z = map.getZoom();
+    const show = (l, on) => on ? (map.hasLayer(l) || l.addTo(map)) : map.removeLayer(l);
+    show(hi, z >= 11); show(trk, z >= 13);
+    show(lab.city, z >= 7); show(lab.town, z >= 10); show(lab.village, z >= 12);
+    map.getContainer().classList.toggle('z-lo', z < 11);
+  };
+  map.on('zoomend', vis);
+  drawDay(cur);
+  vis();
+}
+
+renderSide(0);
+(async () => {
+  try {
+    const r = await fetch('map-data.json');
+    if (!r.ok) throw new Error(r.status);
+    if (r.body && r.body.getReader) {
+      const rd = r.body.getReader(), parts = [];
+      let got = 0;
+      for (;;) {
+        const {done, value} = await rd.read();
+        if (done) break;
+        parts.push(value); got += value.length;
+        msg.textContent = `Đang tải bản đồ… ${Math.round(got / 1024)} KB`;
+      }
+      D = JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));
+    } else D = await r.json();
+    renderSide(cur);
+    if (!window.L) throw new Error('leaflet');
+    build();
+  } catch (err) {
+    msg.textContent = 'Không tải được bản đồ. Kiểm tra mạng rồi tải lại trang; danh sách điểm dừng bên cạnh vẫn dùng được.';
+  }
+})();
+}
+</script>
+</body>
+</html>

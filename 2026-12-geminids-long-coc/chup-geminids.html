@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chụp Geminids Long Cốc</title>
+<meta name="claude:search" content="Trang tóm tắt chụp mưa sao băng Geminids 2026 trên đồi chè Long Cốc bằng Fujifilm X-T2 với Sigma 18-50: lịch trình một đêm, thông số, bảng cài đặt máy ban đêm và ban ngày, cách tìm tâm phát xạ, quy trình trong đêm, recipe C1–C6, hậu kỳ và video. Mỗi phần một màu riêng trên nền đen, có hai chế độ toàn đỏ để giữ mắt quen bóng tối, và danh sách kiểm tra đánh dấu được. Giống một cheat sheet chụp ảnh thiên văn bỏ túi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#ff6450;--soft:#cf5345;--line:#36110c;--field:#150403;--acc:#ffa08c;--h1:#2c0a07;--h2:#180403;--h3:#070101;--row:#2a0806;--sky:#240605}
+:root[data-dim="1"]{--ink:#d64b3d;--soft:#a94034;--line:#290b08;--field:#0f0302;--acc:#ff7461;--h1:#210705;--h2:#120302;--row:#1f0604;--sky:#180403}
+:root[data-dim="2"]{--ink:#a9392d;--soft:#833127;--line:#1e0705;--field:#0a0201;--acc:#cf4637;--h1:#170403;--h2:#0d0201;--row:#160403;--sky:#100202}
+:root:not([data-dim]){--ink:#efe7e1;--soft:#b9ada6;--line:#39322e;--field:#14110f;--acc:#ffe0a0;--h1:#17402a;--h2:#0e2a1a;--h3:#051009;--row:#1f5233;--sky:#13225a;--off:#ff8a80;--on:#86e08f;--night:#45d3d6;--day:#93d35c;--bet:#ff9a4d;--rig:#a8ccff}
+#lich,[href="#lich"]{--c:#ffd84a}
+.keys,#saobang,[href="#saobang"]{--c:#ff7b66}
+#may,[href="#may"]{--c:#62b0ff}
+#tam,[href="#tam"]{--c:#b39bff}
+#dem,[href="#dem"]{--c:#45d3d6}
+#ngay,[href="#ngay"]{--c:#93d35c}
+#recipe,[href="#recipe"]{--c:#ff8cc6}
+#hauky,[href="#hauky"]{--c:#ffa04d}
+#video,[href="#video"]{--c:#c9d1dc}
+#mang,[href="#mang"]{--c:#6fe0a8}
+:root:not([data-dim]) :is(.band[id],.keys,.scroll a,.rc){--acc:var(--c);--line:color-mix(in srgb,var(--c) 30%,#000);--field:color-mix(in srgb,var(--c) 9%,#000)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;-webkit-text-size-adjust:100%;scrollbar-color:var(--soft) var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+b,strong{font-weight:800}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin-inline:auto}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:800;margin:0 0 10px}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.1;font-weight:800;margin:0 0 20px}
+h3{font-size:20px;line-height:1.2;font-weight:800;margin:0 0 10px}
+p{margin:0 0 12px;max-width:68ch}
+small,.soft{color:var(--soft)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+.top{position:sticky;top:0;z-index:5;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:4px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+.scroll{display:flex;gap:2px;overflow-x:auto;flex:1 1 0;scrollbar-width:thin;scrollbar-color:var(--soft) transparent}
+.scroll a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.dim{display:flex;gap:4px;flex:none}
+button{font:inherit;cursor:pointer}
+.dim button,.btn{min-height:44px;padding:0 14px;background:none;border:1px solid var(--line);color:var(--soft);font-weight:600}
+.dim button[aria-pressed=true]{background:var(--field);color:var(--ink);border-color:var(--ink)}
+.btn{margin-top:12px}
+.scroll a[aria-current]{background:var(--field);color:var(--acc)}
+:root:not([data-dim]) .scroll a{color:var(--acc)}
+:root:not([data-dim]) .scroll a[aria-current]{background:var(--acc);color:#000}
+:root:not([data-dim]) .band h2{display:table;background:var(--acc);color:#000;padding:6px 14px 9px}
+:root:not([data-dim]) :is(.band h3,.kv dd b,.scn li>b){color:var(--acc)}
+:root:not([data-dim]) :is(.bars .tr i,.rc h3 i){background:var(--acc)}
+:root:not([data-dim]) .bars .tr i+i{opacity:.5}
+:root:not([data-dim]) .rc h3 i{color:#000;padding:0 8px}
+.off,.on{font-style:normal}
+.off{color:var(--off,inherit)}
+.on{color:var(--on,inherit)}
+@media(max-width:600px){.top{gap:8px;padding-inline:12px}.dim button{padding:0 8px;font-size:14px}}
+
+.hero{position:relative;height:clamp(320px,40vw,640px);overflow:hidden;background:#000}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.lb{font:600 24px "Be Vietnam Pro",system-ui,sans-serif;fill:var(--soft)}
+.hin{position:absolute;left:0;right:0;bottom:0;padding:0 max(5vw,16px) clamp(16px,3vw,36px)}
+.hin>div{max-width:1240px;margin-inline:auto}
+.hin p{font-size:17px;margin:0;color:var(--ink)}
+.hin p b{color:var(--acc)}
+
+.keys{background:var(--field);padding-block:20px}
+.cap{margin:0 0 10px;font-size:14px;color:var(--soft)}
+.kg{display:flex;flex-wrap:wrap;gap:12px 28px}
+.kg div{flex:1 1 90px}
+.kg b{display:block;font-size:clamp(30px,5vw,46px);line-height:1.05;color:var(--acc);white-space:nowrap}
+.kg span{font-size:14px;color:var(--soft)}
+
+.cols{display:grid;gap:clamp(24px,3vw,44px);grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:start}
+.box{background:var(--field);padding:18px 18px 8px}
+.box+.box{margin-top:16px}
+
+.facts,.tl,.chk,.scn,.plain{list-style:none;margin:0;padding:0}
+.facts li{padding:10px 0;border-top:1px solid var(--line)}
+.facts b{color:var(--acc)}
+.tl li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:12px;padding:12px 10px;border-top:1px solid var(--line)}
+.tl time{font-weight:800;font-size:20px;line-height:1.25;color:var(--acc)}
+.tl b{display:block}
+.tl span{display:block;font-size:15px;color:var(--soft)}
+.tl li.now{background:var(--field)}
+.tl li.now time::after{content:"Bây giờ";display:block;font-size:13px;font-weight:600;color:var(--ink)}
+
+dl{margin:0}
+.kv{display:grid;grid-template-columns:minmax(5.5em,auto) minmax(0,1fr)}
+.kv dt,.kv dd{padding:10px 0;border-top:1px solid var(--line)}
+.kv dt{color:var(--soft);font-size:14px;padding-right:14px;padding-top:13px}
+.kv dd{margin:0}
+.kv dd b{display:block;font-size:20px;line-height:1.25}
+.kv dd span{display:block;font-size:14px;color:var(--soft)}
+
+ol.steps{margin:0 0 12px;padding-left:1.4em}
+ol.steps li{padding:4px 0}
+.plain li{padding:8px 0;border-top:1px solid var(--line)}
+.plain b{color:var(--acc)}
+
+.chk label{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+.chk input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--acc)}
+.chk span{display:block}
+.chk small{display:block;font-size:14px}
+.chk input:checked+span{opacity:.45}
+.chk input:checked+span b{text-decoration:line-through}
+
+.scn li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.7fr) minmax(0,2fr);gap:2px 18px;padding:14px 0;border-top:1px solid var(--line)}
+.scn .ln{color:var(--acc);font-weight:600}
+@media(max-width:700px){.scn li{grid-template-columns:minmax(0,1fr)}}
+
+#recipe{background:var(--field)}
+.notes{margin:0 0 24px;padding-left:1.2em;max-width:80ch}
+.notes li{padding:3px 0}
+.rg{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.rc{background:var(--bg);padding:18px}
+.rc h3{font-size:22px;margin:0}
+.rc h3 i{font-style:normal;color:var(--acc);margin-right:8px}
+.rc .use{margin:2px 0 12px;font-size:14px;color:var(--soft)}
+.rc .fs{font-size:19px;font-weight:800;color:var(--acc);margin:0 0 8px}
+.rc dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;margin:0 0 12px;font-size:15px}
+.rc dt{color:var(--soft)}
+.rc dd{margin:0;font-weight:600}
+.rc .feel{margin:0;padding-top:10px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--soft);border:1px solid var(--line);padding:0 8px;margin-left:6px;vertical-align:middle}
+
+.bars{list-style:none;margin:0 0 12px;padding:0}
+.bars li{padding:8px 0;border-top:1px solid var(--line)}
+.bars .lab{display:flex;justify-content:space-between;gap:12px}
+.bars .lab b{color:var(--acc);white-space:nowrap}
+.bars .tr{position:relative;height:10px;margin-top:6px;background:var(--line)}
+.bars .tr i{position:absolute;left:0;top:0;bottom:0;background:var(--ink)}
+.bars .tr i+i{background:var(--soft)}
+.fine{font-size:14px;color:var(--soft)}
+figure{margin:0}
+@media(min-width:800px){.tamg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr}.tamg>:nth-child(2){grid-column:2;grid-row:1/span 2}.tamg>:nth-child(3){grid-column:1}}
+.map{display:block;width:100%;max-width:600px;height:auto;background:var(--field)}
+.map text{font:400 16px "Be Vietnam Pro",system-ui,sans-serif;fill:var(--ink)}
+.map .hi{font-weight:800;fill:var(--acc)}
+.map .dir{fill:var(--soft)}
+
+.set{width:100%;border-collapse:collapse;font-size:15px}
+.set th,.set td{padding:9px 10px 9px 0;border-top:1px solid var(--line);text-align:left;vertical-align:top;font-weight:400}
+.set tbody th{color:var(--soft);width:38%}
+.set td{font-weight:600}
+.set td:nth-child(2),.set .n{color:var(--night,inherit)}
+.set td:nth-child(3),.set .d{color:var(--day,inherit)}
+.set thead th{font-size:20px;font-weight:800;border-top:0}
+.set .g th{padding-top:22px;font-weight:800;color:var(--acc);border-top:0}
+.lcd{display:block;width:100%;max-width:600px;height:auto;background:#000;border:1px solid var(--line)}
+.lcd text{font:600 19px "Be Vietnam Pro",system-ui,sans-serif;fill:var(--ink)}
+.lcd .v{font-weight:800;fill:var(--acc)}
+.lcd .s{font-size:15px;font-weight:400}
+
+.vid{margin:0;padding-left:1.4em}
+.vid li{padding:10px 0;border-top:1px solid var(--line)}
+.vid a{display:block;padding:2px 0;font-weight:600;text-decoration:none}
+.vid a:hover{text-decoration:underline}
+.vid small{display:block;font-size:14px}
+.vid .tag{margin:0 8px 0 0}
+
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+footer p{margin:0 0 6px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav class="scroll" aria-label="Các mục">
+    <a href="#lich">Lịch trình</a><a href="#saobang">Sao băng</a><a href="#may">Cài máy</a><a href="#tam">Tìm tâm</a><a href="#dem">Trong đêm</a><a href="#ngay">Ban ngày</a><a href="#recipe">Recipe</a><a href="#hauky">Hậu kỳ</a><a href="#video">Video</a><a href="#mang">Mang theo</a>
+  </nav>
+  <div class="dim" role="group" aria-label="Màu trang: Màu dùng ban ngày, Đỏ và Tối dùng ban đêm">
+    <button type="button" id="d0" data-d="0" aria-pressed="true">Màu</button><button type="button" id="d1" data-d="1" aria-pressed="false">Đỏ</button><button type="button" id="d2" data-d="2" aria-pressed="false">Tối</button>
+  </div>
+</header>
+
+<section class="hero">
+  <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset=".25" style="stop-color:#000"/><stop offset=".62" style="stop-color:var(--sky)"/></linearGradient>
+      <mask id="mm"><rect width="1200" height="600" fill="#000"/><circle cx="330" cy="280" r="15" fill="#fff"/><circle cx="337" cy="274" r="14" fill="#000"/></mask>
+      <clipPath id="nc"><path d="M-20 600 V520 C60 470 240 440 400 510 C470 470 570 460 650 520 C740 460 900 420 1060 490 C1120 465 1180 470 1220 490 V600 Z"/></clipPath>
+    </defs>
+    <rect width="1200" height="600" fill="url(#sg)"/>
+    <g id="stars" style="fill:var(--ink)"></g>
+    <g id="met"></g>
+    <circle cx="760" cy="150" r="9" fill="none" stroke-width="2" style="stroke:var(--acc)"/>
+    <text x="738" y="128" text-anchor="end" class="lb">Tâm phát xạ · Song Tử</text>
+    <circle cx="330" cy="280" r="15" mask="url(#mm)" style="fill:var(--acc)"/>
+    <text x="330" y="250" text-anchor="middle" class="lb">Trăng non</text>
+    <path style="fill:var(--h1)" d="M0 600 V330 C150 285 260 300 380 320 C500 262 640 268 760 300 C880 245 1040 255 1200 300 V600 Z"/>
+    <path style="fill:var(--h2)" d="M0 600 V420 C120 350 250 350 350 400 C450 340 590 335 690 405 C800 345 960 335 1060 395 C1120 370 1170 368 1200 378 V600 Z"/>
+    <path style="fill:var(--h3)" d="M-20 600 V520 C60 470 240 440 400 510 C470 470 570 460 650 520 C740 460 900 420 1060 490 C1120 465 1180 470 1220 490 V600 Z"/>
+    <g id="rows" clip-path="url(#nc)" fill="none" stroke-width="3" style="stroke:var(--row)"></g>
+  </svg>
+  <div class="hin"><div>
+    <h1>Geminids trên đồi chè Long Cốc</h1>
+    <p>Đêm đẹp nhất: <b>Chủ nhật 13/12 → rạng sáng thứ Hai 14/12</b>. Chụp <b>21h–1h30</b>.</p>
+  </div></div>
+</section>
+
+<section class="keys band" aria-label="Thông số chụp sao băng">
+  <div class="in">
+    <p class="cap">Sao băng · X-T2 + Sigma 18-50 · chế độ M</p>
+    <div class="kg">
+      <div><b>18mm</b><span>tiêu cự</span></div>
+      <div><b>f/2.8</b><span>khẩu</span></div>
+      <div><b>15"</b><span>tốc độ (SS)</span></div>
+      <div><b>3200</b><span>ISO</span></div>
+      <div><b>4000K</b><span>WB cố định</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="lich" class="band">
+  <div class="in">
+    <h2>Lịch trình một đêm</h2>
+    <div class="cols">
+      <ol class="tl" id="tl">
+        <li data-a="990" data-b="1050"><time>16h30</time><div><b>Đến đồi, dựng chân máy</b><span>Chụp hoàng hôn, mặt trời lặn khoảng 17h15</span></div></li>
+        <li data-a="1050" data-b="1080"><time>17h30</time><div><b>Giờ xanh: chụp tiền cảnh</b><span>Chỉ ghép được nếu để yên máy và zoom tới 21h. Muốn chụp trăng lúc 18h30 thì để tới 21h chụp tiền cảnh</span></div></li>
+        <li data-a="1080" data-b="1110"><time>18h</time><div><b>Ăn tối, mặc ấm</b><span>Kiểm tra pin, thẻ, miếng dán giữ nhiệt</span></div></li>
+        <li data-a="1110" data-b="1260"><time>18h30</time><div><b>Trăng non phía Tây Nam</b><span>Chụp trăng non với đồi chè bằng Sigma ở 50mm. Để ý vệt dài sượt sát chân trời (earthgrazer)</span></div></li>
+        <li data-a="1260" data-b="1440"><time>21h</time><div><b>Chụp tiền cảnh, rồi bật Interval</b><span>Trăng đã lặn. Tiền cảnh phơi 3–4 phút, đổi lại 15", ISO 3200, rồi để máy chạy đến 1h30</span></div></li>
+        <li data-a="0" data-b="90"><time>0h</time><div><b>Sao băng nhiều dần</b><span>Tâm phát xạ lên cao, có thể đổi khung sang hướng Nam</span></div></li>
+        <li data-a="90" data-b="120"><time>1h30</time><div><b>Dừng chụp, thu máy, lau sương</b><span>Muốn thêm vệt thì kéo đến 2h30–3h: khoảng 2h–4h nhiều vệt nhất</span></div></li>
+        <li data-a="120" data-b="315"><time>2h</time><div><b>Ngủ</b><span>Đặt báo thức khoảng 5h15, sạc pin bằng sạc dự phòng</span></div></li>
+        <li data-a="315" data-b="345"><time>5h15</time><div><b>Dậy, ra điểm ngắm biển mây</b><span>Lắp lại máy, bố cục cho bình minh</span></div></li>
+        <li data-a="345" data-b="450"><time>5h45</time><div><b>Giờ xanh, bình minh, biển mây</b><span>Mặt trời mọc khoảng 6h25</span></div></li>
+      </ol>
+      <div>
+        <h3>Bầu trời hai đêm cuối tuần</h3>
+        <ul class="facts">
+          <li><b>Đỉnh 14/12</b>, khoảng 12h45–21h giờ Việt Nam (các nguồn lệch nhau). Đỉnh kéo dài nhiều giờ.</li>
+          <li><b>Trăng 16–20%</b>, lặn khoảng 20h30–21h, sau đó trời tối hẳn.</li>
+          <li><b>Tâm phát xạ</b> mọc phía Đông Bắc khoảng 18h30, gần đỉnh đầu khoảng 2h.</li>
+          <li><b>40–80 vệt/giờ</b> lúc cao điểm nếu trời tối (ước tính).</li>
+          <li><b>Đêm thứ Bảy 12/13</b> vẫn có sao băng, nhưng chỉ khoảng một nửa.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="saobang" class="band">
+  <div class="in">
+    <h2>Setting sao băng · Sigma 18mm</h2>
+    <div class="cols">
+      <dl class="kv">
+        <dt>Chế độ</dt><dd><b>M</b><span>Vòng ISO để 3200. Cần dưới vòng ISO để S, cần dưới vòng tốc độ để Multi</span></dd>
+        <dt>Khẩu</dt><dd><b>f/2.8</b><span>Sigma không có vòng khẩu, chỉnh bằng bánh xe trước. Thử một tấm f/2.8 và một tấm f/3.2, phóng to góc ảnh: sao méo kiểu cánh chim thì dùng f/3.2 và tăng ISO 1/3 nấc</span></dd>
+        <dt>Tốc độ (SS)</dt><dd><b>15"</b><span>Vòng tốc độ để T, xoay bánh xe sau tới 15". Phải có dấu ": số 15 không có dấu là 1/15 giây, ảnh sẽ đen. Muốn sao tròn hơn thì dùng 13"</span></dd>
+        <dt>ISO</dt><dd><b>3200</b><span>1600 nếu trời bị ánh đèn làm sáng · 6400 nếu rất tối</span></dd>
+        <dt>WB</dt><dd><b>4000K</b><span>Cố định, không dùng Auto, để các tấm cùng màu khi ghép</span></dd>
+        <dt>Histogram</dt><dd><b>Đỉnh ở 1/4–1/3</b><span>Tính từ bên trái</span></dd>
+        <dt>Ảnh</dt><dd><b>Chỉ RAW</b><span>RAW Recording: Lossless compressed. Không lưu JPEG ban đêm cho đỡ tốn thẻ</span></dd>
+        <dt>Khe thẻ</dt><dd><b>Sequential</b><span>Thẻ 1 đầy thì máy ghi tiếp sang thẻ 2. 21h–1h30 ≈ 950 tấm ≈ 29–31GB, gần đầy một thẻ 32GB. Phần còn lại để chụp buổi sáng</span></dd>
+        <dt>Chụp liên tục</dt><dd><b>17s · ∞ tấm</b><span>Interval Timer Shooting, Start Waiting Time để 0</span></dd>
+      </dl>
+      <div>
+        <div class="box">
+          <h3>Lấy nét</h3>
+          <ol class="steps">
+            <li>Gạt núm trước máy sang <b>M</b>, zoom hết cỡ về <b>18mm</b>.</li>
+            <li>Xoay vòng nét tới khi vạch trên thước ở gần <b>∞</b>.</li>
+            <li>Đưa ô vuông vào ngôi sao sáng gần giữa khung.</li>
+            <li><b>Bấm lún</b> bánh xe sau để phóng to, đừng xoay. Bật Focus Check thì chỉ cần xoay vòng nét là máy tự phóng.</li>
+            <li>Xoay nhẹ đến khi sao nhỏ nhất.</li>
+          </ol>
+          <p><b>Không tắt máy sau khi lấy nét.</b> Ống lấy nét điện tử có thể mất nét khi tắt nguồn hoặc thay pin.</p>
+        </div>
+        <div class="box">
+          <h3>Bố cục</h3>
+          <ul class="plain">
+            <li>Hướng máy <b>lệch 30–60°</b> khỏi tâm phát xạ, vệt sẽ dài hơn.</li>
+            <li><b>Trước 0h:</b> hướng Đông hoặc Đông Bắc, qua đồi chè.</li>
+            <li><b>Sau 0h:</b> quay về hướng Nam, lấy thêm Orion và Sirius.</li>
+            <li>1/3 đồi chè, 2/3 bầu trời. Giữ nguyên chân máy, trừ khi chủ động đổi khung lúc 0h.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Tốc độ tối đa theo hướng chĩa máy</h3>
+          <ul class="bars">
+            <li><div class="lab"><span>Hướng Nam · Orion, Sirius</span><b>14s</b></div><div class="tr"><i style="width:70%"></i></div></li>
+            <li><div class="lab"><span>Tâm phát xạ Song Tử</span><b>14s</b></div><div class="tr"><i style="width:70%"></i></div></li>
+            <li><div class="lab"><span>Hướng Bắc · gần sao Bắc Cực</span><b>15–18s</b></div><div class="tr"><i style="width:75%"></i><i style="left:75%;width:15%"></i></div></li>
+          </ul>
+          <p class="fine">Ở 18mm, cho phép sao trôi tối đa 7 pixel (theo bảng của tb-photography). Muốn sao nét hơn: giảm 2s để nét thêm khoảng 1 pixel.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cols" style="margin-top:clamp(24px,3vw,44px)">
+      <div>
+        <h3>Kiểm tra menu trước khi bấm</h3>
+        <ul class="chk" data-list="m">
+          <li><label><input type="checkbox" id="c-uv"><span><b>Đã tháo kính lọc UV</b><small>Tháo trước khi lấy nét. Kính lọc dễ gây bóng ma và đọng sương</small></span></label></li>
+          <li><label><input type="checkbox" id="c-inf"><span><b>Thước nét ở gần ∞</b><small>Rồi phóng to một ngôi sao để chỉnh lần cuối</small></span></label></li>
+          <li><label><input type="checkbox" id="c-lnr"><span><b>Long Exposure NR: <i class="off">TẮT</i></b><small>Bật thì mỗi tấm chờ thêm 15 giây, mất khoảng nửa số sao băng</small></span></label></li>
+          <li><label><input type="checkbox" id="c-card"><span><b>Chỉ RAW · Card Slot: Sequential</b><small>Màn hình báo còn ít nhất khoảng 950 tấm</small></span></label></li>
+          <li><label><input type="checkbox" id="c-drive"><span><b>Cần dưới vòng ISO: S</b><small>Dễ gạt nhầm khi xoay vòng trong tối</small></span></label></li>
+          <li><label><input type="checkbox" id="c-ms"><span><b>Shutter Type: MS</b><small>Màn trập cơ</small></span></label></li>
+          <li><label><input type="checkbox" id="c-afl"><span><b>AF Illuminator: <i class="off">TẮT</i></b><small>Đèn trợ sáng lấy nét ở mặt trước máy</small></span></label></li>
+          <li><label><input type="checkbox" id="c-face"><span><b>Face Detection: <i class="off">TẮT</i></b></span></label></li>
+          <li><label><input type="checkbox" id="c-apo"><span><b>Auto Power Off: <i class="off">TẮT</i></b><small>Máy tự tắt có thể làm mất nét</small></span></label></li>
+          <li><label><input type="checkbox" id="c-perf"><span><b>Performance: Normal</b><small>Boost chỉ tốn pin, không làm ảnh đẹp hơn</small></span></label></li>
+          <li><label><input type="checkbox" id="c-disp"><span><b>Image Disp.: <i class="off">TẮT</i></b></span></label></li>
+          <li><label><input type="checkbox" id="c-prev"><span><b>Preview Exp./WB in Manual Mode: <i class="off">TẮT</i></b><small>Khung ngắm sáng hơn, dễ bố cục</small></span></label></li>
+          <li><label><input type="checkbox" id="c-lcd"><span><b>View Mode: EVF Only + Eye Sensor</b><small>Màn sau tắt, đỡ tốn pin. Cần màn sau thì bấm nút VIEW MODE. Độ sáng LCD để thấp nhất</small></span></label></li>
+          <li><label><input type="checkbox" id="c-test"><span><b>Đã chụp thử</b><small>Xem histogram, phóng to kiểm tra nét</small></span></label></li>
+          <li><label><input type="checkbox" id="c-int"><span><b>Đã bật Interval</b></span></label></li>
+        </ul>
+        <button type="button" class="btn" data-reset="m">Bỏ đánh dấu</button>
+      </div>
+      <div>
+        <div class="box">
+          <h3>Ảnh tiền cảnh để ghép</h3>
+          <dl class="kv">
+            <dt>Ngay trước 21h</dt><dd><b>f/2.8 · ISO 800 · 3–4 phút</b><span>Nên chọn cách này. Vòng tốc độ để B, giữ nút bằng remote. Khung hình khớp luôn với ảnh trời</span></dd>
+            <dt>Giờ xanh</dt><dd><b>f/5.6 · ISO 400 · 2–8"</b><span>Đồi rõ và màu đẹp, nhưng phải để yên máy và zoom tới 21h</span></dd>
+          </dl>
+          <p class="fine">Đồi đứng yên nên phơi lâu được, trời thì không. Ghép ba phần: đồi từ tấm này, trời từ một tấm 15", vệt sao băng từ các tấm khác. Chụp xong nhớ đổi lại 15", ISO 3200.</p>
+        </div>
+        <div class="box">
+          <h3>Ba thứ dễ làm hỏng buổi chụp</h3>
+          <ul class="plain">
+            <li><b>Sương đọng ống kính.</b> Quấn miếng dán giữ nhiệt quanh vòng gần mặt kính nhất, phía sau ngàm loa che, giữ bằng hai dây chun. Đừng dán keo vào ống và đừng để lấn ra trước mặt kính. Quấn xong mới lấy nét. Kiểm tra ống khoảng 30 phút một lần.</li>
+            <li><b>Hết pin.</b> Trời khoảng 10°C hoặc lạnh hơn, chụp 21h–1h30 cần khoảng 3–4 pin. Tốt nhất là pin giả cắm sạc dự phòng, hoặc grip VPB-XT2 (ba pin, tự chuyển không ngắt). Đế chân máy có thể che nắp pin ở đáy X-T2. Cách thay pin: xem mục Trong đêm.</li>
+            <li><b>Gió trên đồi.</b> Treo balo vào móc dưới chân máy, buộc gọn dây đeo máy để không đập vào máy. Dùng đèn đội đầu ánh đỏ.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="may" class="band" style="border-top:1px solid var(--line)">
+  <div class="in">
+    <h2>Cài đặt máy X-T2</h2>
+    <p>Bộ ban đêm đã cài xong ngày 12/12. Cột Ngày là những gì cần đổi vào buổi sáng.</p>
+    <div class="cols">
+      <div style="overflow-x:auto">
+        <table class="set">
+          <thead><tr><th scope="col">Mục</th><th scope="col" class="n">Đêm</th><th scope="col" class="d">Ngày</th></tr></thead>
+          <tbody>
+          <tr class="g"><th colspan="3">Vòng và cần gạt</th></tr>
+          <tr><th scope="row">Tốc độ</th><td>T, 15"</td><td>A, hoặc theo cảnh</td></tr>
+          <tr><th scope="row">ISO</th><td>3200</td><td>Từ 400</td></tr>
+          <tr><th scope="row">Cần dưới vòng ISO (Drive)</th><td>S</td><td>S · biển mây: BKT · người đi lại: CL</td></tr>
+          <tr><th scope="row">Cần dưới vòng tốc độ (đo sáng)</th><td>Multi</td><td>Multi</td></tr>
+          <tr><th scope="row">Núm S / C / M</th><td>M</td><td>S · người đi lại: C</td></tr>
+          <tr class="g"><th colspan="3">Image Quality Setting</th></tr>
+          <tr><th scope="row">Image Quality</th><td>RAW</td><td>FINE+RAW</td></tr>
+          <tr><th scope="row">RAW Recording</th><td>Lossless Compressed</td><td>Lossless Compressed</td></tr>
+          <tr><th scope="row">Dynamic Range</th><td>100%</td><td>200%</td></tr>
+          <tr><th scope="row">White Balance</th><td>K, 4000K</td><td>Theo recipe</td></tr>
+          <tr><th scope="row">Film Simulation đến Noise Reduction</th><td>Theo C4</td><td>Theo C1–C3, C6</td></tr>
+          <tr><th scope="row">Long Exposure NR</th><td><i class="off">TẮT</i></td><td><i class="off">TẮT</i></td></tr>
+          <tr><th scope="row">Lens Modulation Optimizer</th><td><i class="off">TẮT</i></td><td><i class="off">TẮT</i></td></tr>
+          <tr><th scope="row">Color Space</th><td>sRGB</td><td>sRGB</td></tr>
+          <tr class="g"><th colspan="3">AF/MF Setting</th></tr>
+          <tr><th scope="row">AF Mode</th><td>Không dùng</td><td>Single Point · người đi lại: Zone</td></tr>
+          <tr><th scope="row">Focus Check</th><td><i class="on">BẬT</i></td><td><i class="on">BẬT</i></td></tr>
+          <tr><th scope="row">Face/Eye Detection</th><td><i class="off">TẮT</i></td><td>Chỉ bật khi chụp người</td></tr>
+          <tr><th scope="row">Pre-AF</th><td><i class="off">TẮT</i></td><td><i class="off">TẮT</i></td></tr>
+          <tr><th scope="row">AF Illuminator</th><td><i class="off">TẮT</i></td><td><i class="off">TẮT</i></td></tr>
+          <tr class="g"><th colspan="3">Shooting Setting và Set Up</th></tr>
+          <tr><th scope="row">Interval Timer</th><td>17s · ∞ · chờ 0</td><td>Đã dừng</td></tr>
+          <tr><th scope="row">Shutter Type</th><td>MS</td><td>MS</td></tr>
+          <tr><th scope="row">Card Slot Setting</th><td>Sequential</td><td>Sequential</td></tr>
+          <tr><th scope="row">Performance</th><td>Normal</td><td>Normal</td></tr>
+          <tr><th scope="row">Auto Power Off</th><td><i class="off">TẮT</i></td><td>Tuỳ bạn</td></tr>
+          <tr><th scope="row">View Mode</th><td>EVF Only + Eye Sensor</td><td>Eye Sensor</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h3>Màn hình đúng sẽ trông thế này</h3>
+        <figure>
+          <svg class="lcd" viewBox="0 0 420 260" role="img" aria-label="Màn hình X-T2 khi cài đúng cho ban đêm: thẻ 1 và 2, RAW, K, DR100, MF, vạch trên thước nét ở gần vô cực, M, SS 15 giây, F2.8, ISO 3200.">
+            <g fill="none" style="stroke:var(--soft)" stroke-width="1.5"><rect x="186" y="78" width="48" height="48"/><rect x="262" y="16" width="22" height="24"/><rect x="290" y="16" width="22" height="24"/><rect x="14" y="176" width="40" height="28"/><path d="M70 208H400"/></g>
+            <path d="M14 102H406" style="stroke:var(--on,var(--ink))" stroke-width="2"/>
+            <text x="273" y="35" text-anchor="middle" class="s">1</text><text x="301" y="35" text-anchor="middle" class="s">2</text>
+            <text x="404" y="36" text-anchor="end" class="v">RAW</text>
+            <text x="404" y="72" text-anchor="end" class="v">K</text>
+            <text x="404" y="140" text-anchor="end" class="v">DR100</text>
+            <text x="34" y="197" text-anchor="middle" class="v">MF</text>
+            <text x="78" y="196" class="s" text-anchor="middle">0.1</text><text x="120" y="196" class="s" text-anchor="middle">0.5</text><text x="162" y="196" class="s" text-anchor="middle">1.0</text><text x="204" y="196" class="s" text-anchor="middle">2.0</text><text x="246" y="196" class="s" text-anchor="middle">3.0</text><text x="288" y="196" class="s" text-anchor="middle">5.0</text><text x="334" y="196" class="s" text-anchor="middle">10m</text><text x="388" y="196" class="s" text-anchor="middle">∞</text>
+            <path d="M380 202h10v12h-10z" style="fill:var(--acc)"/>
+            <text x="16" y="244" class="v">M</text><text x="70" y="244" class="v">SS 15"</text><text x="190" y="244" class="v">F2.8</text><text x="404" y="244" text-anchor="end" class="v">ISO 3200</text>
+          </svg>
+          <figcaption class="fine" style="margin-top:8px">Vạch trên thước nét phải ở gần ∞. Nằm ở 0.1 là đang nét vào vật cách 10cm, sao sẽ mờ hết.</figcaption>
+        </figure>
+        <div class="box" style="margin-top:20px">
+          <h3>Sáng hôm sau, đổi lại</h3>
+          <ul class="chk" data-list="s">
+          <li><label><input type="checkbox" id="s-int"><span><b>Đã dừng Interval, tháo dây chun ở vòng zoom</b></span></label></li>
+          <li><label><input type="checkbox" id="s-iq"><span><b>Image Quality: FINE+RAW</b><small>Ô C không lưu mục này, phải tự đổi</small></span></label></li>
+          <li><label><input type="checkbox" id="s-c"><span><b>Gọi recipe C1 cho bình minh</b><small>Select Custom Setting, rồi xem lại WB</small></span></label></li>
+          <li><label><input type="checkbox" id="s-iso"><span><b>ISO từ 400</b><small>DR200 cần ISO từ 400 trở lên</small></span></label></li>
+          <li><label><input type="checkbox" id="s-t"><span><b>Vòng tốc độ rời khỏi T</b></span></label></li>
+          <li><label><input type="checkbox" id="s-af"><span><b>Núm trước máy: S</b></span></label></li>
+          <li><label><input type="checkbox" id="s-vm"><span><b>View Mode: Eye Sensor</b></span></label></li>
+          </ul>
+          <button type="button" class="btn" data-reset="s">Bỏ đánh dấu</button>
+        </div>
+        <div class="box">
+          <h3>Nên biết</h3>
+          <ul class="plain">
+            <li><b>RAW không bị đổi bởi</b> màu giả lập, Grain, Highlight, Shadow, Color, Sharpness, Noise Reduction và WB. Chúng chỉ đổi ảnh xem trên máy.</li>
+            <li><b>RAW bị ảnh hưởng bởi</b> ISO, tốc độ, khẩu, nét, Long Exposure NR và Dynamic Range.</li>
+            <li><b>Lens Modulation Optimizer</b> không bấm được khi gắn Sigma là bình thường.</li>
+            <li><b>Đo sáng</b> chỉ có tác dụng khi tắt Face/Eye Detection.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tam" class="band" style="border-top:1px solid var(--line)">
+  <div class="in">
+    <h2>Tìm tâm phát xạ</h2>
+    <p>Tâm phát xạ là điểm mà mọi vệt sao băng trông như tỏa ra từ đó. Của Geminids nằm sát sao Castor, chòm Song Tử.</p>
+    <div class="cols tamg">
+      <figure>
+        <svg class="map" viewBox="0 0 420 316" role="img" aria-label="Kẻ đường từ sao Rigel qua sao Betelgeuse của chòm Orion, kéo tiếp gần gấp đôi về phía Đông Bắc là tới Castor và Pollux. Tâm phát xạ nằm sát Castor.">
+          <g fill="none" style="stroke:var(--soft)" stroke-width="1" opacity=".6"><path d="M242 112L254 66L295 82L351 61L352 117L304 98L242 112M295 82L304 98"/><path d="M299 42L296 74"/><path d="M54 175L61 202"/></g>
+          <g fill="none" style="stroke:var(--ink)" stroke-width="2" stroke-dasharray="6 5"><path d="M351 61L250 108"/><path d="M234 117L88 204"/></g>
+          <path d="M98 190L85 206L105 204" fill="none" style="stroke:var(--ink)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+          <g style="stroke:var(--acc)" stroke-width="2.5" stroke-linecap="round"><path d="M169 252L236 274"/><path d="M263 242L332 250"/><path d="M70 108L73 58"/></g>
+          <circle cx="65" cy="218" r="14" fill="none" style="stroke:var(--acc)" stroke-width="2"/>
+          <g style="fill:var(--acc)"><circle cx="351" cy="61" r="5" style="fill:var(--rig,var(--acc))"/><circle cx="242" cy="112" r="5" style="fill:var(--bet,var(--acc))"/><circle cx="254" cy="66" r="3"/><circle cx="352" cy="117" r="3"/><circle cx="295" cy="82" r="3.5"/><circle cx="300" cy="90" r="3.5"/><circle cx="304" cy="98" r="3.5"/><circle cx="67" cy="224" r="4"/><circle cx="86" cy="244" r="4.5"/></g>
+          <text x="299" y="34" text-anchor="middle">Ba sao thẳng hàng</text>
+          <text x="361" y="58">Rigel</text>
+          <text x="231" y="100" text-anchor="end">Betelgeuse (cam)</text>
+          <text x="304" y="150" text-anchor="middle" style="font-weight:800">Chòm Orion</text>
+          <text x="173" y="200">Kéo tiếp gần gấp đôi</text>
+          <text x="12" y="168" class="hi">Tâm phát xạ</text>
+          <text x="57" y="252" text-anchor="end">Castor</text>
+          <text x="98" y="250">Pollux</text>
+          <text x="12" y="304" class="dir">Đông Bắc</text>
+          <text x="165" y="304" class="dir" text-anchor="middle">Đông</text>
+          <text x="360" y="304" class="dir" text-anchor="middle">Đông Nam</text>
+        </svg>
+        <figcaption class="fine" style="margin-top:8px">Nhìn về hướng Đông từ Long Cốc, khoảng 22h.</figcaption>
+      </figure>
+      <div>
+        <h3>Tìm bằng mắt</h3>
+        <ol class="steps">
+          <li>Nhìn về phía Đông, tìm <b>ba sao thẳng hàng, cách đều nhau</b>: thắt lưng của chòm Orion.</li>
+          <li>Hai bên ba sao này có hai ngôi rất sáng: <b>Rigel</b> (trắng xanh) và <b>Betelgeuse</b> (cam).</li>
+          <li>Kẻ đường từ Rigel qua Betelgeuse, <b>kéo tiếp gần gấp đôi</b>, hơi chếch xuống.</li>
+          <li>Gặp hai sao sáng cách nhau khoảng ba ngón tay: <b>Castor và Pollux</b>.</li>
+        </ol>
+        <p><b>Dùng điện thoại:</b> mở Stellarium, tìm "Castor" rồi giơ máy lên trời đi theo chỉ dẫn. Bật chế độ ban đêm màu đỏ.</p>
+        <p><b>Hướng máy:</b> từ tâm phát xạ lệch ra khoảng 3–6 nắm tay, về phía có đồi chè đẹp và trời tối. Không cần căn chính xác.</p>
+      </div>
+      <div class="box">
+        <h3>Độ cao của tâm phát xạ theo giờ</h3>
+        <ul class="bars">
+          <li><div class="lab"><span>21h</span><b>22° · 2 nắm tay</b></div><div class="tr"><i style="width:24%"></i></div></li>
+          <li><div class="lab"><span>22h</span><b>35° · 3–4 nắm tay</b></div><div class="tr"><i style="width:39%"></i></div></li>
+          <li><div class="lab"><span>0h</span><b>60° · 6 nắm tay</b></div><div class="tr"><i style="width:67%"></i></div></li>
+          <li><div class="lab"><span>1h30</span><b>72° · gần đỉnh đầu</b></div><div class="tr"><i style="width:80%"></i></div></li>
+        </ul>
+        <p class="fine">Thanh đầy là đỉnh đầu (90°). Một nắm tay khi duỗi thẳng tay khoảng 10°, đếm từ chân trời lên. Hướng: Đông Bắc, từ 21h đến 0h hơi lệch về Đông.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dem" class="band" style="border-top:1px solid var(--line)">
+  <div class="in">
+    <h2>Quy trình trong đêm</h2>
+    <div class="cols">
+      <div>
+        <h3>Bắt đầu, khoảng 21h</h3>
+        <ol class="steps">
+          <li>Lấy nét, chụp thử, xem histogram và độ nét.</li>
+          <li>Chụp tấm tiền cảnh 3–4 phút, rồi đổi lại <b>15", ISO 3200</b>.</li>
+          <li>Menu ▸ Shooting Setting ▸ <b>Interval Timer Shooting</b>.</li>
+          <li>Interval <b>00:00:17</b>, số tấm <b>∞</b>.</li>
+          <li>Start Waiting Time <b>0</b> rồi bấm MENU/OK. Máy chụp liên tục: 15 giây phơi, khoảng 2 giây nghỉ.</li>
+          <li>Đợi 3 phút xem đã được khoảng 10 tấm chưa.</li>
+          <li>Ghi lại số ảnh lúc bắt đầu, để sau biết tấm nào thuộc đợt nào.</li>
+        </ol>
+        <h3 style="margin-top:24px">Dừng giữa chừng</h3>
+        <ol class="steps">
+          <li>Đợi tiếng "tách" báo tấm đang chụp đã xong.</li>
+          <li>Bấm <b>MENU/OK</b> trong khoảng 2 giây nghỉ.</li>
+          <li>Không được thì gạt công tắc về <b>OFF</b>, cũng ngay sau tiếng "tách". Bật lại phải lấy nét lại.</li>
+        </ol>
+        <p class="fine">Hướng dẫn của Fujifilm không ghi cách dừng, nên thử trước ở nhà với 2–3 tấm.</p>
+
+        <h3 style="margin-top:24px">Trong lúc máy chạy</h3>
+        <ul class="plain">
+          <li><b>Đừng chạm vào chân máy</b>, đừng đi lại sát chân máy. Lúc dựng, ấn chặt các chân xuống đất mềm.</li>
+          <li><b>Không rọi đèn vào khung hình.</b> Lỡ rọi thì chỉ hỏng vài tấm, hậu kỳ bỏ đi.</li>
+          <li><b>Ở gần máy</b>, đề phòng gió quật đổ hoặc mất đồ.</li>
+          <li>Nằm ngắm sao băng bằng mắt, máy tự lo phần chụp.</li>
+        </ul>
+
+        <h3 style="margin-top:24px">Đổi bố cục lúc 0h?</h3>
+        <ul class="plain">
+          <li><b>Đơn giản nhất:</b> giữ nguyên một khung suốt buổi chụp, ghép dễ nhất.</li>
+          <li><b>Đẹp hơn:</b> đổi một lần lúc 0h theo hướng ở mục Bố cục, rồi chụp tấm tiền cảnh mới (setting "Ngay trước 21h").</li>
+        </ul>
+
+        <h3 style="margin-top:24px">Kết thúc, khoảng 1h30</h3>
+        <p>Dừng Interval, xem nhanh vài tấm để chắc là có ảnh. Nếu chưa có tấm tiền cảnh cho khung đang chụp, chụp một tấm theo setting "Ngay trước 21h" trước khi tháo máy.</p>
+      </div>
+      <div>
+        <div class="box">
+          <h3>Vòng kiểm tra, 30–45 phút một lần</h3>
+          <ul class="chk" data-list="k">
+            <li><label><input type="checkbox" id="k-dew"><span><b>Ống kính không đọng sương</b><small>Soi đèn đỏ nghiêng vào ống. Có sương thì thấm nhẹ bằng khăn khô, đừng hà hơi, rồi kiểm tra miếng dán giữ nhiệt</small></span></label></li>
+            <li><label><input type="checkbox" id="k-bat"><span><b>Pin còn trên 1 vạch</b><small>Còn 1 vạch thì chủ động thay, đừng đợi máy tắt</small></span></label></li>
+            <li><label><input type="checkbox" id="k-run"><span><b>Máy vẫn đang chụp</b><small>Nghe tiếng màn trập, số ảnh còn tăng. Thẻ đầy hoặc hết pin thì máy tự dừng</small></span></label></li>
+            <li><label><input type="checkbox" id="k-frame"><span><b>Khung hình không lệch</b><small>Lệch do chân lún hoặc gió: chỉnh lại thì phải chụp lại tấm tiền cảnh</small></span></label></li>
+          </ul>
+          <button type="button" class="btn" id="kdone">Xong vòng kiểm tra</button>
+          <p class="fine" id="klast" style="margin-top:10px">Chưa có vòng kiểm tra nào.</p>
+        </div>
+        <div class="box">
+          <h3>Thay pin</h3>
+          <ol class="steps">
+            <li>Dừng Interval, tắt máy, thay pin.</li>
+            <li><b>Lấy nét lại</b>, vì Sigma có thể mất vị trí nét khi tắt nguồn.</li>
+            <li>Chụp thử một tấm, phóng to kiểm tra.</li>
+            <li>Bật lại Interval.</li>
+          </ol>
+          <p class="fine">Mất khoảng 2–3 phút, có thể lỡ vài vệt. Dùng pin giả cắm sạc dự phòng thì không phải thay pin giữa chừng.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ngay" class="band" style="border-top:1px solid var(--line)">
+  <div class="in">
+    <h2>Setting ban ngày</h2>
+    <ul class="scn">
+      <li><b>Biển mây, bình minh toàn cảnh</b><span class="ln">Sigma 18–35mm</span><span>Chế độ A · f/8 · ISO 400 · chân máy · AF-S Single Point · Drive BKT, 3 tấm ±1EV. Ngược nắng: bù sáng −1/3 đến −2/3</span></li>
+      <li><b>Nén các lớp đồi chè trong sương</b><span class="ln">Sigma 50mm</span><span>f/5.6–8 · ISO 400 · AF-S Single Point · tốc độ từ 1/250</span></li>
+      <li><b>Chân dung giữa luống chè</b><span class="ln">Sigma 50mm</span><span>f/2.8 · AF-S Single Point, bật nhận diện mặt và mắt · tốc độ từ 1/500. Ngược sáng lúc 7–8h: bù sáng +2/3</span></li>
+      <li><b>Người hái chè</b><span class="ln">Sigma 35–50mm</span><span>f/4 · AF-C Zone · Drive CL · 1/500</span></li>
+      <li><b>Giọt sương, búp chè</b><span class="ln">Sigma 18mm</span><span>Đặt máy cách khoảng 12–15cm · f/4–5.6</span></li>
+    </ul>
+    <p style="margin-top:16px" class="soft">ISO 400 để dùng được DR200 của các recipe. Nếu không dùng recipe thì để ISO 200, DR100. Kính lọc UV gắn lại được vào ban ngày, trừ khi chụp thẳng vào mặt trời. Nếu có kính lọc phân cực CPL (ren 55mm cho Sigma), lá chè sẽ xanh và trời sẽ đậm hơn nhiều.</p>
+  </div>
+</section>
+
+<section id="recipe" class="band">
+  <div class="in">
+    <h2>Recipe màu cho X-T2</h2>
+    <ul class="notes soft">
+      <li>Lưu vào Menu ▸ Image Quality Setting ▸ Edit/Save Custom Setting. Gọi lại bằng Select Custom Setting. Ô C không lưu Image Quality.</li>
+      <li>WB Shift có thể được nhớ theo kiểu WB chứ không theo ô C, nên C2 và C3 dùng chung một mức lệch. Khi đổi ô C, kiểm tra lại WB.</li>
+      <li>DR200 cần ISO từ 400: đặt ISO Auto tối thiểu 400.</li>
+      <li>Recipe chỉ áp lên JPEG. RAW giữ nguyên, áp lại được bằng chuyển đổi RAW trong máy hoặc Fujifilm X RAW Studio.</li>
+    </ul>
+    <div class="rg">
+      <article class="rc" style="--c:#ffb48c">
+        <h3><i>C1</i>Sương sớm<span class="tag">Ngày</span></h3>
+        <p class="use">Bình minh, biển mây</p>
+        <p class="fs">Astia</p>
+        <dl><dt>DR</dt><dd>DR200</dd><dt>Highlight</dt><dd>−1</dd><dt>Shadow</dt><dd>−1</dd><dt>Color</dt><dd>+2</dd><dt>Sharpness</dt><dd>0</dd><dt>NR</dt><dd>−3</dd><dt>Grain</dt><dd>Weak</dd><dt>WB</dt><dd>Daylight R+2 B−3</dd><dt>Bù sáng</dt><dd>+1/3</dd></dl>
+        <p class="feel">Trong, xanh chè mềm, nắng vàng nhẹ</p>
+      </article>
+      <article class="rc" style="--c:#c3d64e">
+        <h3><i>C2</i>Nắng chè<span class="tag">Ngày</span></h3>
+        <p class="use">Ngày nắng, người hái chè</p>
+        <p class="fs">Classic Chrome</p>
+        <dl><dt>DR</dt><dd>DR200</dd><dt>Highlight</dt><dd>−1</dd><dt>Shadow</dt><dd>+2</dd><dt>Color</dt><dd>+3</dd><dt>Sharpness</dt><dd>0</dd><dt>NR</dt><dd>−4</dd><dt>Grain</dt><dd>Strong</dd><dt>WB</dt><dd>Auto R+3 B−3</dd><dt>Bù sáng</dt><dd>0 đến +1/3</dd></dl>
+        <p class="feel">Film ấm, tương phản, hơi hoài cổ</p>
+      </article>
+      <article class="rc" style="--c:#ff9fb4">
+        <h3><i>C3</i>Chân dung<span class="tag">Ngày</span></h3>
+        <p class="use">Chân dung với Sigma ở 50mm</p>
+        <p class="fs">Pro Neg. Std</p>
+        <dl><dt>DR</dt><dd>DR200</dd><dt>Highlight</dt><dd>−1</dd><dt>Shadow</dt><dd>0</dd><dt>Color</dt><dd>+2</dd><dt>Sharpness</dt><dd>−1</dd><dt>NR</dt><dd>−2</dd><dt>Grain</dt><dd>Off</dd><dt>WB</dt><dd>Auto R+3 B−3</dd><dt>Bù sáng</dt><dd>+1/3 đến +2/3</dd></dl>
+        <p class="feel">Da sáng mịn, nền xanh dịu</p>
+      </article>
+      <article class="rc" style="--c:#7aa5ff">
+        <h3><i>C4</i>Đêm sao<span class="tag">Đêm</span></h3>
+        <p class="use">Bầu trời sao, sao băng (áp khi chuyển RAW sang JPEG)</p>
+        <p class="fs">Provia</p>
+        <dl><dt>DR</dt><dd>DR100</dd><dt>Highlight</dt><dd>+1</dd><dt>Shadow</dt><dd>0</dd><dt>Color</dt><dd>+1</dd><dt>Sharpness</dt><dd>−1</dd><dt>NR</dt><dd>0</dd><dt>Grain</dt><dd>Off</dd><dt>WB</dt><dd>4000K R+1 B0</dd></dl>
+        <p class="feel">Trời xanh đậm, sao nổi, đồi chè đen</p>
+      </article>
+      <article class="rc" style="--c:#35cdb6">
+        <h3><i>C5</i>Giờ xanh &amp; đèn bão<span class="tag">Đêm</span></h3>
+        <p class="use">Giờ xanh, lều trại, chân dung dưới đèn pin</p>
+        <p class="fs">Classic Chrome</p>
+        <dl><dt>DR</dt><dd>DR200</dd><dt>Highlight</dt><dd>+1</dd><dt>Shadow</dt><dd>+1</dd><dt>Color</dt><dd>+3</dd><dt>Sharpness</dt><dd>−1</dd><dt>NR</dt><dd>−2</dd><dt>Grain</dt><dd>Strong</dd><dt>WB</dt><dd>Incandescent R+2 B−2</dd></dl>
+        <p class="feel">Xanh teal kiểu phim điện ảnh, da vẫn ấm</p>
+      </article>
+      <article class="rc" style="--c:#cfd3d6">
+        <h3><i>C6</i>Sương đen trắng<span class="tag">Ngày</span></h3>
+        <p class="use">Sương mù, cảnh kịch tính</p>
+        <p class="fs">Acros+R</p>
+        <dl><dt>DR</dt><dd>DR200</dd><dt>Highlight</dt><dd>+1</dd><dt>Shadow</dt><dd>+2</dd><dt>Sharpness</dt><dd>+1</dd><dt>NR</dt><dd>−4</dd><dt>Grain</dt><dd>Weak</dd><dt>WB</dt><dd>Không ảnh hưởng</dd><dt>Bù sáng</dt><dd>+1/3</dd></dl>
+        <p class="feel">Các lớp sương nổi khối</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="hauky" class="band">
+  <div class="in">
+    <h2>Hậu kỳ sao băng</h2>
+    <div class="cols">
+      <div>
+        <h3>Chỉnh RAW trong Lightroom</h3>
+        <dl class="kv">
+          <dt>WB</dt><dd><b>3900–4200K</b><span>Tint +5 đến +10 để khử ánh xanh lá của bầu trời</span></dd>
+          <dt>Tone</dt><dd><b>Highlights −30 · Shadows +25</b><span>Whites +15 · Blacks −15</span></dd>
+          <dt>Presence</dt><dd><b>Clarity +10 · Dehaze +10–15</b><span>Vibrance +15</span></dd>
+          <dt>HSL Blue</dt><dd><b>Sat +10 · Lum −10</b></dd>
+          <dt>Khử nhiễu</dt><dd><b>Denoise AI</b><span>hoặc Luminance 30–40</span></dd>
+          <dt>Ống kính</dt><dd><b>Bật profile ống kính</b></dd>
+        </dl>
+      </div>
+      <div>
+        <div class="box">
+          <h3>Ghép ảnh</h3>
+          <ol class="steps">
+            <li>Chỉnh một tấm, đồng bộ cho cả loạt.</li>
+            <li>Lọc ra các tấm có sao băng.</li>
+            <li>Chồng thành layer trong Photoshop, chế độ <b>Lighten</b>, dùng mask giữ lại từng vệt.</li>
+            <li>Ghép đồi chè từ tấm tiền cảnh vào phần dưới.</li>
+            <li>Muốn các vệt tỏa ra từ một điểm: xoay từng layer cho sao khớp với tấm gốc.</li>
+          </ol>
+        </div>
+        <div class="box">
+          <h3>Làm video timelapse</h3>
+          <p>Nối khoảng 950 tấm của cả đêm ở 24 hình/giây được chừng 40 giây video. Dùng luôn loạt ảnh sao băng, không cần chụp thêm.</p>
+        </div>
+        <div class="box">
+          <h3>Vệt nào là sao băng?</h3>
+          <ul class="plain">
+            <li><b>Máy bay:</b> vệt đứt quãng, nhấp nháy.</li>
+            <li><b>Vệ tinh:</b> vệt mờ, đều từ đầu đến cuối.</li>
+            <li><b>Sao băng:</b> hai đầu nhọn, thường có màu xanh lá hoặc vàng.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="video" class="band" style="border-top:1px solid var(--line)">
+  <div class="in">
+    <h2>Video hướng dẫn</h2>
+    <p class="soft">Chọn theo tiêu đề và mô tả trên YouTube, chưa xem trực tiếp. Nên xem trước khi lên đồi vì ở đó sóng có thể yếu.</p>
+    <div class="cols">
+      <div>
+        <h3>Xem trước khi đi, theo thứ tự</h3>
+        <ol class="vid">
+          <li><a href="https://m.youtube.com/watch?v=_WfEtRPKGo8">4 bước chụp hình Milky Way cho người mới</a><small><span class="tag">Tiếng Việt</span>Phần cơ bản: chân máy, chế độ M, lấy nét vô cực, chụp RAW</small></li>
+          <li><a href="https://www.youtube.com/watch?v=QUmKeSCJjBI">Hướng dẫn kỹ thuật chụp ảnh Milky Way và gợi ý thiết bị</a><small><span class="tag">Tiếng Việt</span>Kỹ thuật và thiết bị chụp đêm</small></li>
+          <li><a href="https://www.youtube.com/watch?v=WlR-XrDhRIE">Perseids Meteor Shower Photography Class with Ian Norman</a><small><span class="tag">Tiếng Anh</span>Đầy đủ nhất về sao băng: kế hoạch, thiết bị, thông số, lấy nét, ghép ảnh. Quay cho Perseids nhưng áp dụng y hệt cho Geminids</small></li>
+          <li><a href="https://www.youtube.com/watch?v=TEhuEURa84s">How to Photograph the Geminids Meteor Shower 2024</a><small><span class="tag">Tiếng Anh</span>Riêng về Geminids, ngắn hơn</small></li>
+          <li><a href="https://www.youtube.com/watch?v=oGBql0Vb7WA">How to Photograph the Geminids Meteor Shower</a><small><span class="tag">Tiếng Anh</span>Riêng về Geminids</small></li>
+          <li><a href="https://www.youtube.com/watch?v=77tndWViFRg">Fuji's best settings for Astrophotography</a><small><span class="tag">Tiếng Anh</span>Menu máy Fuji cho chụp đêm</small></li>
+        </ol>
+      </div>
+      <div>
+        <h3>Xem sau chuyến đi, khi ghép ảnh</h3>
+        <ol class="vid">
+          <li><a href="https://www.youtube.com/watch?v=Gy5Wl2pg2ck">Photoshop Tutorial: How to Composite the Geminids Meteor Shower</a><small><span class="tag">Tiếng Anh</span>Ghép bằng mask, dùng ảnh Geminids làm ví dụ</small></li>
+          <li><a href="https://www.youtube.com/watch?v=HeqSO0KR0fg">How to Process Meteor Shower Radiant Composite Images</a><small><span class="tag">Tiếng Anh</span>Ghép để các vệt tỏa ra từ một điểm</small></li>
+          <li><a href="https://www.youtube.com/watch?v=uh561kt6j2c">A Simple Way to Make a Meteor Shower Composite Image in Photoshop</a><small><span class="tag">Tiếng Anh</span>Cách đơn giản hơn, hợp với người mới</small></li>
+          <li><a href="https://www.youtube.com/watch?v=8oflgfbmukk">Cách hậu kỳ ảnh Milky Way tất tần tật</a><small><span class="tag">Tiếng Việt</span>Chỉnh màu bầu trời đêm</small></li>
+        </ol>
+        <div class="box" style="margin-top:20px">
+          <h3>Lưu ý khi xem</h3>
+          <ul class="plain">
+            <li><b>Phụ đề tiếng Việt:</b> với video tiếng Anh, bấm biểu tượng bánh răng → Phụ đề → Tự động dịch → Tiếng Việt.</li>
+            <li><b>Khác với video Ngân Hà:</b> sao băng phải chụp liên tục nhiều giờ bằng Interval, tắt Long Exposure NR, không đổi bố cục suốt đêm.</li>
+            <li><b>Tháng 12 không thấy lõi Ngân Hà</b>, chỉ học kỹ thuật trong các video đó.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mang" class="band" style="border-top:1px solid var(--line)">
+  <div class="in">
+    <h2>Mang theo</h2>
+    <div class="cols">
+      <div>
+        <ul class="chk" data-list="p">
+          <li><label><input type="checkbox" id="p-tri"><span><b>Chân máy chắc</b></span></label></li>
+          <li><label><input type="checkbox" id="p-card"><span><b>Hai thẻ 32GB, đã format trong máy</b><small>Chép ảnh cũ ra trước khi format. Mua thêm thẻ 64GB nếu kịp</small></span></label></li>
+          <li><label><input type="checkbox" id="p-bat"><span><b>Pin giả NP-W126 + sạc dự phòng 20.000mAh, hoặc 3–4 pin NP-W126S mới</b><small>Pin phồng thì không dùng, không sạc, không mang theo. Chạy thử pin giả ở nhà 30 phút</small></span></label></li>
+          <li><label><input type="checkbox" id="p-warm"><span><b>2–3 miếng dán giữ nhiệt + dây chun</b><small>Bóc trước 15–30 phút cho nóng. Đừng để sát pin, pin dự phòng để trong túi áo là đủ ấm</small></span></label></li>
+          <li><label><input type="checkbox" id="p-red"><span><b>Đèn đội đầu ánh đỏ</b></span></label></li>
+        </ul>
+      </div>
+      <div>
+        <ul class="chk" data-list="p">
+          <li><label><input type="checkbox" id="p-cloth"><span><b>Hai khăn microfiber sạch</b><small>Khăn lau kính mắt dùng được. Một khăn thấm sương, một khăn khô, cất trong túi zip</small></span></label></li>
+          <li><label><input type="checkbox" id="p-coat"><span><b>Áo ấm</b><small>Đêm trên đồi khoảng 10°C hoặc lạnh hơn</small></span></label></li>
+          <li><label><input type="checkbox" id="p-cpl"><span><b>Kính lọc CPL nếu có</b></span></label></li>
+          <li><label><input type="checkbox" id="p-pix"><span><b>Đã chạy Pixel Mapping ở nhà</b><small>Pin đầy, máy nguội, chạy một lần</small></span></label></li>
+          <li><label><input type="checkbox" id="p-stel"><span><b>Đã cài Stellarium trên điện thoại</b></span></label></li>
+          <li><label><input type="checkbox" id="p-windy"><span><b>Đã xem dự báo mây trên Windy</b></span></label></li>
+        </ul>
+        <button type="button" class="btn" data-reset="p">Bỏ đánh dấu</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in">
+    <p>Nguồn ngày giờ mưa sao băng: <a href="https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/">NASA</a> · <a href="https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/">EarthSky</a> · <a href="https://starwalk.space/en/news/geminid-meteor-shower">Star Walk</a>. Menu máy: <a href="https://fujifilm-dsc.com/en/manual/x-t2/menu_shooting/image_quality_setting/index.html">hướng dẫn X-T2 của Fujifilm</a>.</p>
+    <p>Giờ mặt trời mọc, lặn và giờ trăng lặn là ước tính cho vùng Phú Thọ. Ngoài đồi ban đêm, bấm Đỏ hoặc Tối ở góc trên để giữ mắt quen bóng tối.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const root = document.documentElement;
+  let store = {};
+  try { store = JSON.parse(localStorage.getItem('gem') || '{}') || {}; } catch (e) { store = {}; }
+  const save = () => { try { localStorage.setItem('gem', JSON.stringify(store)); } catch (e) {} };
+  if (!store.chk) store.chk = {};
+
+  const dimBtns = document.querySelectorAll('.dim button');
+  const setDim = d => {
+    d = String(d);
+    if (d === '0') delete root.dataset.dim; else root.dataset.dim = d;
+    dimBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.d === d)));
+    store.dim = d; save();
+  };
+  dimBtns.forEach(b => b.addEventListener('click', () => setDim(b.dataset.d)));
+  setDim(store.dim || '0');
+
+  const boxes = document.querySelectorAll('.chk input');
+  boxes.forEach(c => {
+    c.checked = !!store.chk[c.id];
+    c.addEventListener('change', () => { store.chk[c.id] = c.checked; save(); });
+  });
+  document.querySelectorAll('[data-reset]').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('.chk[data-list="' + btn.dataset.reset + '"] input').forEach(c => { c.checked = false; delete store.chk[c.id]; });
+    save();
+  }));
+
+  const klast = document.getElementById('klast');
+  const hm = t => { const d = new Date(t); return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); };
+  const showK = () => {
+    if (typeof store.kAt === 'number') klast.textContent = 'Vòng trước: ' + hm(store.kAt) + ' · vòng tới khoảng ' + hm(store.kAt + 30 * 60000) + '–' + hm(store.kAt + 45 * 60000);
+  };
+  showK();
+  document.getElementById('kdone').addEventListener('click', () => {
+    document.querySelectorAll('.chk[data-list="k"] input').forEach(c => { c.checked = false; delete store.chk[c.id]; });
+    store.kAt = Date.now(); save(); showK();
+  });
+
+  const nav = document.querySelector('.scroll'), links = [...nav.querySelectorAll('a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+  let cur = -1, queued = false;
+  const markNav = () => {
+    queued = false;
+    let k = -1;
+    secs.forEach((s, i) => { if (s.getBoundingClientRect().top < 140) k = i; });
+    if (innerHeight + scrollY >= root.scrollHeight - 4) k = links.length - 1;
+    if (k === cur) return;
+    links.forEach((a, i) => { if (i === k) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    cur = k;
+    nav.scrollLeft = k < 0 ? 0 : links[k].offsetLeft - nav.offsetLeft - 24;
+  };
+  addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(markNav); } }, { passive: true });
+  markNav();
+
+  const tl = document.getElementById('tl');
+  const markNow = () => {
+    const d = new Date(), m = d.getHours() * 60 + d.getMinutes();
+    tl.querySelectorAll('li').forEach(li => li.classList.toggle('now', m >= +li.dataset.a && m < +li.dataset.b));
+  };
+  markNow();
+  setInterval(markNow, 60000);
+
+  let seed = 11;
+  const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+  let st = '';
+  for (let i = 0; i < 150; i++) {
+    const x = rnd() * 1200, y = rnd() * 380, big = rnd() < 0.08;
+    const r = big ? 2.6 : 0.6 + rnd() * 1.3, o = 0.3 + rnd() * 0.7;
+    st += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + r.toFixed(1) + '" opacity="' + o.toFixed(2) + '"/>';
+  }
+  document.getElementById('stars').innerHTML = st;
+
+  const R = [760, 150];
+  const M = [[-25, 70, 170], [10, 90, 130], [35, 60, 210], [62, 110, 100], [95, 80, 150], [120, 70, 120], [145, 120, 190], [168, 100, 200], [290, 80, 100], [320, 70, 130]];
+  let gd = '', md = '';
+  M.forEach(([a, d, l], i) => {
+    const c = Math.cos(a * Math.PI / 180), s = Math.sin(a * Math.PI / 180);
+    const x1 = (R[0] + c * d).toFixed(1), y1 = (R[1] + s * d).toFixed(1);
+    const x2 = (R[0] + c * (d + l)).toFixed(1), y2 = (R[1] + s * (d + l)).toFixed(1);
+    gd += '<linearGradient id="g' + i + '" gradientUnits="userSpaceOnUse" x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '"><stop offset="0" style="stop-color:var(--acc);stop-opacity:0"/><stop offset="1" style="stop-color:var(--acc);stop-opacity:1"/></linearGradient>';
+    md += '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="url(#g' + i + ')" stroke-width="' + (i % 3 ? 2.5 : 4) + '" stroke-linecap="round"/>';
+  });
+  document.getElementById('met').innerHTML = '<defs>' + gd + '</defs>' + md;
+
+  let rw = '';
+  for (let y = 440; y <= 600; y += 14) rw += '<path d="M-20 ' + y + ' Q 280 ' + (y - 16) + ' 580 ' + y + ' T 1180 ' + y + ' T 1780 ' + y + '"/>';
+  document.getElementById('rows').innerHTML = rw;
+}
+</script>
+</body>
+</html>
