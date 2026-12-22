@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kế hoạch Mù Cang Chải 25–27/12</title>
-<meta name="claude:search" content="Trang kế hoạch chuyến đi Mù Cang Chải ba ngày mùa hoa tớ dày, ở homestay vùng La Pán Tẩn. Người xem đọc lịch trình từng giờ, chọn xe khách đi và về Hà Nội, xem hoa đang nở ở đâu, thời tiết, chi phí và tick danh sách việc cần làm, đồ cần mang. Có bản đồ kéo thả, phóng to như Google Maps, vẽ tuyến đường từng ngày đi và về với các điểm dừng đánh số và nút mở chỉ đường. Nền tối, tranh minh hoạ núi, biển mây, mặt trời mọc và cây hoa hồng, tiêu đề lớn, mốc giờ màu hồng, tiêu đề mục trong ô vàng. Giống một tấm poster lịch trình du lịch tự túc.">
+<meta name="claude:search" content="Trang kế hoạch chuyến đi một mình lên Mù Cang Chải ba ngày mùa hoa tớ dày, ở homestay vùng La Pán Tẩn. Có nút chuyển giữa hai phương án đi: limousine sáng thứ Sáu hoặc xe giường nằm đêm thứ Năm, mọi phần đổi theo. Người xem đọc lịch trình từng giờ, chọn xe khách đi và về Hà Nội, xem hoa đang nở ở đâu, thời tiết, chi phí cho một người và tick danh sách việc cần làm, đồ cần mang. Có bản đồ kéo thả, phóng to như Google Maps, vẽ tuyến đường từng ngày đi và về với các điểm dừng đánh số và nút mở chỉ đường. Nền tối, tranh minh hoạ núi, biển mây, mặt trời mọc và cây hoa hồng, tiêu đề lớn, mốc giờ màu hồng, tiêu đề mục trong ô vàng. Giống một tấm poster lịch trình du lịch tự túc.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
@@ -172,6 +172,23 @@ footer{color:var(--dim);font-size:15px}
 .pl.town{font-size:13px;color:#3c4043}
 .pl.peak{color:#6b5a3e}
 .leaflet-tooltip.tag{font:700 13px "Be Vietnam Pro",sans-serif;color:#202124;padding:3px 8px;border-radius:6px}
+.psw{display:inline-grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;margin:0 0 22px;border-radius:14px;background:#0a100e;border:1px solid var(--line);max-width:100%}
+.psw button{all:unset;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:48px;padding:10px 16px;border-radius:10px;color:var(--ink);cursor:pointer}
+.psw button:hover{background:#1b2724}
+.psw button b{font-weight:800;font-size:17px;line-height:1.2}
+.psw button span{font-size:14px;line-height:1.3;color:var(--dim)}
+.psw button[aria-pressed=true]{background:var(--yel);color:#141414}
+.psw button[aria-pressed=true] span{color:#4a4026}
+.psw button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.psw.sm{margin:0 0 18px}
+.psw.sm button{min-height:44px;padding:8px 14px}
+.psw.sm button b{font-size:15px}
+.pswl{display:block;margin:0 0 8px;font-weight:600;color:#e9d9cf}
+.tot .off{opacity:.45}
+th.on{color:var(--yel)}
+td.off,th.off{color:var(--dim)}
+td.on{font-weight:600}
+tr.sum td.off{color:var(--dim)}
 @media(max-width:600px){table{font-size:13px}}
 </style>
 </head>
@@ -259,28 +276,26 @@ footer{color:var(--dim);font-size:15px}
   </svg>
   <div class="in">
     <h1>Mù Cang Chải mùa hoa tớ dày</h1>
-    <p class="sub">Ở <b>Top view La Pan Tan</b>, <b>thứ Sáu 25/12 → Chủ nhật 27/12</b>. Đi limousine <b>5h sáng</b>, xuống <b>Ngã Ba Kim</b>, lên thêm <b>4 km</b>.</p>
+    <p class="sub" id="sub">Ở <b>Top view La Pan Tan</b>, <b>thứ Sáu 25/12 → Chủ nhật 27/12</b>. Đi limousine <b>5h sáng</b>, xuống <b>Ngã Ba Kim</b>, lên thêm <b>4 km</b>.</p>
   </div>
 </header>
 
-<section class="band figs">
+<section class="band figs" id="phuong-an">
   <div class="wrap">
-    <p class="cap">Đi limousine · nhận phòng thứ Sáu 25/12, trả phòng Chủ nhật 27/12 trước 12h</p>
-    <div class="nums">
-      <div><b>5h00</b><span>rời Hà Nội</span></div>
-      <div><b>10h30</b><span>xuống Ngã Ba Kim (ước tính)</span></div>
-      <div><b>4 km</b><span>dốc lên homestay</span></div>
-      <div><b>14h</b><span>nhận phòng</span></div>
-      <div><b>650k</b><span>vé mỗi chiều</span></div>
-      <div><b>13h00</b><span>xe về, Chủ nhật</span></div>
+    <span class="pswl" id="pswl">Chọn phương án đi; cả trang và bản đồ đổi theo</span>
+    <div class="psw" role="group" aria-labelledby="pswl">
+      <button type="button" data-plan="s" aria-pressed="true"><b>Đi sáng T6 25/12</b><span>Limousine 5h00 · tới 10h30</span></button>
+      <button type="button" data-plan="n" aria-pressed="false"><b>Đi đêm T5 24/12</b><span>Giường nằm 19h30 · tới 2h–3h</span></button>
     </div>
+    <p class="cap" id="cap">Đi một mình · limousine sáng thứ Sáu · nhận phòng 25/12, trả phòng Chủ nhật 27/12 trước 12h</p>
+    <div class="nums" id="nums"></div>
   </div>
 </section>
 
 <section class="band" id="lam-ngay">
   <div class="wrap">
     <h2>Làm ngay hôm nay</h2>
-    <p class="lead">Xe tuyến Mù Cang Chải hay hết chỗ dịp cuối tuần, mà 25/12 vừa là thứ Sáu vừa là Giáng sinh. Dấu tick được lưu trên máy này.</p>
+    <p class="lead" id="todo-lead"></p>
     <ul class="ck cols" id="todo"></ul>
   </div>
 </section>
@@ -288,9 +303,14 @@ footer{color:var(--dim);font-size:15px}
 <section class="band alt" id="lich-trinh">
   <div class="wrap">
     <h2>Lịch trình 3 ngày</h2>
-    <p class="lead">Ngày đầu và ngày cuối ngắm hoa quanh homestay, ngày giữa đi vòng thị trấn. Trời tối nhanh sau 17h30, nên về tới chỗ ở trước giờ đó.</p>
+    <p class="lead" id="days-lead"></p>
+    <div class="psw sm" role="group" aria-label="Phương án đi">
+      <button type="button" data-plan="s" aria-pressed="true"><b>Đi sáng T6 25/12</b></button>
+      <button type="button" data-plan="n" aria-pressed="false"><b>Đi đêm T5 24/12</b></button>
+    </div>
     <div class="days" id="days"></div>
     <p class="note">Tuỳ chọn: bay dù lượn ở đèo Khau Phạ giá từ 2.190.000đ cho 15 phút (bài 11/12/2026), phải đặt trước và tuỳ thời tiết. Sáng 26/12 dự báo sương mù, nên hỏi khung giờ chiều.</p>
+    <p class="note">Muốn ở trọn Chủ nhật: gửi đồ ở homestay, chiều đi dù lượn hoặc Sống lưng khủng long, rồi bắt xe đêm Hưng Thành – Hà Trang (rời thị trấn 21h00, qua Ngã Ba Kim khoảng 21h20–21h40), về Hà Nội khoảng 4h–5h sáng thứ Hai.</p>
   </div>
 </section>
 
@@ -298,10 +318,14 @@ footer{color:var(--dim);font-size:15px}
   <div class="wrap">
     <h2>Bản đồ lộ trình</h2>
     <p class="lead">Chọn ngày để xem tuyến đi; kéo và phóng to bản đồ như Google Maps, bấm một điểm trong danh sách để bay tới đó. Nút "Mở trong Google Maps" mở chỉ đường thật trên điện thoại.</p>
+    <div class="psw sm" role="group" aria-label="Phương án đi">
+      <button type="button" data-plan="s" aria-pressed="true"><b>Đi sáng T6 25/12</b></button>
+      <button type="button" data-plan="n" aria-pressed="false"><b>Đi đêm T5 24/12</b></button>
+    </div>
     <div class="mapbox">
       <div class="mtabs" id="mtabs">
         <button type="button" id="day-0" data-d="0" aria-pressed="true">Cả chuyến</button>
-        <button type="button" id="day-1" data-d="1" aria-pressed="false" style="--c:#1a73e8"><i></i>T6 25/12 · Đi</button>
+        <button type="button" id="day-1" data-d="1" aria-pressed="false" style="--c:#1a73e8"><i></i><span id="d1lab">T6 25/12 · Đi</span></button>
         <button type="button" id="day-2" data-d="2" aria-pressed="false" style="--c:#e8710a"><i></i>T7 26/12 · Thị trấn</button>
         <button type="button" id="day-3" data-d="3" aria-pressed="false" style="--c:#c2185b"><i></i>CN 27/12 · Về</button>
       </div>
@@ -310,7 +334,7 @@ footer{color:var(--dim);font-size:15px}
         <aside id="mside"></aside>
       </div>
     </div>
-    <p class="note">Tuyến đường lấy từ dữ liệu OpenStreetMap; số km là đường xe chạy. Xe khách được vẽ theo đường ngắn nhất (cao tốc Nội Bài – Lào Cai, Văn Chấn, Nghĩa Lộ, Tú Lệ, đèo Khau Phạ), nhà xe có thể đi khác. Mồ Dề, Đồi Móng Ngựa và các vườn hoa La Pán Tẩn chưa có vị trí chính xác trên OpenStreetMap nên không đánh dấu; dùng nút tìm trên Google Maps.</p>
+    <p class="note">Tuyến đường lấy từ dữ liệu OpenStreetMap; số km là đường xe chạy. Xe khách được vẽ theo cao tốc Nội Bài – Lào Cai rồi Văn Chấn, Nghĩa Lộ, Tú Lệ, đèo Khau Phạ; xe đêm vẽ từ bến Mỹ Đình qua cầu Thăng Long. Nhà xe có thể đi khác. Mồ Dề, Đồi Móng Ngựa và các vườn hoa La Pán Tẩn chưa có vị trí chính xác trên OpenStreetMap nên không đánh dấu; dùng nút tìm trên Google Maps.</p>
   </div>
 </section>
 
@@ -340,7 +364,7 @@ footer{color:var(--dim);font-size:15px}
     <h2>Xe đi và về Hà Nội</h2>
     <p class="lead" style="color:#e9d9cf">Mọi xe đều chạy qua Ngã Ba Kim trên quốc lộ 32; nói với nhà xe cho xuống và đón ở đó. Giờ tới và giờ qua Ngã Ba Kim là ước tính.</p>
     <div class="two even">
-      <div><h2 class="t">Chiều đi</h2><ul class="bus" id="go"></ul></div>
+      <div><h2 class="t" id="go-h">Chiều đi</h2><ul class="bus" id="go"></ul><p class="note" id="go-note" style="color:#e9d9cf"></p></div>
       <div><h2 class="t">Chiều về, Chủ nhật 27/12</h2><ul class="bus" id="back"></ul></div>
     </div>
     <p class="note" style="color:#e9d9cf">Giờ chạy và số điện thoại theo <a href="https://www.mebayluon.com/blog/xe-di-mu-cang-chai">bảng nhà xe của Mebayluon</a> (cập nhật 2026); giá limousine 700.000đ theo <a href="https://www.facebook.com/huyenkhanhthitravel/posts/3220800874977174/">bài ngày 23/11/2026</a>. Gọi xác nhận lại giờ và điểm đón khi đặt.</p>
@@ -350,20 +374,9 @@ footer{color:var(--dim);font-size:15px}
 <section class="band" id="len-homestay">
   <div class="wrap">
     <h2>Từ Hà Nội lên homestay</h2>
-    <ol class="route">
-      <li><time>5h00</time><b>Hà Nội</b><span>Giải Phóng hoặc GO! Thăng Long</span></li>
-      <li><time>6h00</time><b>Nội Bài</b><span>Điểm đón cuối ở Hà Nội</span></li>
-      <li><time>khoảng 9h</time><b>Tú Lệ, đèo Khau Phạ</b><span>Đoạn đèo dài, ai say xe uống thuốc trước</span></li>
-      <li><time>10h00–10h30</time><b>Ngã Ba Kim</b><span>Xuống xe, ăn trưa sớm</span></li>
-      <li class="end"><time>+4 km</time><b>Homestay</b><span>Đường bê tông dốc, 10–15 phút xe máy</span></li>
-    </ol>
+    <ol class="route" id="route"></ol>
     <div class="two">
-      <ul class="plain">
-        <li>Nhờ chủ nhà đón ở Ngã Ba Kim (hỏi giá trước) hoặc đi xe ôm. Một khách trên Booking ghi đường vào hơi khó và trả 200.000đ xe ôm.</li>
-        <li>Tới trước 14h thì gửi hành lý ở homestay rồi đi dạo quanh bản.</li>
-        <li>Độ cao khoảng 1.375 m. Đồi Mâm Xôi cách khoảng 1,4 km đường chim bay, 4 km đường xe.</li>
-        <li>Chủ nhà (anh Chay) chở khách đi các điểm quanh bản, giúp mua vé xe và nấu cơm nhà; khách khen món gà đen.</li>
-      </ul>
+      <ul class="plain" id="hsl"></ul>
       <div>
         <p style="margin:0;color:var(--dim)">Khoảng cách đo theo đường trên OpenStreetMap; thời gian thực tế lâu hơn vì dốc.</p>
         <div class="links">
@@ -381,16 +394,13 @@ footer{color:var(--dim);font-size:15px}
 <section class="band alt">
   <div class="wrap two even">
     <div id="chi-phi">
-      <h2>Chi phí mỗi người</h2>
-      <div class="tot">
-        <div><b>2,55–3,25tr</b><span>đi limousine</span></div>
-        <div><b>1,75–2,55tr</b><span>đi giường nằm</span></div>
-      </div>
+      <h2>Chi phí cho 1 người</h2>
+      <div class="tot" id="tot"></div>
       <table>
-        <thead><tr><th>Khoản</th><th>Limousine</th><th>Giường nằm</th></tr></thead>
+        <thead><tr id="cost-h"><th>Khoản</th><th>Đi sáng 25</th><th>Đi đêm 24</th></tr></thead>
         <tbody id="cost"></tbody>
       </table>
-      <p class="note">Chưa gồm tiền phòng; tính 2 người đi chung một xe máy. Khoản thêm: dù lượn từ 2,19tr, vé Garrya kèm bữa trưa 1tr. Giá ăn theo <a href="https://www.facebook.com/phuotluon/posts/1588666239289466/">bài review tháng 8/2026</a>: sáng 30–40k, trưa 80–100k, tối khoảng 150k.</p>
+      <p class="note">Chưa gồm tiền phòng; tính cho 1 người tự thuê một xe máy. Đi đêm có thêm bữa sáng ở Ngã Ba Kim, chưa tính phụ thu nhận phòng sớm nếu có. Về bằng giường nằm An Bình 15h (350k) thì bớt khoảng 300–350k. Khoản thêm: dù lượn từ 2,19tr, vé Garrya kèm bữa trưa 1tr. Giá ăn theo <a href="https://www.facebook.com/phuotluon/posts/1588666239289466/">bài review tháng 8/2026</a>: sáng 30–40k, trưa 80–100k, tối khoảng 150k.</p>
     </div>
     <div id="do-mang">
       <h2>Đồ mang theo</h2>
@@ -414,7 +424,7 @@ footer{color:var(--dim);font-size:15px}
 </section>
 
 <footer class="band alt">
-  <div class="wrap">Lập ngày 22/12/2026 từ bài Facebook, trang Booking, bảng nhà xe Mebayluon và dự báo Open-Meteo. Bản chi tiết để sửa và bình luận: <a href="https://claude.ai/artifact/8k1XbxqB1tpuMwxNt1CnpD">Kế hoạch Mù Cang Chải 25–27/12/2026</a>.</div>
+  <div class="wrap">Lập ngày 22/12/2026, cùng ngày thêm phương án xe đêm 24/12 và tính chi phí cho 1 người. Nguồn: bài Facebook, trang Booking, bảng nhà xe Mebayluon và dự báo Open-Meteo. Bản chi tiết để sửa và bình luận: <a href="https://claude.ai/artifact/8k1XbxqB1tpuMwxNt1CnpD">Kế hoạch Mù Cang Chải 25–27/12/2026</a>.</div>
 </footer>
 
 <script>
@@ -425,8 +435,7 @@ const fb = 'https://www.facebook.com/';
 
 let saved = {};
 try { saved = JSON.parse(localStorage.getItem('mcc-ticks') || '{}') || {}; } catch (e) { saved = {}; }
-const checklist = (sel, items) => {
-  const key = sel.slice(1);
+const checklist = (sel, key, items) => {
   $(sel).innerHTML = items.map((t, i) => `<li><label><input type="checkbox" id="${key}-${i}"${saved[key + '-' + i] ? ' checked' : ''}><span>${t}</span></label></li>`).join('');
 };
 document.addEventListener('change', e => {
@@ -436,17 +445,53 @@ document.addEventListener('change', e => {
   try { localStorage.setItem('mcc-ticks', JSON.stringify(saved)); } catch (err) {}
 });
 
-checklist('#todo', [
-  'Gọi đặt vé chiều đi và chiều về. Nói rõ xuống xe và đón ở Ngã Ba Kim.',
-  'Nhắn homestay qua Booking: giờ đến, nhờ đón ở Ngã Ba Kim (hỏi giá), gửi đồ nếu đến trước 14h.',
-  'Đặt bữa tối ở homestay cho tối 25 và 26/12.',
-  'Hỏi homestay thuê xe máy hoặc xe ôm dẫn đường.',
-  'Rút tiền mặt cho vé vườn hoa, xe ôm, ăn uống.',
-  'Tải bản đồ ngoại tuyến khu Mù Cang Chải trong Google Maps, lưu vị trí homestay.'
-]);
+let plan = 's';
+try { if (localStorage.getItem('mcc-plan') === 'n') plan = 'n'; } catch (e) {}
+window.mccPlan = () => plan;
+const pick = (s, n) => plan === 'n' ? n : s;
 
-const days = [
-  {c: 'var(--sky)', h: 'Thứ Sáu 25/12', s: 'Lên đường, hoa La Pán Tẩn · 10–18°C, có thể mưa phùn', r: [
+const SUB = {
+  s: 'Ở <b>Top view La Pan Tan</b>, <b>thứ Sáu 25/12 → Chủ nhật 27/12</b>. Đi limousine <b>5h sáng</b>, xuống <b>Ngã Ba Kim</b>, lên thêm <b>4 km</b>.',
+  n: 'Ở <b>Top view La Pan Tan</b>, <b>thứ Sáu 25/12 → Chủ nhật 27/12</b>. Đi giường nằm <b>19h30 tối thứ Năm 24/12</b>, nghỉ ở <b>Ngã Ba Kim</b> tới sáng, lên thêm <b>4 km</b>.'
+};
+const CAP = {
+  s: 'Đi một mình · limousine sáng thứ Sáu · nhận phòng 25/12, trả phòng Chủ nhật 27/12 trước 12h',
+  n: 'Đi một mình · giường nằm đêm thứ Năm · nhận phòng 25/12, trả phòng Chủ nhật 27/12 trước 12h'
+};
+const NUMS = {
+  s: [['5h00', 'rời Hà Nội, sáng T6 25/12'], ['10h30', 'xuống Ngã Ba Kim (ước tính)'], ['4 km', 'dốc lên homestay'], ['14h', 'nhận phòng'], ['650k', 'vé chiều đi'], ['13h00', 'xe về, Chủ nhật']],
+  n: [['19h30', 'rời Mỹ Đình, tối T5 24/12'], ['2h–3h', 'xuống Ngã Ba Kim, nghỉ tới sáng'], ['7h30', 'lên homestay, gửi đồ'], ['14h', 'nhận phòng (xin nhận sớm)'], ['300k', 'vé chiều đi (250–350k)'], ['13h00', 'xe về, Chủ nhật']]
+};
+
+const FAMILY = 'Gửi lịch trình, số nhà xe và số homestay cho người nhà; bật chia sẻ vị trí trên điện thoại.';
+const TODO = {
+  s: [
+    'Gọi đặt vé chiều đi và chiều về. Nói rõ xuống xe và đón ở Ngã Ba Kim.',
+    'Nhắn homestay qua Booking: giờ đến, nhờ đón ở Ngã Ba Kim (hỏi giá), gửi đồ nếu đến trước 14h.',
+    'Đặt bữa tối ở homestay cho tối 25 và 26/12.',
+    'Hỏi homestay thuê xe máy hoặc xe ôm dẫn đường.',
+    'Rút tiền mặt cho vé vườn hoa, xe ôm, ăn uống.',
+    'Tải bản đồ ngoại tuyến khu Mù Cang Chải trong Google Maps, lưu vị trí homestay.',
+    FAMILY
+  ],
+  n: [
+    'Gọi đặt giường xe Hưng Thành – Hà Trang 19h30 tối thứ Năm 24/12. Nói rõ xuống ở Ngã Ba Kim và xin nghỉ ở văn phòng nhà xe tới sáng.',
+    'Đặt vé về: limousine 13h00 Chủ nhật 27/12, đón ở Ngã Ba Kim.',
+    'Nhắn homestay qua Booking: tới Ngã Ba Kim sáng sớm 25/12, xin nhận phòng sớm (hỏi phụ thu), nhờ đón khoảng 7h30.',
+    'Đặt bữa tối ở homestay cho tối 25 và 26/12.',
+    'Hỏi homestay thuê xe máy hoặc xe ôm dẫn đường.',
+    'Rút tiền mặt cho vé vườn hoa, xe ôm, ăn uống.',
+    'Tải bản đồ ngoại tuyến khu Mù Cang Chải trong Google Maps, lưu vị trí homestay.',
+    FAMILY
+  ]
+};
+const TODO_LEAD = {
+  s: 'Xe tuyến Mù Cang Chải hay hết chỗ dịp cuối tuần, mà 25/12 vừa là thứ Sáu vừa là Giáng sinh. Dấu tick được lưu trên máy này.',
+  n: 'Xe đêm thứ Năm 24/12 trùng đêm Giáng sinh, nên đặt giường sớm. Dấu tick được lưu trên máy này.'
+};
+
+const DAY1 = {
+  s: {c: 'var(--sky)', h: 'Thứ Sáu 25/12', s: 'Lên đường, hoa La Pán Tẩn · 10–18°C, có thể mưa phùn', r: [
     ['5h00', 'Lên limousine', 'Đón ở Giải Phóng hoặc GO! Thăng Long, Nội Bài 6h00. Khoảng 9h qua Tú Lệ và đèo Khau Phạ.'],
     ['10h30', 'Xuống Ngã Ba Kim, ăn trưa sớm', 'Giờ tới ước tính, khoảng 10h00–10h30.'],
     ['12h', 'Lên homestay, gửi đồ', 'Chủ nhà đón hoặc xe ôm 4 km. Nhận phòng từ 14h.'],
@@ -454,24 +499,131 @@ const days = [
     ['17h', 'Ngắm hoàng hôn', 'Từ homestay hoặc Đồi Mâm Xôi.'],
     ['19h', 'Cơm nhà ở homestay', 'Khách cũ khen món gà đen.']
   ]},
+  n: {c: 'var(--sky)', h: 'Đêm 24 → Thứ Sáu 25/12', s: 'Xe đêm, hoa La Pán Tẩn, ngủ bù · 10–18°C, có thể mưa phùn', r: [
+    ['19h00', 'Có mặt ở bến Mỹ Đình', 'Tối thứ Năm 24/12, xe chạy 19h30. Ăn tối trước; mang áo ấm, gối cổ, bịt mắt lên xe.'],
+    ['2h–3h', 'Xuống Ngã Ba Kim', 'Vào văn phòng nhà xe ngủ tiếp tới sáng. Giờ tới là ước tính.'],
+    ['6h30', 'Ăn sáng ở Ngã Ba Kim', ''],
+    ['7h30', 'Lên homestay, gửi đồ', 'Chủ nhà đón hoặc xe ôm 4 km.'],
+    ['8h30', 'Khu hoa La Pán Tẩn, bản Trống Tông', 'Tới khoảng 11h. Vé 20.000đ vào khu + 20.000đ chụp. Trời âm u vẫn chụp cận hoa đẹp.'],
+    ['11h30', 'Ăn trưa ở homestay', ''],
+    ['14h', 'Nhận phòng, ngủ bù tới khoảng 16h', 'Được nhận phòng sớm thì ngủ luôn từ trưa.'],
+    ['16h45', 'Hoàng hôn ở Đồi Mâm Xôi', 'Nếu trời không quá nhiều mây; về trước 17h30.'],
+    ['19h', 'Cơm nhà, ngủ sớm', 'Khách cũ khen món gà đen.']
+  ]}
+};
+const DAY23 = [
   {c: 'var(--peach)', h: 'Thứ Bảy 26/12', s: 'Vòng thị trấn · 4–12°C, sáng sương mù', r: [
     ['7h', 'Ăn sáng, chờ sương tan', 'Dự báo sáng có sương mù dày.'],
     ['8h', 'Theo quốc lộ 32 lên thị trấn', 'Khoảng 21 km, xe máy hoặc xe ôm.'],
     ['8h45', 'Mý Háng – Mồ Dề, Đồi Móng Ngựa', 'Mý Háng nở sớm nên có thể đã tàn bớt. Móng Ngựa dốc cao, đi xe ôm từ chân dốc.'],
     ['10h30', 'Tớ dày ven sông Nậm Kim, bản Thái', 'Video 21/12: hàng cây cạnh trung tâm xã sắp nở.'],
     ['11h30', 'Ăn trưa ở thị trấn', 'Bài review gợi ý quán Thùy Linh, Quyền Hường.'],
-    ['14h', 'Chọn một trong hai', 'Háng Gàng: khoảng 17 km từ trung tâm theo hướng Kim Nọi, vắng khách, chỉ đi nếu tay lái vững và rời đó trước 15h30. Hoặc quay về hướng Ngã Ba Kim lên Sống lưng khủng long ở Dế Xu Phình (vé 20.000đ, cách homestay khoảng 7 km) ngắm hoàng hôn.'],
+    ['14h', 'Chọn một trong hai', 'Chiều nay trời quang nên hợp lên Sống lưng khủng long ở Dế Xu Phình (vé 20.000đ, cách homestay khoảng 7 km) ngắm hoàng hôn. Hoặc Háng Gàng: khoảng 17 km từ trung tâm theo hướng Kim Nọi, vắng khách, chỉ đi nếu tay lái vững và rời đó trước 15h30.'],
     ['17h30', 'Về tới homestay', 'Không chạy đường đèo khi trời tối.']
   ]},
   {c: 'var(--mint)', h: 'Chủ nhật 27/12', s: 'Bình minh, về Hà Nội · 2–15°C, trời quang', r: [
     ['6h15', 'Ngắm bình minh', 'Từ homestay hoặc Mâm Xôi. Khoảng 2°C, có thể có biển mây.'],
-    ['8h', 'Quay lại khu hoa La Pán Tẩn', 'Khu chưa đi hôm đầu, chụp nắng sáng.'],
+    ['8h', 'Quay lại khu hoa La Pán Tẩn', 'Khu chưa đi hôm đầu, chụp lúc có nắng.'],
     ['11h', 'Thu dọn, trả xe máy', 'Trả phòng trước 12h.'],
     ['12h', 'Xuống Ngã Ba Kim ăn trưa', ''],
     ['13h30', 'Bắt limousine về Hà Nội', 'Xe rời thị trấn 13h00, qua Ngã Ba Kim khoảng 13h20–13h40 (ước tính). Hoặc giường nằm An Bình 15h00.']
   ]}
 ];
-$('#days').innerHTML = days.map(d => `<article class="day" style="--c:${d.c}"><h3>${d.h}</h3><p class="meta">${d.s}</p><ol class="tl">${d.r.map(([t, b, p]) => `<li><time>${t}</time><div><b>${b}</b>${p ? `<p>${p}</p>` : ''}</div></li>`).join('')}</ol></article>`).join('');
+const DAYS_LEAD = {
+  s: 'Ngày đầu và ngày cuối ngắm hoa quanh homestay, ngày giữa đi vòng thị trấn. Trời tối nhanh sau 17h30, nên về tới chỗ ở trước giờ đó.',
+  n: 'Đi xe đêm thì sáng thứ Sáu đã ở bản: buổi sáng ngắm hoa, chiều nhận phòng ngủ bù. Ngày giữa đi vòng thị trấn. Trời tối nhanh sau 17h30, nên về tới chỗ ở trước giờ đó.'
+};
+const dayHtml = d => `<article class="day" style="--c:${d.c}"><h3>${d.h}</h3><p class="meta">${d.s}</p><ol class="tl">${d.r.map(([t, b, p]) => `<li><time>${t}</time><div><b>${b}</b>${p ? `<p>${p}</p>` : ''}</div></li>`).join('')}</ol></article>`;
+
+const bus = r => `<li><time>${r.t}</time><div><div class="n"><b>${r.n}</b>${r.rec ? '<span class="chip" style="--cc:var(--yel)">Khuyên dùng</span>' : ''}</div><p class="pr">${r.p}</p><p>${r.a}</p>${r.note ? `<p>${r.note}</p>` : ''}<p>Gọi: ${r.ph.map(tel).join(' · ')}</p></div></li>`;
+const GO = {
+  s: [
+    {t: '5h00', n: 'Limousine Mù Cang Chải', rec: 1, p: '650.000đ', a: 'Thứ Sáu 25/12. Đón ở Giải Phóng, GO! Thăng Long; Nội Bài 6h00. Tới Ngã Ba Kim khoảng 10h00–10h30.', ph: ['032 996 1420']},
+    {t: '5h30', n: 'An Bình Limousine', p: '650.000–700.000đ', a: 'Thứ Sáu 25/12. Tới Ngã Ba Kim khoảng 10h30–11h00.', note: 'Bài 23/11 gọi là “Bình An”, ghi 5h00, 700.000đ, đón ở Bách Khoa, Rạp xiếc TW, Big C, Nội Bài; hỏi lại khi gọi.', ph: ['0988 050 310']},
+    {t: '9h00', n: 'Giường nằm Thế Anh', p: '250.000–350.000đ', a: 'Thứ Sáu 25/12, bến Mỹ Đình ô 30; có chuyến 10h00. Tới Ngã Ba Kim khoảng 14h00–15h00.', note: 'Rẻ, tới gần đúng giờ nhận phòng.', ph: ['1900 5268']}
+  ],
+  n: [
+    {t: '19h30', n: 'Giường nằm Hưng Thành – Hà Trang', rec: 1, p: '250.000–350.000đ', a: 'Tối thứ Năm 24/12, bến Mỹ Đình. Tới Ngã Ba Kim khoảng 2h00–3h00 sáng 25/12.', note: 'Có văn phòng ở Ngã Ba Kim cho khách nghỉ miễn phí tới sáng; nhà xe cam kết đã đặt vé là có giường.', ph: ['0975 559 911', '0969 535 757']},
+    {t: '18h30', n: 'Giường nằm Kiên Hiền', p: '300.000–400.000đ', a: 'Mỹ Đình 18h30, Nội Bài khoảng 19h00, chạy cao tốc; qua điểm dù lượn 1h30, tới thị trấn 3h00. Qua Ngã Ba Kim khoảng 2h (ước tính).', note: 'Không thấy ghi có chỗ nghỉ ở Ngã Ba Kim; hỏi khi đặt.', ph: ['0976 176 355', '0973 955 543']},
+    {t: '21h00', n: 'Giường nằm Đăng Linh', p: 'Hỏi giá khi gọi', a: 'Mỹ Đình 21h00, đón ở số 2 Phạm Văn Đồng. Chưa có giờ tới; ước tính khoảng 3h–4h sáng.', note: 'Trước đây là nhà xe Thế Anh Bắc Giang, khác với Thế Anh Mỹ Đình.', ph: ['0358 411 444', '0846 824 555']},
+    {t: '0h00', n: 'Giường nằm Cường Lan, Gia Khánh', p: '300.000–400.000đ', a: 'Đón ở Mai Dịch khoảng nửa đêm 24 rạng sáng 25/12. Tới lúc trời sáng, ước tính 6h–7h; gọi hỏi giờ tới.', ph: ['0961 357 799', '0966 588 388']}
+  ]
+};
+const GO_H = {s: 'Chiều đi, sáng thứ Sáu 25/12', n: 'Chiều đi, tối thứ Năm 24/12'};
+const GO_NOTE = {s: 'Xe đêm tối thứ Năm 24/12 nằm ở phương án “Đi đêm 24/12”.', n: 'Xe sáng thứ Sáu 25/12 nằm ở phương án “Đi sáng 25/12”.'};
+
+const ROUTE = {
+  s: [['5h00', 'Hà Nội', 'Giải Phóng hoặc GO! Thăng Long'], ['6h00', 'Nội Bài', 'Điểm đón cuối ở Hà Nội'], ['khoảng 9h', 'Tú Lệ, đèo Khau Phạ', 'Đoạn đèo dài, ai say xe uống thuốc trước'], ['10h00–10h30', 'Ngã Ba Kim', 'Xuống xe, ăn trưa sớm'], ['+4 km', 'Homestay', 'Đường bê tông dốc, 10–15 phút xe máy']],
+  n: [['19h30 T5 24/12', 'Bến xe Mỹ Đình', 'Giường nằm Hưng Thành – Hà Trang'], ['ban đêm', 'Tú Lệ, đèo Khau Phạ', 'Qua lúc trời tối, ngủ trên xe'], ['2h–3h', 'Ngã Ba Kim', 'Nghỉ ở văn phòng nhà xe tới sáng'], ['6h30', 'Ăn sáng', 'Ở Ngã Ba Kim, trước khi lên bản'], ['7h30 · +4 km', 'Homestay', 'Chủ nhà đón hoặc xe ôm, gửi đồ']]
+};
+const HS_TAIL = ['Độ cao khoảng 1.375 m. Đồi Mâm Xôi cách khoảng 1,4 km đường chim bay, 4 km đường xe.', 'Chủ nhà (anh Chay) chở khách đi các điểm quanh bản, giúp mua vé xe và nấu cơm nhà; khách khen món gà đen.'];
+const HS = {
+  s: ['Nhờ chủ nhà đón ở Ngã Ba Kim (hỏi giá trước) hoặc đi xe ôm. Một khách trên Booking ghi đường vào hơi khó và trả 200.000đ xe ôm.', 'Tới trước 14h thì gửi hành lý ở homestay rồi đi dạo quanh bản.'],
+  n: ['Nhờ chủ nhà đón ở Ngã Ba Kim khoảng 7h30 (hỏi giá trước) hoặc đi xe ôm. Một khách trên Booking ghi đường vào hơi khó và trả 200.000đ xe ôm.', 'Xin nhận phòng sớm và hỏi phụ thu. Không được thì gửi đồ, đi ngắm hoa, 14h nhận phòng. Muốn lên ngủ ngay lúc 3h sáng thì phải đặt thêm đêm 24/12.']
+};
+
+const COST = [
+  ['Xe chiều đi', '650–700k', '250–350k'],
+  ['Xe về, limousine 13h', '650–700k', '650–700k'],
+  ['Xe ôm Ngã Ba Kim ⇄ homestay, 2 lượt', '200–400k', '200–400k'],
+  ['Xe máy 2 ngày và xăng', '400–600k', '400–600k'],
+  ['Vé vườn hoa, điểm tham quan', '150–250k', '150–250k'],
+  ['Ăn uống 2,5 ngày', '700–900k', '750–950k']
+];
+const TOT = [['s', '2,75–3,55tr', 'đi sáng 25, limousine'], ['n', '2,4–3,25tr', 'đi đêm 24, giường nằm']];
+
+const PACK = [
+  'Áo phao hoặc áo khoác dày, áo giữ nhiệt',
+  'Mũ len, găng tay, khăn, tất dày',
+  'Giày đế bám cho đường dốc',
+  'Áo mưa mỏng',
+  'Thuốc say xe cho đoạn đèo Khau Phạ',
+  'Sạc dự phòng, kem chống nắng, son dưỡng',
+  'Tiền mặt, CCCD, bằng lái xe máy nếu tự lái',
+  'Quần áo màu sặc sỡ để chụp với hoa'
+];
+const SAFE = [
+  `Chỉ đặt xe qua số điện thoại chính thức của nhà xe. <a href="${fb}groups/217535659524050/permalink/1113828276561446/">Bài cảnh báo trong nhóm</a> nói có người giả nhà xe nhận cọc; đừng chuyển tiền cho tài khoản lạ trong bình luận.`,
+  'Đi một mình: gửi lịch trình cho người nhà và bật chia sẻ vị trí. Sạc đầy điện thoại, mang sạc dự phòng; đường núi có thể có đoạn sóng yếu.',
+  'Không chạy xe máy khi trời tối: trời tối nhanh sau 17h30, trên đèo hay có sương mù.',
+  'Xuống dốc bằng số thấp, phanh đều, đội mũ bảo hiểm. Tay lái chưa vững thì đi xe ôm, đừng liều.',
+  'Đi xe ôm hay ô tô thì hỏi giá trước khi lên xe.',
+  'Xin phép trước khi chụp ảnh người dân; trả vé vườn đúng giá và không bẻ cành hoa.'
+];
+
+function render() {
+  document.querySelectorAll('[data-plan]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.plan === plan)));
+  $('#sub').innerHTML = SUB[plan];
+  $('#cap').textContent = CAP[plan];
+  $('#nums').innerHTML = NUMS[plan].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
+  $('#todo-lead').textContent = TODO_LEAD[plan];
+  checklist('#todo', pick('todo', 'todon'), TODO[plan]);
+  $('#days-lead').textContent = DAYS_LEAD[plan];
+  $('#days').innerHTML = [DAY1[plan], ...DAY23].map(dayHtml).join('');
+  $('#go-h').textContent = GO_H[plan];
+  $('#go').innerHTML = GO[plan].map(bus).join('');
+  $('#go-note').textContent = GO_NOTE[plan];
+  $('#route').innerHTML = ROUTE[plan].map(([t, b, s], i, a) => `<li${i === a.length - 1 ? ' class="end"' : ''}><time>${t}</time><b>${b}</b><span>${s}</span></li>`).join('');
+  $('#hsl').innerHTML = HS[plan].concat(HS_TAIL).map(t => `<li>${t}</li>`).join('');
+  const col = plan === 'n' ? 2 : 1;
+  $('#tot').innerHTML = TOT.map(([k, b, s]) => `<div class="${k === plan ? 'on' : 'off'}"><b>${b}</b><span>${s}</span></div>`).join('');
+  document.querySelectorAll('#cost-h th').forEach((th, i) => th.className = i === 0 ? '' : i === col ? 'on' : 'off');
+  const cls = i => i === col ? ' class="on"' : ' class="off"';
+  $('#cost').innerHTML = COST.map(r => `<tr><td>${r[0]}</td><td${cls(1)}>${r[1]}</td><td${cls(2)}>${r[2]}</td></tr>`).join('') + `<tr class="sum"><td>Tổng</td><td${cls(1)}>2,75–3,55tr</td><td${cls(2)}>2,4–3,25tr</td></tr>`;
+  checklist('#pack', 'pack', plan === 'n' ? PACK.concat('Gối cổ, bịt mắt, nút tai cho xe đêm') : PACK);
+  $('#safe').innerHTML = (plan === 'n' ? SAFE.concat('Ngủ trên xe đêm: để giấy tờ, tiền và điện thoại trong túi đeo sát người.') : SAFE).map(t => `<li>${t}</li>`).join('');
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-plan]');
+  if (!b || b.dataset.plan === plan) return;
+  const top = b.getBoundingClientRect().top;
+  plan = b.dataset.plan;
+  try { localStorage.setItem('mcc-plan', plan); } catch (err) {}
+  render();
+  window.scrollBy(0, b.getBoundingClientRect().top - top);
+  document.dispatchEvent(new CustomEvent('mcc-plan', {detail: plan}));
+});
 
 const flowers = [
   ['La Pán Tẩn, gồm bản Trống Tông', 'Đang đẹp', 'var(--pink)', 'Nở đều và đẹp; 2 lối vào, vé 20.000đ vào khu + 20.000đ chụp.', [['Bài 21/12', 'ntd.836/posts/29704553455865299/'], ['video 18/12', 'bui.kimda/videos/1066514316492877/']]],
@@ -490,52 +642,18 @@ const wx = [
 ];
 $('#wx').innerHTML = wx.map(([d, lo, hi, n]) => `<li><span class="d">${d}</span><div class="track"><div class="bar" style="left:${lo / 20 * 100}%;width:${(hi - lo) / 20 * 100}%"><span>${fmt(lo)}°</span><span>${fmt(hi)}°</span></div></div><p>${n}</p></li>`).join('');
 
-const bus = r => `<li><time>${r.t}</time><div><div class="n"><b>${r.n}</b>${r.rec ? '<span class="chip" style="--cc:var(--yel)">Khuyên dùng</span>' : ''}</div><p class="pr">${r.p}</p><p>${r.a}</p>${r.note ? `<p>${r.note}</p>` : ''}<p>Gọi: ${r.ph.map(tel).join(' · ')}</p></div></li>`;
-$('#go').innerHTML = [
-  {t: '5h00', n: 'Limousine Mù Cang Chải', rec: 1, p: '650.000đ', a: 'Thứ Sáu 25/12. Đón ở Giải Phóng, GO! Thăng Long; Nội Bài 6h00. Tới Ngã Ba Kim khoảng 10h00–10h30.', ph: ['032 996 1420']},
-  {t: '5h30', n: 'An Bình Limousine', p: '650.000–700.000đ', a: 'Thứ Sáu 25/12. Tới Ngã Ba Kim khoảng 10h30–11h00.', note: 'Bài 23/11 gọi là “Bình An”, ghi 5h00, 700.000đ, đón ở Bách Khoa, Rạp xiếc TW, Big C, Nội Bài; hỏi lại khi gọi.', ph: ['0988 050 310']},
-  {t: '9h00', n: 'Giường nằm Thế Anh', p: '250.000–350.000đ', a: 'Thứ Sáu 25/12, bến Mỹ Đình ô 30; có chuyến 10h00. Tới Ngã Ba Kim khoảng 14h00–15h00.', note: 'Rẻ, tới gần đúng giờ nhận phòng.', ph: ['1900 5268']},
-  {t: '19h30', n: 'Giường nằm Hưng Thành – Hà Trang', p: '250.000–350.000đ', a: 'Tối thứ Năm 24/12, bến Mỹ Đình. Tới Ngã Ba Kim khoảng 2h00–3h00 sáng 25/12.', note: 'Có văn phòng ở Ngã Ba Kim cho khách nghỉ tới sáng; mệt, phải chờ tới 14h nhận phòng.', ph: ['0975 559 911', '0969 535 757']}
-].map(bus).join('');
 $('#back').innerHTML = [
-  {t: '13h00', n: 'Limousine (cả hai hãng trên)', rec: 1, p: '650.000–700.000đ', a: 'Qua Ngã Ba Kim khoảng 13h20–13h40; về Hà Nội khoảng 18h30–19h30.', ph: ['032 996 1420', '0988 050 310']},
+  {t: '13h00', n: 'Limousine Mù Cang Chải hoặc An Bình', rec: 1, p: '650.000–700.000đ', a: 'Qua Ngã Ba Kim khoảng 13h20–13h40; về Hà Nội khoảng 18h30–19h30.', ph: ['032 996 1420', '0988 050 310']},
   {t: '15h00', n: 'Giường nằm An Bình, chỉ Chủ nhật', p: '350.000đ', a: 'Qua Ngã Ba Kim khoảng 15h20–15h40; về Hà Nội khoảng 22h.', ph: ['0988 050 310']},
   {t: '19h00', n: 'Giường nằm Thế Anh', p: '250.000–350.000đ', a: 'Qua Ngã Ba Kim khoảng 19h20–19h40; về Hà Nội 2h–3h sáng thứ Hai.', ph: ['1900 5268']},
   {t: '21h00', n: 'Giường nằm Hưng Thành – Hà Trang', p: '250.000–350.000đ', a: 'Qua Ngã Ba Kim khoảng 21h20–21h40; về Hà Nội 4h–5h sáng thứ Hai.', ph: ['0975 559 911']}
 ].map(bus).join('');
 
 $('#opts').innerHTML = [
-  ['Thuê xe máy tự lái', '150–250k/ngày', 'Thêm xăng khoảng 50k/ngày. Chọn xe số hoặc côn khoẻ, thử phanh và lốp trước khi nhận; xe yếu chở 2 người không lên nổi dốc.'],
-  ['Xe ôm từng điểm', '100–200k', 'Mỗi người mỗi điểm. Hợp với điểm dốc như Móng Ngựa, hoặc khi chỉ đi 1–2 điểm.'],
-  ['Xe ôm kèm chụp ảnh', 'khoảng 1,5tr/ngày', 'Nếu từ 2 người (bài 23/11/2026). Có ảnh đẹp, không phải tự lái.']
+  ['Thuê xe máy tự lái', '150–250k/ngày', 'Thêm xăng khoảng 50k/ngày; đi một mình thì tự trả cả. Chọn xe số hoặc côn khoẻ, thử phanh và lốp trước khi nhận.'],
+  ['Xe ôm từng điểm', '100–200k', 'Mỗi lượt mỗi điểm. Hợp với điểm dốc như Móng Ngựa, hoặc khi chỉ đi 1–2 điểm.'],
+  ['Xe ôm kèm chụp ảnh', 'khoảng 1,5tr/ngày', 'Giá trong bài 23/11/2026 là khi đi từ 2 người; đi một mình hỏi giá trước. Có người dẫn đường và chụp ảnh cho mình.']
 ].map(([h, p, d]) => `<div class="opt"><h3>${h}</h3><p class="p">${p}</p><p>${d}</p></div>`).join('');
-
-$('#cost').innerHTML = [
-  ['Xe Hà Nội ⇄ Mù Cang Chải', '1,3–1,4tr', '500–700k'],
-  ['Xe ôm Ngã Ba Kim ⇄ homestay', '200–400k', '200–400k'],
-  ['Xe máy 2 ngày và xăng, chia đôi', '200–300k', '200–300k'],
-  ['Vé vườn hoa, điểm tham quan', '150–250k', '150–250k'],
-  ['Ăn uống 2,5 ngày', '700–900k', '700–900k']
-].map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('') + '<tr class="sum"><td>Tổng</td><td>2,55–3,25tr</td><td>1,75–2,55tr</td></tr>';
-
-checklist('#pack', [
-  'Áo phao hoặc áo khoác dày, áo giữ nhiệt',
-  'Mũ len, găng tay, khăn, tất dày',
-  'Giày đế bám cho đường dốc',
-  'Áo mưa mỏng',
-  'Thuốc say xe cho đoạn đèo Khau Phạ',
-  'Sạc dự phòng, kem chống nắng, son dưỡng',
-  'Tiền mặt, CCCD, bằng lái xe máy nếu tự lái',
-  'Quần áo màu sặc sỡ để chụp với hoa'
-]);
-
-$('#safe').innerHTML = [
-  `Chỉ đặt xe qua số điện thoại chính thức của nhà xe. <a href="${fb}groups/217535659524050/permalink/1113828276561446/">Bài cảnh báo trong nhóm</a> nói có người giả nhà xe nhận cọc; đừng chuyển tiền cho tài khoản lạ trong bình luận.`,
-  'Không chạy xe máy khi trời tối: trời tối nhanh sau 17h30, trên đèo hay có sương mù.',
-  'Xuống dốc bằng số thấp, phanh đều, đội mũ bảo hiểm. Tay lái chưa vững thì đi xe ôm, đừng liều.',
-  'Đi xe ôm hay ô tô thì hỏi giá trước khi lên xe.',
-  'Xin phép trước khi chụp ảnh người dân; trả vé vườn đúng giá và không bẻ cành hoa.'
-].map(t => `<li>${t}</li>`).join('');
 
 $('#src').innerHTML = [
   ['Top view La Pan Tan trên Booking', 'https://www.booking.com/hotel/vn/top-view-la-pan-tan-mu-cang-chai1.vi.html'],
@@ -553,6 +671,8 @@ $('#src').innerHTML = [
   ['Kinh nghiệm săn hoa và cảnh báo lừa đảo nhà xe, 1/2025', fb + 'groups/217535659524050/permalink/1113828276561446/'],
   ['Dự báo thời tiết Open-Meteo', 'https://open-meteo.com/']
 ].map(([t, u]) => `<li><a href="${u}">${t}</a></li>`).join('');
+
+render();
 }
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -560,9 +680,12 @@ $('#src').innerHTML = [
 {
 const msg = document.getElementById('mmsg');
 const side = document.getElementById('mside');
+const lab1 = document.getElementById('d1lab');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const plan = () => (window.mccPlan ? window.mccPlan() : 's');
 const P = {
   hn: [21.00700, 105.79299, 'Hà Nội'],
+  md: [21.02827, 105.77752, 'Bến xe Mỹ Đình'],
   nb: [21.21889, 105.80446, 'Sân bay Nội Bài'],
   nbk: [21.76722, 104.17265, 'Ngã Ba Kim'],
   hs: [21.790728, 104.165239, 'Top view La Pan Tan'],
@@ -573,8 +696,9 @@ const P = {
 const VIA = [[21.56558, 104.57894, 'Văn Chấn'], [21.59607, 104.51354, 'Nghĩa Lộ'], [21.79017, 104.30013, 'Tú Lệ'], [21.75094, 104.23901, 'Đèo Khau Phạ', 'bottom'], [21.755, 104.26459, 'Điểm bay dù lượn', 'top']];
 const SKIP = new Set(['Ngã Ba Kim', 'Dế Xu Phình', 'Mù Cang Chải', 'Tú Lệ', 'Văn Chấn', 'Phường Nghĩa Lộ', 'Phường Cầu Thia', 'Phường Trung Tâm']);
 const LOCAL = [[21.745, 104.075], [21.86, 104.31]];
-const DAYS = [null,
-  {n: 'Thứ Sáu 25/12: Hà Nội → homestay', c: '#1a73e8', via: 1,
+const X1 = [['Hoa tớ dày La Pán Tẩn Mù Cang Chải', 'Tìm vườn hoa La Pán Tẩn']];
+const D1 = {
+  s: {n: 'Thứ Sáu 25/12: Hà Nội → homestay', c: '#1a73e8', via: 1,
    s: [['hn', '5h00', 'Hà Nội', 'Đón ở Giải Phóng hoặc GO! Thăng Long; điểm trên bản đồ là GO! Thăng Long.'],
        ['nb', '6h00', 'Sân bay Nội Bài', 'Điểm đón cuối ở Hà Nội.'],
        ['nbk', '10h00–10h30', 'Ngã Ba Kim', 'Xuống xe, ăn trưa sớm. Trên đường qua Văn Chấn, Nghĩa Lộ, Tú Lệ khoảng 9h, rồi đèo Khau Phạ.'],
@@ -582,8 +706,17 @@ const DAYS = [null,
        ['mx', '17h', 'Đồi Mâm Xôi', 'Ngắm hoàng hôn.'],
        ['hs', '18h', 'Về homestay', 'Ăn tối ở homestay.']],
    l: ['hn-nb', 'nb-nbk', 'nbk-hs', 'hs-mx', 'hs-mx'],
-   g: ['hn', ['nb', 'nbk', 'hs'], 'mx'],
-   x: [['Hoa tớ dày La Pán Tẩn Mù Cang Chải', 'Tìm vườn hoa La Pán Tẩn']]},
+   g: ['hn', ['nb', 'nbk', 'hs'], 'mx'], x: X1},
+  n: {n: 'Đêm 24 → thứ Sáu 25/12: Mỹ Đình → homestay', c: '#1a73e8', via: 1,
+   s: [['md', '19h30 T5 24/12', 'Bến xe Mỹ Đình', 'Giường nằm Hưng Thành – Hà Trang. Có mặt trước 19h, ăn tối trước khi lên xe.'],
+       ['nbk', '2h–3h', 'Ngã Ba Kim', 'Nghỉ ở văn phòng nhà xe tới sáng, 6h30 ăn sáng. Xe qua Văn Chấn, Nghĩa Lộ, Tú Lệ, đèo Khau Phạ lúc trời tối.'],
+       ['hs', '7h30', 'Top view La Pan Tan', 'Gửi đồ. 8h30–11h đi khu hoa La Pán Tẩn, bản Trống Tông. 14h nhận phòng, ngủ bù.'],
+       ['mx', '16h45', 'Đồi Mâm Xôi', 'Ngắm hoàng hôn nếu trời không quá nhiều mây.'],
+       ['hs', '17h30', 'Về homestay', 'Ăn tối, ngủ sớm.']],
+   l: ['md-nbk', 'nbk-hs', 'hs-mx', 'hs-mx'],
+   g: ['md', ['nbk', 'hs'], 'mx'], x: X1}
+};
+const DAYS = [null, null,
   {n: 'Thứ Bảy 26/12: vòng thị trấn', c: '#e8710a',
    s: [['hs', '8h', 'Top view La Pan Tan', 'Ăn sáng, chờ sương tan.'],
        ['tt', '8h45–14h', 'Thị trấn Mù Cang Chải', 'Mồ Dề – Mý Háng, Đồi Móng Ngựa, hàng tớ dày ven sông Nậm Kim; ăn trưa ở nhà hàng Thùy Linh (điểm trên bản đồ).'],
@@ -602,6 +735,7 @@ const DAYS = [null,
    l: ['hs-mx', 'hs-mx', 'nbk-hs', 'nbk-nb', 'nb-hn'],
    g: ['hs', ['nbk', 'nb'], 'hn']}
 ];
+const day = i => i === 1 ? D1[plan()] : DAYS[i];
 const dec = (a, s) => { let x = 0, y = 0; const o = []; for (let i = s; i < a.length; i += 2) { x += a[i]; y += a[i + 1]; o.push([y / 1e5, x / 1e5]); } return o; };
 const ll = k => P[k][0] + ',' + P[k][1];
 const gdir = ([o, w, d]) => `https://www.google.com/maps/dir/?api=1&origin=${ll(o)}&destination=${ll(d)}&waypoints=${w.map(ll).join('%7C')}&travelmode=driving`;
@@ -609,15 +743,16 @@ const gq = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURICo
 const fmtKm = k => String(k).replace('.', ',') + ' km';
 let D = null, map = null, view = null, RR = null, legLine = {}, markers = {}, cur = 0;
 const km = x => D ? Math.round(x.l.reduce((s, k) => s + D.routes[k].km, 0)) : 0;
+const setTab = () => { lab1.textContent = plan() === 'n' ? 'Đêm 24 + T6 25/12 · Đi' : 'T6 25/12 · Đi'; };
 
 function renderSide(d) {
   if (!d) {
-    side.innerHTML = '<h3>Cả chuyến 25–27/12</h3><p class="sum">Nét liền là chiều đi, nét đứt hồng là chiều về. Bấm một ngày để xem tuyến và điểm dừng.</p>' +
-      [1, 2, 3].map(i => { const x = DAYS[i], k = km(x); return `<button type="button" class="day" data-d="${i}" style="--c:${x.c}"><b><i></i>${x.n}</b><p>${k ? 'Khoảng ' + k + ' km đường xe · ' : ''}${x.s.length} điểm dừng</p></button>`; }).join('') +
+    side.innerHTML = `<h3>Cả chuyến ${plan() === 'n' ? '24' : '25'}–27/12</h3><p class="sum">Nét liền là chiều đi, nét đứt hồng là chiều về. Bấm một ngày để xem tuyến và điểm dừng.</p>` +
+      [1, 2, 3].map(i => { const x = day(i), k = km(x); return `<button type="button" class="day" data-d="${i}" style="--c:${x.c}"><b><i></i>${x.n}</b><p>${k ? 'Khoảng ' + k + ' km đường xe · ' : ''}${x.s.length} điểm dừng</p></button>`; }).join('') +
       '<div class="mbtns"><button type="button" class="gm o" data-local="1">Xem vùng Mù Cang Chải</button></div>';
     return;
   }
-  const x = DAYS[d], k = km(x);
+  const x = day(d), k = km(x);
   let h = `<h3>${x.n}</h3><p class="sum">${k ? 'Khoảng ' + k + ' km đường xe' : ''}</p><ol class="stops" style="--c:${x.c}">`;
   x.s.forEach(([key, t, n, note], i) => {
     h += `<li><button type="button" class="s" data-k="${key}"><span class="no">${i + 1}</span><span><time>${t}</time><b>${n}</b>${note ? `<p>${note}</p>` : ''}</span></button></li>`;
@@ -631,7 +766,7 @@ function drawDay(d) {
   view.clearLayers(); markers = {};
   const pts = [];
   (d ? [d] : [1, 2, 3]).forEach(i => {
-    const x = DAYS[i], seen = new Set(), thin = !d && i === 3;
+    const x = day(i), seen = new Set(), thin = !d && i === 3;
     x.l.forEach(k => {
       if (seen.has(k)) return; seen.add(k);
       const line = legLine[k]; pts.push(...line);
@@ -640,15 +775,15 @@ function drawDay(d) {
     });
   });
   const marks = {};
-  if (d) DAYS[d].s.forEach(([k, t, n, note], i) => (marks[k] = marks[k] || {n, items: []}).items.push([i + 1, t, n, note]));
-  else ['hn', 'nb', 'nbk', 'hs', 'mx', 'tt', 'dx'].forEach(k => marks[k] = {n: P[k][2], items: []});
-  if (!d || DAYS[d].via) VIA.forEach(([a, b, n, dir = 'right']) => L.marker([a, b], {icon: L.divIcon({className: '', iconSize: [0, 0], html: '<div class="via"></div>'}), keyboard: false, interactive: false}).bindTooltip(esc(n), {permanent: true, direction: dir, offset: dir === 'right' ? [8, 0] : [0, dir === 'top' ? -8 : 8], className: 'tag vt'}).addTo(view));
+  if (d) day(d).s.forEach(([k, t, n, note], i) => (marks[k] = marks[k] || {n, items: []}).items.push([i + 1, t, n, note]));
+  else [1, 2, 3].forEach(i => day(i).s.forEach(([k]) => { marks[k] = marks[k] || {n: P[k][2], items: []}; }));
+  if (!d || day(d).via) VIA.forEach(([a, b, n, dir = 'right']) => L.marker([a, b], {icon: L.divIcon({className: '', iconSize: [0, 0], html: '<div class="via"></div>'}), keyboard: false, interactive: false}).bindTooltip(esc(n), {permanent: true, direction: dir, offset: dir === 'right' ? [8, 0] : [0, dir === 'top' ? -8 : 8], className: 'tag vt'}).addTo(view));
   Object.entries(marks).forEach(([k, m]) => {
     const lab = m.items.map(it => it[0]).join('·');
-    const html = d ? `<div class="pin${lab.length > 2 ? ' w' : ''}" style="--c:${DAYS[d].c}">${lab}</div>` : `<div class="pin dot" style="--c:${k === 'hs' ? '#c2185b' : '#3c4043'}"></div>`;
+    const html = d ? `<div class="pin${lab.length > 2 ? ' w' : ''}" style="--c:${day(d).c}">${lab}</div>` : `<div class="pin dot" style="--c:${k === 'hs' ? '#c2185b' : '#3c4043'}"></div>`;
     const mk = L.marker([P[k][0], P[k][1]], {icon: L.divIcon({className: '', iconSize: [0, 0], html}), keyboard: false, riseOnHover: true});
-    const far = k === 'hn' || k === 'nb' || k === 'hs';
-    const left = k === 'mx';
+    const far = k === 'hn' || k === 'md' || k === 'nb' || k === 'hs';
+    const left = k === 'mx' || k === 'md';
     mk.bindTooltip(esc(m.n), {permanent: true, direction: left ? 'left' : 'right', offset: [left ? -14 : 14, 0], className: 'tag' + (far ? '' : ' st')});
     mk.bindPopup(m.items.length ? m.items.map(([no, t, n, note]) => `<b>${no}. ${t}</b> · ${n}${note ? '<br>' + note : ''}`).join('<hr>') : `<b>${esc(m.n)}</b>`);
     mk.addTo(view); markers[k] = mk;
@@ -665,6 +800,7 @@ function select(d) {
 }
 
 document.getElementById('mtabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) select(+b.dataset.d); });
+document.addEventListener('mcc-plan', () => { setTab(); select(cur); });
 side.addEventListener('click', e => {
   const b = e.target.closest('button');
   if (!b) return;
@@ -727,6 +863,7 @@ function build() {
   vis();
 }
 
+setTab();
 renderSide(0);
 (async () => {
   try {

@@ -1,10 +1,10 @@
 # Kế hoạch Mù Cang Chải 25–27/12/2026
 
-Ở homestay **Top view La Pan Tan** (La Pán Tẩn, nay thuộc xã Púng Luông, Lào Cai). Nhận phòng thứ Sáu 25/12 từ 14:00, trả phòng Chủ nhật 27/12 trước 12:00.
+Đi một mình. Ở homestay **Top view La Pan Tan** (La Pán Tẩn, nay thuộc xã Púng Luông, Lào Cai). Nhận phòng thứ Sáu 25/12 từ 14:00, trả phòng Chủ nhật 27/12 trước 12:00.
 
 | File | Nội dung |
 | --- | --- |
-| `index.html` | Trang kế hoạch: lịch trình, bản đồ lộ trình từng ngày, hoa nở, thời tiết, xe, chi phí, danh sách việc cần làm |
+| `index.html` | Trang kế hoạch: lịch trình, bản đồ lộ trình từng ngày, hoa nở, thời tiết, xe, chi phí, danh sách việc cần làm. Có nút chuyển giữa hai phương án đi (sáng thứ Sáu hoặc đêm thứ Năm); lịch trình, xe, bản đồ và chi phí đổi theo |
 | `map-data.json` | Dữ liệu bản đồ cho trang: đường, sông, địa danh (OpenStreetMap) và tuyến từng chặng (OSRM) |
 | `README.md` | Bản chữ của kế hoạch (file này) |
 
@@ -12,16 +12,19 @@ Bản đồ trong `index.html` tải `map-data.json` nên cần mở qua web ser
 
 ## Tóm tắt
 
-Đi limousine 5h sáng thứ Sáu 25/12, xuống Ngã Ba Kim khoảng 10h30, rồi xe ôm 4 km lên homestay. Chiều về đi limousine 13h hoặc xe giường nằm 15h Chủ nhật 27/12, bắt xe ở Ngã Ba Kim.
+Có hai phương án đi; chiều về giống nhau: limousine 13h hoặc xe giường nằm 15h Chủ nhật 27/12, bắt xe ở Ngã Ba Kim.
 
+- **Đi sáng thứ Sáu 25/12:** limousine 5h sáng, xuống Ngã Ba Kim khoảng 10h30, rồi xe ôm 4 km lên homestay.
+- **Đi đêm thứ Năm 24/12:** giường nằm Hưng Thành – Hà Trang 19h30 từ bến Mỹ Đình, xuống Ngã Ba Kim khoảng 2h–3h sáng, nghỉ ở văn phòng nhà xe tới sáng, 7h30 lên homestay. Có thêm trọn buổi sáng thứ Sáu và rẻ hơn khoảng 300–400 nghìn, đổi lại ngủ trên xe và phải chờ tới 14h nhận phòng (xem lịch ngày đầu ở phần Lịch trình).
 - **Hoa:** khu La Pán Tẩn quanh homestay đang nở đều và đẹp (bài ngày 21/12). Garrya chưa nở hết.
 - **Thời tiết:** 25/12 có thể mưa phùn, 26/12 sáng sương mù, sáng 27/12 trời quang nhưng chỉ khoảng 2°C.
 - **Việc gấp:** đặt vé xe cả hai chiều sớm vì trùng Giáng sinh và cuối tuần.
 
 ## Việc cần làm ngay
 
-- [ ] Gọi đặt vé chiều đi và chiều về. Nói rõ xuống xe và đón ở Ngã Ba Kim.
-- [ ] Nhắn homestay qua Booking: giờ đến, nhờ đón ở Ngã Ba Kim (hỏi giá), gửi đồ nếu đến trước 14h, đặt bữa tối 25 và 26/12.
+- [ ] Gọi đặt vé chiều đi và chiều về. Nói rõ xuống xe và đón ở Ngã Ba Kim. Đi đêm thì xin nghỉ ở văn phòng nhà xe tới sáng.
+- [ ] Nhắn homestay qua Booking: giờ đến, nhờ đón ở Ngã Ba Kim (hỏi giá), gửi đồ nếu đến trước 14h, đặt bữa tối 25 và 26/12. Đi đêm thì xin nhận phòng sớm (hỏi phụ thu) và nhờ đón khoảng 7h30.
+- [ ] Gửi lịch trình, số nhà xe và số homestay cho người nhà; bật chia sẻ vị trí trên điện thoại.
 - [ ] Hỏi homestay thuê xe máy hoặc xe ôm dẫn đường. Khách cũ kể chủ nhà (anh Chay) chở đi các điểm quanh bản và giúp mua vé xe.
 - [ ] Rút tiền mặt cho vé vườn hoa, xe ôm, ăn uống.
 - [ ] Tải bản đồ ngoại tuyến khu Mù Cang Chải trong Google Maps, lưu vị trí homestay.
@@ -29,16 +32,24 @@ Bản đồ trong `index.html` tải `map-data.json` nên cần mở qua web ser
 
 ## Xe từ Hà Nội
 
-Limousine 5h sáng là lựa chọn hợp nhất: qua đèo Khau Phạ lúc trời sáng, tới nơi trước giờ ăn trưa. Muốn tiết kiệm thì đi giường nằm ban ngày của Thế Anh. Giờ tới Ngã Ba Kim là ước tính; mọi xe đều chạy qua Ngã Ba Kim trên quốc lộ 32.
+Đi sáng thì limousine 5h là lựa chọn hợp nhất: qua đèo Khau Phạ lúc trời sáng, tới nơi trước giờ ăn trưa. Đi đêm thì chọn Hưng Thành – Hà Trang 19h30, vì nhà xe có văn phòng ở Ngã Ba Kim cho khách nghỉ miễn phí tới sáng. Giờ tới Ngã Ba Kim là ước tính; mọi xe đều chạy qua Ngã Ba Kim trên quốc lộ 32.
 
-### Chiều đi
+### Chiều đi, sáng thứ Sáu 25/12
 
 | Nhà xe | Giờ rời Hà Nội | Tới Ngã Ba Kim (ước tính) | Giá/người/chiều | Ghi chú |
 | --- | --- | --- | --- | --- |
-| Limousine Mù Cang Chải, 032 996 1420 | 5h00 thứ Sáu 25/12 (Giải Phóng, GO! Thăng Long, Nội Bài 6h00) | 10h00–10h30 | 650.000đ | Khuyên dùng |
-| An Bình Limousine, 0988 050 310 | 5h30 thứ Sáu 25/12 | 10h30–11h00 | 650.000–700.000đ | Bài 23/11 gọi là "Bình An", ghi 5h00, 700.000đ, đón ở Bách Khoa, Rạp xiếc TW, Big C, Nội Bài; hỏi lại khi gọi |
-| Giường nằm Thế Anh (Mỹ Đình, ô 30), 1900 5268 | 9h00 hoặc 10h00 thứ Sáu 25/12 | 14h00–15h00 | 250.000–350.000đ | Rẻ, tới gần đúng giờ nhận phòng |
-| Giường nằm Hưng Thành – Hà Trang, 0975 559 911 / 0969 535 757 | 19h30 thứ Năm 24/12, Mỹ Đình | 2h00–3h00 sáng 25/12 | 250.000–350.000đ | Có văn phòng ở Ngã Ba Kim cho khách nghỉ tới sáng; mệt, phải chờ tới 14h nhận phòng |
+| Limousine Mù Cang Chải, 032 996 1420 | 5h00 (Giải Phóng, GO! Thăng Long, Nội Bài 6h00) | 10h00–10h30 | 650.000đ | Khuyên dùng |
+| An Bình Limousine, 0988 050 310 | 5h30 | 10h30–11h00 | 650.000–700.000đ | Bài 23/11 gọi là "Bình An", ghi 5h00, 700.000đ, đón ở Bách Khoa, Rạp xiếc TW, Big C, Nội Bài; hỏi lại khi gọi |
+| Giường nằm Thế Anh (Mỹ Đình, ô 30), 1900 5268 | 9h00 hoặc 10h00 | 14h00–15h00 | 250.000–350.000đ | Rẻ, tới gần đúng giờ nhận phòng |
+
+### Chiều đi, tối thứ Năm 24/12
+
+| Nhà xe | Giờ rời Hà Nội | Tới Ngã Ba Kim (ước tính) | Giá/người/chiều | Ghi chú |
+| --- | --- | --- | --- | --- |
+| Giường nằm Hưng Thành – Hà Trang, 0975 559 911 / 0969 535 757 | 19h30, bến Mỹ Đình | 2h00–3h00 sáng 25/12 | 250.000–350.000đ | Khuyên dùng. Có văn phòng ở Ngã Ba Kim cho khách nghỉ miễn phí tới sáng; nhà xe cam kết đã đặt vé là có giường |
+| Giường nằm Kiên Hiền, 0976 176 355 / 0973 955 543 | 18h30 Mỹ Đình, Nội Bài khoảng 19h00, chạy cao tốc | khoảng 2h (qua điểm dù lượn 1h30, tới thị trấn 3h00) | 300.000–400.000đ | Không thấy ghi có chỗ nghỉ ở Ngã Ba Kim; hỏi khi đặt |
+| Giường nằm Đăng Linh, 0358 411 444 / 0846 824 555 | 21h00, số 2 Phạm Văn Đồng | chưa có, ước tính 3h–4h | hỏi khi gọi | Trước đây là nhà xe Thế Anh Bắc Giang, khác với Thế Anh Mỹ Đình |
+| Giường nằm Cường Lan / Gia Khánh, 0961 357 799 / 0966 588 388 | khoảng 0h00, đón ở Mai Dịch | chưa có, ước tính 6h–7h | 300.000–400.000đ | Tới lúc trời sáng; gọi hỏi giờ tới |
 
 ### Chiều về (Chủ nhật 27/12)
 
@@ -68,7 +79,7 @@ Homestay cách Ngã Ba Kim khoảng 4 km đường xe: rẽ từ quốc lộ 32 
 
 Ngày đầu và ngày cuối ngắm hoa quanh homestay; ngày giữa đi vòng thị trấn Mù Cang Chải. Mặt trời mọc khoảng 6h40 và lặn khoảng 17h27, nên về tới chỗ ở trước 17h30.
 
-### Thứ Sáu 25/12: lên đường, hoa La Pán Tẩn
+### Thứ Sáu 25/12: lên đường, hoa La Pán Tẩn (phương án đi sáng)
 
 1. 5h00 lên limousine. Khoảng 9h qua Tú Lệ và đèo Khau Phạ.
 2. 10h00–10h30 xuống Ngã Ba Kim, ăn trưa sớm.
@@ -76,6 +87,20 @@ Ngày đầu và ngày cuối ngắm hoa quanh homestay; ngày giữa đi vòng 
 4. 14h30–17h00 đi khu hoa La Pán Tẩn quanh bản. Bài 21/12 ghi khu này có 2 lối vào và 2 khu chụp, vé 20.000đ vào khu cộng 20.000đ chụp. Hỏi chủ nhà đường vào bản Trống Tông.
 5. 17h00 ngắm hoàng hôn từ homestay hoặc Đồi Mâm Xôi.
 6. Tối ăn cơm nhà; khách cũ khen món gà đen.
+
+### Đêm thứ Năm 24/12 → thứ Sáu 25/12 (phương án đi đêm)
+
+1. 19h00 tối thứ Năm có mặt ở bến Mỹ Đình, xe chạy 19h30. Ăn tối trước; mang áo ấm, gối cổ, bịt mắt lên xe.
+2. Khoảng 2h–3h xuống Ngã Ba Kim, vào văn phòng nhà xe ngủ tiếp tới sáng.
+3. 6h30 ăn sáng ở Ngã Ba Kim.
+4. 7h30 chủ nhà đón hoặc xe ôm lên homestay (4 km), gửi đồ.
+5. 8h30–11h00 khu hoa La Pán Tẩn và bản Trống Tông. Trời âm u vẫn chụp cận hoa đẹp.
+6. 11h30 ăn trưa ở homestay.
+7. 14h nhận phòng, ngủ bù tới khoảng 16h. Được nhận phòng sớm thì ngủ luôn từ trưa.
+8. 16h45 lên Đồi Mâm Xôi ngắm hoàng hôn nếu trời không quá nhiều mây, về trước 17h30.
+9. Tối ăn cơm nhà, ngủ sớm.
+
+Thứ Bảy và Chủ nhật giống nhau ở cả hai phương án.
 
 ### Thứ Bảy 26/12: vòng thị trấn
 
@@ -85,8 +110,8 @@ Ngày đầu và ngày cuối ngắm hoa quanh homestay; ngày giữa đi vòng 
 4. 10h30–11h30 hàng tớ dày ven sông Nậm Kim và đầu bản Thái.
 5. 11h30 ăn trưa ở thị trấn; bài review gợi ý quán Thùy Linh, Quyền Hường.
 6. Chiều chọn một trong hai:
+   - Quay về hướng Ngã Ba Kim, lên Sống lưng khủng long ở Dế Xu Phình (vé 20.000đ, cách homestay khoảng 7 km) ngắm hoàng hôn. Chiều nay dự báo trời quang nên hợp đi chỗ này.
    - Háng Gàng, khoảng 17 km từ trung tâm theo hướng Kim Nọi, vắng khách. Chỉ đi nếu tay lái vững, và rời đó trước 15h30.
-   - Quay về hướng Ngã Ba Kim, lên Sống lưng khủng long ở Dế Xu Phình (vé 20.000đ, cách homestay khoảng 7 km) ngắm hoàng hôn.
 7. Về homestay trước 17h30.
 
 ### Chủ nhật 27/12: bình minh, về Hà Nội
@@ -99,15 +124,18 @@ Ngày đầu và ngày cuối ngắm hoa quanh homestay; ngày giữa đi vòng 
 
 Tuỳ chọn: bay dù lượn ở đèo Khau Phạ giá từ 2.190.000đ cho 15 phút (bài 11/12/2026), phải đặt trước và tuỳ thời tiết. Sáng 26/12 dự báo sương mù, nên hỏi đơn vị bay khung giờ chiều.
 
+Muốn ở trọn Chủ nhật: gửi đồ ở homestay, chiều đi dù lượn hoặc Sống lưng khủng long, rồi bắt xe đêm Hưng Thành – Hà Trang (rời thị trấn 21h00, qua Ngã Ba Kim khoảng 21h20–21h40), về Hà Nội khoảng 4h–5h sáng thứ Hai.
+
 ### Quãng đường từng ngày (theo bản đồ)
 
 | Ngày | Tuyến | Khoảng cách |
 | --- | --- | --- |
-| Thứ Sáu 25/12 | Hà Nội (GO! Thăng Long) → Nội Bài → Ngã Ba Kim → homestay → Đồi Mâm Xôi → homestay | khoảng 303 km |
+| Thứ Sáu 25/12, đi sáng | Hà Nội (GO! Thăng Long) → Nội Bài → Ngã Ba Kim → homestay → Đồi Mâm Xôi → homestay | khoảng 303 km |
+| Đêm 24 → thứ Sáu 25/12, đi đêm | Bến xe Mỹ Đình → cầu Thăng Long → cao tốc → Ngã Ba Kim → homestay → Đồi Mâm Xôi → homestay | khoảng 291 km |
 | Thứ Bảy 26/12 | Homestay → thị trấn (nhà hàng Thùy Linh) → Dế Xu Phình → homestay | khoảng 46 km |
 | Chủ nhật 27/12 | Homestay → Đồi Mâm Xôi → homestay → Ngã Ba Kim → Nội Bài → Hà Nội | khoảng 304 km |
 
-Tuyến xe khách trên bản đồ là đường ngắn nhất (cao tốc Nội Bài – Lào Cai, Văn Chấn, Nghĩa Lộ, Tú Lệ, đèo Khau Phạ); nhà xe có thể đi khác. Mồ Dề, Đồi Móng Ngựa và các vườn hoa La Pán Tẩn chưa có vị trí chính xác trên OpenStreetMap nên không được đánh dấu.
+Tuyến xe khách trên bản đồ vẽ theo cao tốc Nội Bài – Lào Cai rồi Văn Chấn, Nghĩa Lộ, Tú Lệ, đèo Khau Phạ; nhà xe có thể đi khác. Mồ Dề, Đồi Móng Ngựa và các vườn hoa La Pán Tẩn chưa có vị trí chính xác trên OpenStreetMap nên không được đánh dấu.
 
 ## Đi lại trên đó: xe máy hay xe ôm
 
@@ -115,11 +143,11 @@ Tự lái xe máy được nếu đã quen đường núi; nếu chưa, đi xe �
 
 | Cách đi | Giá | Hợp với |
 | --- | --- | --- |
-| Thuê xe máy tự lái | 150.000–250.000đ/ngày, xăng khoảng 50.000đ/ngày | Tay lái vững, muốn chủ động; hỏi thuê ngay ở homestay |
-| Xe ôm từng điểm | 100.000–200.000đ/người/điểm | Điểm dốc như Móng Ngựa, hoặc chỉ đi 1–2 điểm |
-| Xe ôm kèm chụp ảnh cả ngày | Khoảng 1.500.000đ/ngày nếu từ 2 người (bài 23/11/2026) | Muốn có ảnh đẹp, không phải lái |
+| Thuê xe máy tự lái | 150.000–250.000đ/ngày, xăng khoảng 50.000đ/ngày; đi một mình thì tự trả cả | Tay lái vững, muốn chủ động; hỏi thuê ngay ở homestay |
+| Xe ôm từng điểm | 100.000–200.000đ/lượt/điểm | Điểm dốc như Móng Ngựa, hoặc chỉ đi 1–2 điểm |
+| Xe ôm kèm chụp ảnh cả ngày | Khoảng 1.500.000đ/ngày khi đi từ 2 người (bài 23/11/2026); đi một mình hỏi giá trước | Muốn có người dẫn đường và chụp ảnh, không phải lái |
 
-- Chọn xe số hoặc xe côn khoẻ; thử phanh và lốp trước khi nhận. Xe yếu chở 2 người không lên nổi dốc.
+- Chọn xe số hoặc xe côn khoẻ; thử phanh và lốp trước khi nhận.
 - Có thể kết hợp: tự lái trên quốc lộ 32, gửi xe ở chân dốc rồi đi xe ôm lên điểm.
 - Bài ngày 4/12/2026 ghi Trống Tông và Mồ Dề chỉ vào được bằng xe máy.
 
@@ -156,27 +184,31 @@ Nguồn: [Open-Meteo](https://open-meteo.com/) tại đúng toạ độ homestay
 - [ ] Sạc dự phòng, kem chống nắng, son dưỡng
 - [ ] Tiền mặt, CCCD, bằng lái xe máy nếu tự lái
 - [ ] Quần áo màu sặc sỡ để chụp ảnh với hoa
+- [ ] Đi đêm: gối cổ, bịt mắt, nút tai
 
 ## Chi phí dự kiến
 
-Ngoài tiền phòng đã đặt, mỗi người cần khoảng 2,55–3,25 triệu nếu đi limousine, hoặc 1,75–2,55 triệu nếu đi giường nằm. Tính cho 2 người đi chung một xe máy.
+Ngoài tiền phòng đã đặt, đi một mình cần khoảng 2,75–3,55 triệu nếu đi sáng 25/12 bằng limousine, hoặc 2,4–3,25 triệu nếu đi đêm 24/12 bằng giường nằm. Chiều về tính limousine 13h cho cả hai; tự thuê một xe máy, không chia với ai.
 
-| Khoản (đ/người) | Đi limousine | Đi giường nằm |
+| Khoản (đ) | Đi sáng 25, limousine | Đi đêm 24, giường nằm |
 | --- | --- | --- |
-| Xe Hà Nội – Mù Cang Chải, 2 chiều | 1.300.000–1.400.000 | 500.000–700.000 |
+| Xe chiều đi | 650.000–700.000 | 250.000–350.000 |
+| Xe về, limousine 13h | 650.000–700.000 | 650.000–700.000 |
 | Xe ôm Ngã Ba Kim – homestay, 2 lượt | 200.000–400.000 | 200.000–400.000 |
-| Xe máy 2 ngày và xăng, chia đôi | 200.000–300.000 | 200.000–300.000 |
+| Xe máy 2 ngày và xăng | 400.000–600.000 | 400.000–600.000 |
 | Vé vườn hoa, điểm tham quan, gửi xe | 150.000–250.000 | 150.000–250.000 |
-| Ăn uống 2,5 ngày | 700.000–900.000 | 700.000–900.000 |
-| **Tổng** | **2.550.000–3.250.000** | **1.750.000–2.550.000** |
+| Ăn uống 2,5 ngày | 700.000–900.000 | 750.000–950.000 |
+| **Tổng** | **2.750.000–3.550.000** | **2.400.000–3.250.000** |
 
-Khoản thêm nếu muốn: bay dù lượn từ 2.190.000đ, vé Garrya kèm bữa trưa 1.000.000đ. Giá ăn uống theo [bài review tháng 8/2026](https://www.facebook.com/phuotluon/posts/1588666239289466/): sáng 30.000–40.000đ, trưa 80.000–100.000đ, tối khoảng 150.000đ.
+Đi đêm có thêm bữa sáng ở Ngã Ba Kim, chưa tính phụ thu nhận phòng sớm nếu có. Về bằng giường nằm An Bình 15h (350.000đ) thì bớt khoảng 300.000–350.000đ. Khoản thêm nếu muốn: bay dù lượn từ 2.190.000đ, vé Garrya kèm bữa trưa 1.000.000đ. Giá ăn uống theo [bài review tháng 8/2026](https://www.facebook.com/phuotluon/posts/1588666239289466/): sáng 30.000–40.000đ, trưa 80.000–100.000đ, tối khoảng 150.000đ.
 
 ## Lưu ý an toàn
 
 Rủi ro lớn nhất là đường dốc vào bản và người giả nhà xe trên mạng.
 
 - Chỉ đặt xe qua số điện thoại chính thức của nhà xe. [Bài cảnh báo trong nhóm](https://www.facebook.com/groups/217535659524050/permalink/1113828276561446/) nói có người giả nhà xe nhận cọc; đừng chuyển tiền cho tài khoản lạ trong bình luận.
+- Đi một mình: gửi lịch trình cho người nhà và bật chia sẻ vị trí. Sạc đầy điện thoại, mang sạc dự phòng; đường núi có thể có đoạn sóng yếu.
+- Đi đêm: khi ngủ trên xe, để giấy tờ, tiền và điện thoại trong túi đeo sát người.
 - Không chạy xe máy khi trời tối: trời tối nhanh sau 17h30, trên đèo hay có sương mù.
 - Xuống dốc bằng số thấp, phanh đều, đội mũ bảo hiểm. Tay lái chưa vững thì đi xe ôm, đừng liều.
 - Đi ô tô hay xe ôm thì hỏi giá trước khi lên xe.
