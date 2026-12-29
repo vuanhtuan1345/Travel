@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kế hoạch Mù Cang Chải 31/12–2/1</title>
+<meta name="description" content="Lịch trình 2 ngày 1 đêm cho 2 người, tối 31/12 đến trưa 2/1: lịch từng giờ, bản đồ, hoa nở, xe, chi phí.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Kế hoạch Mù Cang Chải mùa hoa tớ dày">
+<meta property="og:description" content="Lịch trình 2 ngày 1 đêm cho 2 người, tối 31/12 đến trưa 2/1: lịch từng giờ, bản đồ, hoa nở, xe, chi phí.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vuanhtuan1345.github.io/Travel/mu-cang-chai/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141f1c'/%3E%3Ccircle cx='16' cy='13' r='8' fill='%23ef7fb0'/%3E%3Crect x='14.5' y='19' width='3' height='8' fill='%23c98b5a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{color-scheme:dark;--bg:#0e1614;--bg2:#141f1c;--warm:#2a1a17;--ink:#f4ede4;--dim:#b9b1a6;--pink:#ff86ae;--yel:#ffd84d;--sky:#8fd3ff;--mint:#7fe0b8;--peach:#ffb27a;--line:#2b3834}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,input:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--bg2)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+
+nav.top{display:flex;align-items:center;gap:12px;background:#0a100e;border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav.top .scroll{display:flex;gap:2px;flex:1}
+nav.top .scroll a{color:var(--c);font-weight:600;text-decoration:none;padding:14px 10px;min-height:48px;display:flex;align-items:center}
+nav.top .scroll a:hover{text-decoration:underline}
+.docbtn{flex:none;border:1.5px solid var(--ink);border-radius:8px;padding:9px 14px;font-weight:600;text-decoration:none;white-space:nowrap}
+@media(min-width:900px){nav.top{position:sticky;top:0;z-index:5}}
+
+.hero{position:relative;display:flex;min-height:clamp(470px,60vh,640px);background:#0d1a21;overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .in{position:relative;width:100%;max-width:calc(1240px + 2 * max(5vw,16px));margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,16px) clamp(250px,34vw,300px)}
+h1{font-weight:800;font-size:clamp(36px,5vw,52px);line-height:1.05;margin:0 0 14px;max-width:16ch}
+.sub{font-size:clamp(17px,1.6vw,20px);font-weight:600;max-width:46ch;margin:0}
+.sub b{color:var(--yel)}
+.lb{font:600 19px "Be Vietnam Pro",sans-serif;fill:#fff6ec;paint-order:stroke;stroke:#0e1614;stroke-width:5px;stroke-linejoin:round}
+.lb.on{fill:#33303a;stroke:#f5e6db}
+
+.figs{background:var(--warm)}
+.cap{margin:0 0 12px;color:#e9d9cf;font-weight:600}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:18px 28px}
+.nums b{display:block;font-size:clamp(34px,4.4vw,52px);line-height:1.05;font-weight:800;color:var(--pink)}
+.nums b{white-space:nowrap;font-size:clamp(34px,3.6vw,46px)}
+.nums span{color:#e9d9cf}
+
+h2{display:inline-block;background:var(--yel);color:#141414;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.1;padding:6px 14px;margin:0 0 16px}
+h2.t{display:block;background:none;color:var(--yel);padding:0;font-size:clamp(24px,2.6vw,30px)}
+.lead{color:var(--dim);max-width:68ch;margin:0 0 22px}
+.note{color:var(--dim);font-size:15px;margin:14px 0 0;max-width:72ch}
+.two{display:grid;gap:40px}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.two.even{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.ck{list-style:none;margin:0;padding:0;display:grid;column-gap:32px}
+@media(min-width:760px){.ck.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:11px 0;min-height:48px;cursor:pointer;border-top:1px solid var(--line)}
+.ck input{width:22px;height:22px;accent-color:var(--pink);margin:2px 0 0;flex:none;cursor:pointer}
+.ck input:checked+span{color:var(--dim);text-decoration:line-through}
+
+.days{display:grid;gap:36px}
+@media(min-width:820px){.days{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}}
+.day h3{font-size:26px;line-height:1.1;margin:0;font-weight:800;color:var(--c)}
+.day .meta{margin:6px 0 12px;color:var(--dim)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:4px 12px;padding:13px 0;border-top:1px solid var(--line)}
+.tl time{font-weight:800;font-size:21px;color:var(--pink);line-height:1.25}
+.tl b{display:block;font-weight:600;font-size:17px;line-height:1.35}
+.tl p{margin:4px 0 0;color:var(--dim);font-size:15px}
+.tl .chip{margin-left:6px;vertical-align:2px}
+
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--cc);color:#141414;white-space:nowrap}
+.fl{list-style:none;margin:0;padding:0}
+.fl li{padding:14px 0;border-top:1px solid var(--line)}
+.fl .r{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.fl b{font-size:18px;font-weight:600}
+.fl p{margin:5px 0 0;color:var(--dim);font-size:15px}
+
+.sun{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 20px}
+.sun b{display:block;font-size:clamp(32px,3.6vw,44px);font-weight:800;line-height:1.05;color:var(--peach)}
+.sun span{color:var(--dim)}
+.wx{list-style:none;margin:0;padding:0}
+.wx li{display:grid;grid-template-columns:5.8em minmax(0,1fr);gap:4px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.wx .d{font-weight:600}
+.track{position:relative;height:34px;background:#1d2a27;border-radius:6px}
+.bar{position:absolute;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,var(--sky),var(--peach));display:flex;justify-content:space-between;align-items:center;padding:0 7px;font-weight:800;font-size:14px;color:#10161a;white-space:nowrap}
+.wx p{grid-column:2;margin:0;color:var(--dim);font-size:15px}
+.axis{display:grid;grid-template-columns:5.8em minmax(0,1fr);gap:12px;color:var(--dim);font-size:13px;padding-top:6px}
+.axis div{display:flex;justify-content:space-between}
+
+.bus{list-style:none;margin:0;padding:0}
+.bus li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:4px 12px;padding:15px 0;border-top:1px solid var(--line)}
+.bus time{font-weight:800;font-size:24px;line-height:1.2;color:var(--pink)}
+.bus .n{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.bus b{font-size:18px;font-weight:600}
+.bus p{margin:4px 0 0;color:var(--dim);font-size:15px}
+.bus p.pr{color:var(--ink);font-weight:600;font-size:16px}
+.bus a{color:var(--sky);font-weight:600}
+
+.route{list-style:none;margin:6px 0 28px;padding:0;display:grid}
+.route li{position:relative;padding:0 0 22px 30px;border-left:3px solid var(--pink)}
+.route li:last-child{border-color:transparent}
+.route li::before{content:"";position:absolute;left:-10px;top:3px;width:17px;height:17px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 4px var(--bg)}
+.route li.end::before{background:var(--yel)}
+.route time{display:block;color:var(--pink);font-weight:800;font-size:15px}
+.route b{display:block;font-weight:800;font-size:20px;line-height:1.2}
+.route span{color:var(--dim);font-size:15px}
+@media(min-width:820px){.route{grid-template-columns:repeat(5,minmax(0,1fr))}.route li{padding:30px 14px 0 0;border-left:0;border-top:3px solid var(--pink)}.route li::before{left:0;top:-10px}}
+
+.opts{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.opt{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.opt h3{margin:0;font-size:19px;font-weight:600}
+.opt .p{font-size:30px;font-weight:800;line-height:1.15;color:var(--pink);margin:6px 0}
+.opt p{margin:0;color:var(--dim);font-size:15px}
+.book{display:grid;gap:18px 32px;border-color:var(--yel);margin:0}
+@media(min-width:900px){.book{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.book h4{margin:0 0 8px;font-size:16px;font-weight:600}
+.book ul.plain{font-size:15px}
+.book ul.plain li{margin:0 0 6px}
+.opt .chip{margin-top:8px}
+.opt p.u{margin:-4px 0 10px;font-weight:600}
+.opt p+p>a{display:inline-block;padding:10px 0;color:var(--sky);font-weight:600}
+.opt p>b{color:var(--ink);font-weight:600}
+ul.plain{margin:0;padding-left:20px}
+ul.plain li{margin:0 0 10px}
+ul.plain li::marker{color:var(--pink)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.links a{border:1.5px solid var(--sky);color:var(--sky);border-radius:8px;padding:10px 14px;font-weight:600;text-decoration:none;min-height:44px}
+
+.tot{display:grid;gap:6px;margin:0 0 18px}
+.tot div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.tot b{font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.1;color:var(--pink)}
+.tot span{color:var(--dim)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:600;font-size:14px}
+td+td,th+th{white-space:nowrap}
+tr.sum td{font-weight:800;color:var(--yel);border-bottom:0}
+
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:8px 0;border-top:1px solid var(--line)}
+.src a{color:var(--sky)}
+footer{color:var(--dim);font-size:15px}
+
+.mapbox{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#ece8df}
+.mtabs{display:flex;gap:8px;padding:10px;background:#0a100e;overflow-x:auto}
+.mtabs button{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid #3a4743;background:transparent;color:var(--ink);font:600 15px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.mtabs button[aria-pressed=true]{background:var(--ink);color:#141414;border-color:var(--ink)}
+.mtabs button:focus-visible,#mside button:focus-visible,.gm:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.mtabs i{width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px #fff}
+.mgrid{display:grid}
+@media(min-width:900px){.mgrid{grid-template-columns:minmax(0,1fr) 360px}}
+#map{height:clamp(380px,62vh,620px);background:#ece8df;font-family:"Be Vietnam Pro",system-ui,sans-serif}
+#map .msg{display:grid;place-items:center;height:100%;color:#3c4043;font-weight:600;padding:20px;text-align:center}
+#mside{background:#fff;color:#202124;padding:18px 18px 22px}
+@media(min-width:900px){#mside{max-height:clamp(380px,62vh,620px);overflow:auto}}
+#mside h3{margin:0;font-size:20px;line-height:1.2;font-weight:800}
+#mside .sum{color:#5f6368;margin:4px 0 12px;font-size:15px}
+#mside .stops{list-style:none;margin:0;padding:0}
+#mside button.s{all:unset;box-sizing:border-box;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;width:100%;padding:7px 6px;border-radius:8px;cursor:pointer}
+#mside button.s:hover{background:#f1f3f4}
+#mside .no{width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center;box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(0,0,0,.15)}
+#mside time{font-weight:800;font-size:15px;color:#202124}
+#mside b{display:block;font-weight:600;font-size:16px;line-height:1.3}
+#mside p{margin:2px 0 0;color:#5f6368;font-size:14px;line-height:1.45}
+#mside li.leg{margin-left:19px;border-left:3px dotted var(--c);padding:4px 0 4px 22px;color:#5f6368;font-size:14px}
+#mside .day{all:unset;box-sizing:border-box;display:block;width:100%;padding:12px;border-radius:10px;border:1px solid #dadce0;margin:0 0 10px;cursor:pointer}
+#mside .day:hover{background:#f1f3f4}
+#mside .day b{display:flex;align-items:center;gap:8px}
+#mside .day i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.mbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.gm{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;background:#1a73e8;color:#fff;font:600 15px "Be Vietnam Pro",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.gm.o{background:#fff;color:#1a73e8;border:1.5px solid #dadce0}
+.pin{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;font:800 12px/24px "Be Vietnam Pro",sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45);white-space:nowrap}
+.pin.w{width:auto;min-width:28px;padding:0 6px;border-radius:14px}
+.pin.dot{width:16px;height:16px}
+.via{position:absolute;transform:translate(-50%,-50%);width:12px;height:12px;border-radius:50%;background:#fff;border:2.5px solid #5f6368}
+#map.z-lo .leaflet-tooltip.st,#map.z-lo .leaflet-tooltip.vt{visibility:hidden}
+#map .leaflet-popup-content{font:14px/1.45 "Be Vietnam Pro",sans-serif;color:#202124}
+#map .leaflet-popup-content hr{border:0;border-top:1px solid #e0e0e0;margin:6px 0}
+.pl{position:absolute;transform:translate(-50%,-50%);font:600 12px "Be Vietnam Pro",sans-serif;color:#4d5156;white-space:nowrap;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;pointer-events:none}
+.pl.city{font-size:15px;font-weight:800;color:#202124}
+.pl.town{font-size:13px;color:#3c4043}
+.pl.peak{color:#6b5a3e}
+.leaflet-tooltip.tag{font:700 13px "Be Vietnam Pro",sans-serif;color:#202124;padding:3px 8px;border-radius:6px}
+.tot .off{opacity:.45}
+th.on{color:var(--yel)}
+td.off,th.off{color:var(--dim)}
+td.on{font-weight:600}
+tr.sum td.off{color:var(--dim)}
+@media(max-width:600px){table{font-size:13px}}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Các mục">
+  <div class="scroll">
+    <a href="#lam-ngay" style="--c:var(--yel)">Cần làm</a>
+    <a href="#cho-o" style="--c:var(--mint)">Chỗ ở</a>
+    <a href="#lich-trinh" style="--c:var(--pink)">Lịch trình</a>
+    <a href="#ban-do" style="--c:var(--sky)">Bản đồ</a>
+    <a href="#hoa" style="--c:var(--peach)">Hoa nở</a>
+    <a href="#thoi-tiet" style="--c:var(--sky)">Thời tiết</a>
+    <a href="#xe" style="--c:var(--mint)">Xe đi về</a>
+    <a href="#len-homestay" style="--c:var(--yel)">Đường đi</a>
+    <a href="#chi-phi" style="--c:var(--pink)">Chi phí</a>
+    <a href="#do-mang" style="--c:var(--peach)">Đồ mang</a>
+    <a href="#nguon" style="--c:var(--sky)">Nguồn</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#0d1a21"/><stop offset=".42" stop-color="#23404a"/><stop offset=".6" stop-color="#93705f"/><stop offset=".74" stop-color="#ec9b78"/><stop offset=".88" stop-color="#f8d19b"/>
+      </linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#ffe7b0" stop-opacity=".8"/><stop offset="1" stop-color="#ffe7b0" stop-opacity="0"/></radialGradient>
+      <g id="tree">
+        <ellipse cx="8" cy="2" rx="46" ry="6" fill="#08100c" opacity=".55"/>
+        <path d="M-6 0C-4-22-7-42-2-60h6c-1 18 3 38 6 60z" fill="#3b2521"/>
+        <path d="M-1-38c-12-10-22-18-34-28M2-46c12-10 24-18 36-24" stroke="#3b2521" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <g fill="#b9456f"><circle cx="-34" cy="-66" r="22"/><circle cx="-4" cy="-78" r="27"/><circle cx="28" cy="-68" r="22"/><circle cx="-16" cy="-54" r="18"/><circle cx="12" cy="-52" r="18"/></g>
+        <g fill="#f07aa3"><circle cx="-30" cy="-72" r="20"/><circle cx="0" cy="-84" r="25"/><circle cx="31" cy="-74" r="19"/><circle cx="-12" cy="-62" r="17"/><circle cx="15" cy="-60" r="16"/><circle cx="-44" cy="-80" r="12"/><circle cx="42" cy="-86" r="11"/></g>
+        <g fill="#ffc3d6"><circle cx="10" cy="-98" r="9"/><circle cx="38" cy="-86" r="7"/><circle cx="-22" cy="-86" r="7"/><circle cx="22" cy="-74" r="6"/></g>
+      </g>
+    </defs>
+    <rect width="1440" height="600" fill="url(#sky)"/>
+    <g fill="#fff" opacity=".7">
+      <circle cx="980" cy="40" r="1.6"/><circle cx="1060" cy="92" r="1.2"/><circle cx="1150" cy="30" r="1.8"/><circle cx="1230" cy="120" r="1.2"/><circle cx="1310" cy="58" r="1.6"/><circle cx="1400" cy="140" r="1.2"/><circle cx="900" cy="130" r="1.2"/><circle cx="1360" cy="210" r="1"/><circle cx="1110" cy="180" r="1"/><circle cx="820" cy="70" r="1.4"/><circle cx="700" cy="150" r="1"/><circle cx="1260" cy="250" r="1"/>
+    </g>
+    <circle cx="790" cy="392" r="190" fill="url(#glow)"/>
+    <circle cx="790" cy="392" r="30" fill="#fff1cf"/>
+    <path d="M0 380C80 352 150 330 230 342C300 352 350 312 430 300C510 290 560 330 620 352C680 372 730 400 790 404C850 402 900 370 960 340C1030 306 1090 300 1160 322C1230 344 1300 320 1360 312C1400 308 1430 318 1440 322V600H0Z" fill="#b88475"/>
+    <path d="M0 430C90 410 160 400 240 412C320 424 380 396 460 392C540 388 600 420 660 432C720 444 780 438 840 428C920 414 980 404 1060 414C1140 424 1200 400 1280 396C1360 392 1410 408 1440 414V600H0Z" fill="#687478"/>
+    <path d="M0 452C60 444 110 448 170 442C240 436 290 446 360 440C430 434 480 444 560 438C640 432 700 446 780 440C860 434 920 444 1000 438C1080 432 1140 444 1220 438C1300 432 1380 442 1440 438V600H0Z" fill="#f5e6db" opacity=".95"/>
+    <path d="M0 452C60 444 110 448 170 442C240 436 290 446 360 440C430 434 480 444 560 438C640 432 700 446 780 440C860 434 920 444 1000 438C1080 432 1140 444 1220 438C1300 432 1380 442 1440 438" fill="none" stroke="#fffaf4" stroke-width="3"/>
+    <path d="M0 470C60 452 140 440 230 446C320 452 380 466 460 470C540 474 610 480 700 496V600H0Z" fill="#36553f"/>
+    <g fill="none" stroke="#4f7352" stroke-width="2.5" opacity=".9">
+      <path d="M10 482C110 462 250 458 380 478"/><path d="M20 498C150 478 300 474 470 492"/><path d="M30 514C170 494 330 490 560 508"/>
+    </g>
+    <path d="M960 600V520C990 470 1060 440 1140 438C1220 436 1300 462 1340 500L1360 600Z" fill="#3c5d43"/>
+    <path d="M960 600V520C990 470 1060 440 1120 438C1080 470 1050 530 1040 600Z" fill="#2c4733"/>
+    <g fill="none" stroke="#5a7d55" stroke-width="2.5">
+      <path d="M1000 500C1040 466 1100 452 1150 452C1210 452 1270 470 1310 500"/><path d="M990 520C1040 484 1100 470 1150 470C1215 470 1280 490 1320 520"/><path d="M985 542C1040 506 1100 490 1150 490C1220 490 1290 512 1330 545"/>
+    </g>
+    <path d="M1150 438C1220 436 1300 462 1340 500" fill="none" stroke="#7aa070" stroke-width="3"/>
+    <path d="M0 520C100 506 220 500 330 510C430 520 520 498 600 478C640 468 700 464 740 470C790 478 820 500 900 506C1000 514 1100 516 1200 522C1300 528 1380 518 1440 512V600H0Z" fill="#15241c"/>
+    <path d="M0 520C100 506 220 500 330 510C430 520 520 498 600 478C640 468 700 464 740 470C790 478 820 500 900 506C1000 514 1100 516 1200 522C1300 528 1380 518 1440 512" fill="none" stroke="#3a5641" stroke-width="3"/>
+    <path d="M704 470C730 492 690 512 724 532C760 552 720 576 748 600" fill="none" stroke="#8b7d68" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 8" opacity=".85"/>
+    <ellipse cx="694" cy="469" rx="46" ry="4" fill="#08100c" opacity=".6"/>
+    <polygon points="648,468 648,450 664,446 664,468" fill="#553c2e"/>
+    <rect x="664" y="446" width="58" height="22" fill="#7b5a43"/>
+    <polygon points="640,452 662,430 714,428 732,448 664,450" fill="#2d2622"/>
+    <polygon points="714,428 732,448 720,448 706,431" fill="#6a594d"/>
+    <path d="M662 430H714" stroke="#9a8576" stroke-width="2"/>
+    <rect x="672" y="454" width="10" height="8" fill="#ffcf73"/><rect x="704" y="454" width="10" height="8" fill="#ffcf73"/><rect x="689" y="454" width="9" height="14" fill="#3a2a20"/>
+    <use href="#tree" transform="translate(390 470) scale(.42)"/>
+    <use href="#tree" transform="translate(455 474) scale(.36)"/>
+    <use href="#tree" transform="translate(1050 470) scale(.4)"/>
+    <use href="#tree" transform="translate(110 514) scale(1.05)"/>
+    <use href="#tree" transform="translate(300 512) scale(1.2)"/>
+    <use href="#tree" transform="translate(520 505) scale(1.25)"/>
+    <use href="#tree" transform="translate(880 510) scale(1.1)"/>
+    <use href="#tree" transform="translate(1120 524) scale(1.35)"/>
+    <use href="#tree" transform="translate(1360 518) scale(1)"/>
+    <g fill="#ffb3c9"><ellipse cx="560" cy="540" rx="4" ry="2.5"/><ellipse cx="610" cy="566" rx="3.5" ry="2"/><ellipse cx="850" cy="552" rx="4" ry="2.5"/><ellipse cx="930" cy="578" rx="3.5" ry="2"/><ellipse cx="470" cy="572" rx="3.5" ry="2"/><ellipse cx="1180" cy="572" rx="4" ry="2.5"/></g>
+    <text class="lb" x="790" y="342" text-anchor="middle">Mặt trời mọc 6h41</text>
+    <text class="lb" x="692" y="412" text-anchor="middle">Chỗ ở: King Barber</text>
+    <path d="M692 418V426" stroke="#fff6ec" stroke-width="2"/>
+    <text class="lb" x="884" y="384" text-anchor="middle">Hoa tớ dày</text>
+    <text class="lb on" x="790" y="470" text-anchor="middle">Biển mây</text>
+    <text class="lb" x="1150" y="426" text-anchor="middle">Đồi Mâm Xôi</text>
+    <text class="lb" x="728" y="574" text-anchor="end">Quốc lộ 32 về Hà Nội</text>
+  </svg>
+  <div class="in">
+    <h1>Mù Cang Chải mùa hoa tớ dày</h1>
+    <p class="sub" id="sub"></p>
+  </div>
+</header>
+
+<section class="band figs" id="phuong-an">
+  <div class="wrap">
+    <p class="cap" id="cap"></p>
+    <div class="nums" id="nums"></div>
+  </div>
+</section>
+
+<section class="band" id="lam-ngay">
+  <div class="wrap">
+    <h2>Cần làm trước khi đi</h2>
+    <p class="lead" id="todo-lead"></p>
+    <ul class="ck cols" id="todo"></ul>
+  </div>
+</section>
+
+<section class="band alt" id="cho-o">
+  <div class="wrap">
+    <h2>Chỗ ở: King Barber Homestay</h2>
+    <p class="lead">Ở mặt quốc lộ 32, ngay Ngã Ba Kim: xuống xe là tới cửa, trưa thứ Bảy đón xe về cũng ở đó. Lịch này tính một đêm 1/1.</p>
+    <div class="opt book">
+      <div>
+        <h3>King Barber Homestay Cảnh Vinh</h3>
+        <span class="chip" style="--cc:var(--yel)">Đã đặt</span>
+        <p class="p">5,0 điểm</p>
+        <p class="u">15 đánh giá trên Google · QL32, Púng Luông</p>
+        <p>Gọi <a href="tel:0376292199">0376 292 199</a></p>
+        <p><a href="https://www.google.com/maps?q=King+Barber+Homestay+C%E1%BA%A3nh+Vinh&amp;ftid=0x3132da350135aa55:0xc77f36a58d281501">Xem trên Google Maps</a></p>
+      </div>
+      <div>
+        <h4>Khách ở khoảng tháng 10 kể</h4>
+        <ul class="plain">
+          <li>Xe khách dừng thẳng trước cửa, 4h sáng vẫn được mở cửa đón.</li>
+          <li>Phòng mới, sạch, giá bình dân, chủ nhà nhiệt tình.</li>
+          <li>Gần tiệm thuê xe máy, có chỗ đỗ ô tô. Tầng dưới là quán cắt tóc.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Còn phải hỏi chủ nhà</h4>
+        <ul class="plain">
+          <li>Tới khoảng 5h30–6h sáng 1/1 có mở cửa và cho vào phòng luôn không, có tính thêm tiền không.</li>
+          <li>Giờ nhận phòng và trả phòng.</li>
+          <li>Trả phòng 6h30 sáng thứ Bảy, gửi đồ tới trưa được không.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="lich-trinh">
+  <div class="wrap">
+    <h2>Lịch trình 2 ngày 1 đêm</h2>
+    <p class="lead" id="days-lead"></p>
+    <div class="days" id="days"></div>
+    <p class="note"><b>Nếu sáng thứ Sáu La Pán Tẩn mù đặc:</b> ngủ bù buổi sáng, để Trống Tông sang đầu chiều và bỏ Đồi Mâm Xôi. Bài ngày 28/12 nói có hôm dưới thấp mù mà trên cao lại quang.</p>
+    <p class="note"><b>Nếu dự báo ngày 30/12 cho thứ Bảy mưa:</b> đổi Móng Ngựa sang chiều thứ Sáu thay cho Đồi Mâm Xôi, đi từ 14h30 để về trước khi tối. Hoa ở đó rụng nhanh khi gặp mưa, đường lên dốc và trơn.</p>
+  </div>
+</section>
+
+<section class="band alt" id="ban-do">
+  <div class="wrap">
+    <h2>Bản đồ lộ trình</h2>
+    <p class="lead">Chọn ngày để xem tuyến đi; kéo và phóng to như Google Maps, bấm một điểm trong danh sách để bay tới đó. Nút "Mở trong Google Maps" mở chỉ đường thật trên điện thoại.</p>
+    <div class="mapbox">
+      <div class="mtabs" id="mtabs">
+        <button type="button" id="day-0" data-d="0" aria-pressed="true">Cả chuyến</button>
+        <button type="button" id="day-1" data-d="1" aria-pressed="false" style="--c:#1a73e8"><i></i><span id="d1lab">Tối 31 + T6 1/1 · Đi</span></button>
+        <button type="button" id="day-2" data-d="2" aria-pressed="false" style="--c:#e8710a"><i></i>T7 2/1 · Móng Ngựa</button>
+        <button type="button" id="day-3" data-d="3" aria-pressed="false" style="--c:#c2185b"><i></i>Trưa T7 2/1 · Về</button>
+      </div>
+      <div class="mgrid">
+        <div id="map"><div class="msg" id="mmsg">Đang tải bản đồ…</div></div>
+        <aside id="mside"></aside>
+      </div>
+    </div>
+    <p class="note">Tuyến đường lấy từ dữ liệu OpenStreetMap, số km là đường xe chạy. Vị trí Đồi Móng Ngựa, Trống Tông, Sống lưng khủng long và Nest Hill Retreat lấy theo Google Maps. Chiều đi vẽ theo quốc lộ 32 qua Sơn Tây, Thanh Sơn, Thu Cúc; chiều về vẽ theo cao tốc Nội Bài – Lào Cai. Hai chiều đi chung đoạn Văn Chấn, Nghĩa Lộ, Tú Lệ, đèo Khau Phạ; nhà xe có thể đi khác. Chỗ ở đánh dấu đúng vị trí King Barber Homestay trên Google Maps.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div id="hoa">
+      <h2>Hoa đang nở ở đâu</h2>
+      <p class="lead">Tình hình theo các bài từ 22 đến 28/12, xếp theo mức đáng đi dịp 1–2/1. Đồi Móng Ngựa vào lúc đẹp nhất; La Pán Tẩn còn đẹp nhưng đã ra lá, nên đi ngay ngày đầu.</p>
+      <ul class="fl" id="flowers"></ul>
+      <p class="note">Vào bản thu một lần, mỗi vườn lại thu riêng 10.000–20.000đ. Trước khi đi, xem ảnh mới trong nhóm <a href="https://www.facebook.com/groups/217535659524050/">Mù Cang Chải Review Tất Tần Tật</a>.</p>
+    </div>
+    <div id="thoi-tiet">
+      <h2 class="t">Trời 11–19°C, sáng mù, chiều quang hơn</h2>
+      <div class="sun">
+        <div><b>6h41</b><span>mặt trời mọc</span></div>
+        <div><b>17h32</b><span>mặt trời lặn</span></div>
+      </div>
+      <ul class="wx" id="wx"></ul>
+      <div class="axis"><span></span><div><span>0°C</span><span>10°C</span><span>20°C</span></div></div>
+      <p class="note">Dự báo <a href="https://open-meteo.com/">Open-Meteo</a> lấy tối 28/12 tại La Pán Tẩn, còn có thể đổi; xem lại ngày 30/12. Dưới thị trấn ấm hơn khoảng 1°C và ít mù hơn.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band figs" id="xe">
+  <div class="wrap">
+    <h2>Xe đi và về Hà Nội</h2>
+    <p class="lead" style="color:#e9d9cf">Đã chốt Đăng Linh cả hai chiều. Nói với nhà xe cho xuống và đón trước King Barber Homestay, Ngã Ba Kim. Chưa thấy nhà xe đăng lịch riêng cho dịp Tết Dương, nên gọi xác nhận lại giờ.</p>
+    <div class="two even">
+      <div><h2 class="t">Chiều đi, đêm thứ Năm 31/12</h2><ul class="bus" id="go"></ul><p class="note" id="go-note" style="color:#e9d9cf"></p></div>
+      <div><h2 class="t">Chiều về, 13h thứ Bảy 2/1</h2><ul class="bus" id="back"></ul><p class="note" style="color:#e9d9cf">Nếu Đăng Linh không có chuyến 13h: An Bình Limousine chạy 13h00 (<a href="tel:0988050310">0988 050 310</a>, từ 650.000đ/người), Gia Khánh chạy khoảng 13h–14h (<a href="tel:0966588388">0966 588 388</a>, 300.000–400.000đ/người). Ngã Ba Kim đã tắc hôm Chủ nhật 27/12, nên ra đợi sớm.</p></div>
+    </div>
+    <p class="note" style="color:#e9d9cf">Giờ chạy và số điện thoại theo <a href="https://www.mebayluon.com/blog/xe-di-mu-cang-chai">bảng nhà xe của Mebayluon</a>, đối chiếu với <a href="https://www.facebook.com/groups/217535659524050/posts/1649272836350318/">bài của quản trị nhóm ngày 21/12</a>.</p>
+  </div>
+</section>
+
+<section class="band" id="len-homestay">
+  <div class="wrap">
+    <h2>Từ Hà Nội tới homestay</h2>
+    <ol class="route" id="route"></ol>
+    <div class="two">
+      <ul class="plain" id="hsl"></ul>
+      <div>
+        <p style="margin:0;color:var(--dim)">Khoảng cách đo theo đường trên OpenStreetMap; đi thật lâu hơn vì dốc và đông xe dịp lễ.</p>
+        <div class="links">
+          <a href="https://www.google.com/maps?q=King+Barber+Homestay+C%E1%BA%A3nh+Vinh&amp;ftid=0x3132da350135aa55:0xc77f36a58d281501">King Barber trên Google Maps</a>
+          <a href="https://www.google.com/maps?q=21.792059,104.183652">Vườn hoa Trống Tông</a>
+        </div>
+      </div>
+    </div>
+    <h2 class="t" style="margin-top:36px">Đi lại trên đó: xe máy và xe ôm</h2>
+    <div class="opts" id="opts"></div>
+    <p class="note">Hợp nhất cho 2 người: thuê một xe máy đi trên quốc lộ 32 và đường bản, tới chân dốc Trống Tông hoặc Móng Ngựa thì gửi xe, đi xe ôm lên.</p>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap two even">
+    <div id="chi-phi">
+      <h2>Chi phí cho 2 người</h2>
+      <div class="tot"><div class="on"><b>3,3–4,9tr</b><span>cả hai người</span></div><div class="on"><b>1,7–2,5tr</b><span>mỗi người</span></div></div>
+      <table>
+        <thead><tr><th>Khoản</th><th>2 người</th></tr></thead>
+        <tbody id="cost"></tbody>
+      </table>
+      <p class="note">Tính cho cả hai người, chung một phòng và một xe máy. Chưa có giá phòng ở King Barber, nên tạm tính 600–830k mỗi đêm theo chỗ khác cùng khu; giá thật có thể thấp hơn. Vào phòng từ 5h30–6h sáng có thể phải trả thêm. Vé Đăng Linh tạm tính 250–400k mỗi lượt theo các xe giường nằm khác cùng tuyến. Giá ăn theo <a href="https://www.facebook.com/phuotluon/posts/1588666239289466/">bài tháng 8/2026</a> (sáng 30–40k, trưa 80–100k, tối khoảng 150k mỗi người), cũng có thể tăng dịp lễ. Tự chạy xe máy lên hai điểm dốc thì bớt được tiền xe ôm. Chưa gồm taxi trong Hà Nội.</p>
+      <h2 class="t" style="margin-top:32px">Nếu đi khác lịch này</h2>
+      <ul class="plain">
+        <li><b>Đi 4 người:</b> hai phòng, hai xe máy; tiền mỗi người gần như giữ nguyên.</li>
+        <li><b>Đi một mình:</b> không chia được phòng và xe máy, nên tốn thêm khoảng 0,5–0,7 triệu, thành 2,2–3,2 triệu.</li>
+        <li><b>Đi sau dịp Tết Dương:</b> tình hình hoa ở đây chỉ tới ngày 28/12, dự báo chỉ cho 1–2/1. Xem ảnh mới trong nhóm Facebook rồi mới chọn điểm.</li>
+      </ul>
+    </div>
+    <div id="do-mang">
+      <h2>Đồ mang theo</h2>
+      <ul class="ck" id="pack"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two even">
+    <div>
+      <h2>Lưu ý an toàn</h2>
+      <ul class="plain" id="safe"></ul>
+    </div>
+    <div id="nguon">
+      <h2 class="t">Nguồn đã đọc</h2>
+      <ul class="src" id="src"></ul>
+      <p class="note">Hai tin không có link riêng: ảnh Sống lưng khủng long ngày 28/12 và cây cô đơn mới ở Háng Sung, đều đăng trong nhóm Mù Cang Chải Review Tất Tần Tật. Trên Threads chưa tìm được bài review nào dùng được.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band alt">
+  <div class="wrap">Lịch trình tham khảo cho 2 người, tối 31/12/2026 đến tối 2/1/2027. Tình hình hoa, dự báo và giờ xe lấy tối 28/12/2026; giá, phòng và giờ xe có thể đã đổi, nên gọi hỏi lại trước khi đặt. Nguồn: bài trong nhóm Facebook, VnExpress, trang Suối Kim 2, bảng nhà xe Mebayluon, Google Maps và dự báo Open-Meteo.</div>
+</footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const tel = p => `<a href="tel:${p.replace(/\s/g, '')}">${p}</a>`;
+const fb = 'https://www.facebook.com/';
+const grp = id => fb + 'groups/217535659524050/posts/' + id + '/';
+
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem('mcc-ticks') || '{}') || {}; } catch (e) { saved = {}; }
+const checklist = (sel, key, items) => {
+  $(sel).innerHTML = items.map((t, i) => `<li><label><input type="checkbox" id="${key}-${i}"${saved[key + '-' + i] ? ' checked' : ''}><span>${t}</span></label></li>`).join('');
+};
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.type !== 'checkbox') return;
+  saved[t.id] = t.checked;
+  try { localStorage.setItem('mcc-ticks', JSON.stringify(saved)); } catch (err) {}
+});
+
+const SUB = 'Lịch trình gợi ý <b>2 ngày 1 đêm</b> cho <b>2 người</b>, <b>tối thứ Năm 31/12 → trưa thứ Bảy 2/1</b>, ở <b>King Barber Homestay</b> ngay Ngã Ba Kim. Đi xe giường nằm <b>21h</b> từ Mỹ Đình, về <b>13h thứ Bảy</b>.';
+const CAP = '2 người · ở King Barber Homestay đêm 1/1 · về tới Hà Nội tối thứ Bảy 2/1';
+const NUMS = [['21h00', 'xe đón ở số 2 Phạm Văn Đồng, tối T5 31/12'], ['5h30', 'xuống xe trước homestay (ước tính 5h30–6h)'], ['5,7 km', 'từ chỗ ở lên hoa Trống Tông'], ['19 km', 'từ chỗ ở lên Đồi Móng Ngựa'], ['13h00', 'lên xe về, trưa T7 2/1'], ['2,1tr', 'mỗi người (khoảng 1,7–2,5tr, gồm phòng)']];
+
+const TODO = [
+  `Gọi Đăng Linh (${tel('0358 411 444')}) xác nhận chiều đi: 2 giường cạnh nhau, 21h00 tối thứ Năm 31/12, đón ở số 2 Phạm Văn Đồng, xuống trước King Barber Homestay, Ngã Ba Kim. Xin số giường và giờ tới.`,
+  'Hỏi Đăng Linh chiều về 13h thứ Bảy 2/1: có chuyến giờ đó không, đón trước King Barber Homestay được không, mấy giờ tới Hà Nội và trả khách ở đâu.',
+  `Nhắn King Barber Homestay (${tel('0376 292 199')}) là xe tới khoảng 5h30–6h sáng thứ Sáu 1/1. Hỏi: có mở cửa giờ đó không, có vào phòng nghỉ luôn được không, có tính thêm tiền không.`,
+  'Báo chủ homestay chỉ ở một đêm 1/1, trả phòng sáng thứ Bảy 2/1 và gửi đồ tới trưa.',
+  'Nhờ chủ homestay giữ giúp một xe máy ở tiệm gần đó, từ sáng 1/1 tới trưa 2/1, khoảng 200.000đ/ngày.',
+  'Rút tiền mặt, đổi sẵn tờ 20.000đ và 50.000đ để trả vé vườn và xe ôm.',
+  'Tải bản đồ ngoại tuyến khu Mù Cang Chải trong Google Maps.',
+  'Ngày 30/12: xem lại dự báo và ảnh hoa mới trong nhóm, gọi nhà xe xác nhận lần cuối.'
+];
+const TODO_LEAD = 'Phòng đã đặt ở King Barber Homestay, xe đi và về đã chốt Đăng Linh. Còn lại chủ yếu là gọi xác nhận giờ. Dấu tick chỉ lưu trên máy của người xem.';
+
+const FRI = [
+  ['12h', 'Về homestay, ăn trưa, nhận phòng', 'Ngủ bù tới khoảng 15h. Còn khoẻ thì đi Sống lưng khủng long (cách 16 km), vì sáng thứ Bảy không kịp ghé.'],
+  ['15h30', 'Đồi Mâm Xôi', 'Cách chỗ ở 8,4 km đường dốc. Dự báo cuối chiều quang dần. Rời đi lúc 17h để về trước khi tối; muốn xem mặt trời lặn hẳn (17h32) thì đi xe ôm.'],
+  ['19h', 'Ăn tối ở Ngã Ba Kim', 'Suối Kim 2 gần homestay có nhà hàng; lẩu gà và cá tầm được bài 28/12 khen.']
+];
+const TT = 'Gửi xe gần trường THCS La Pán Tẩn, đi xe ôm lên (100–150k/người khứ hồi). Vé 20k ở chân đồi, thêm 20k nếu vào cây cổ thụ. Cây đó cuối tuần chờ 2–3 tiếng; các vườn khác không phải xếp hàng.';
+const DAY1 = {c: 'var(--sky)', h: 'Tối 31/12 → Thứ Sáu 1/1', s: 'Xe đêm, hoa La Pán Tẩn · 11–19°C, sáng mù', r: [
+  ['20h30', 'Có mặt ở số 2 Phạm Văn Đồng', 'Cổng Đại học Ngoại ngữ, tối thứ Năm 31/12. Xe từ Bắc Giang sang, đón lúc 21h00. Đêm giao thừa phố đông, đi sớm và gọi nhà xe hỏi xe tới đâu.'],
+  ['5h30–6h', 'Xuống xe trước King Barber Homestay', 'Giờ ước tính, trời còn tối. Đã hẹn trước thì vào phòng hoặc gửi đồ, nghỉ tới 7h; có khách kể 4h sáng vẫn được mở cửa.'],
+  ['7h', 'Ăn sáng, nhận xe máy', 'Tiệm thuê xe máy ở gần homestay. Quán Kim Chung ở chân dốc La Pán Tẩn được bài 28/12 gợi ý.'],
+  ['8h', 'Vườn hoa Trống Tông, La Pán Tẩn', TT],
+  ...FRI
+]};
+const DAY2 = {c: 'var(--peach)', h: 'Thứ Bảy 2/1', s: 'Đồi Móng Ngựa, thị trấn, trưa lên xe về · 12–18°C, có thể mưa phùn', r: [
+  ['6h30', 'Ăn sáng, trả phòng', 'Gửi đồ lại homestay, trưa về lấy.'],
+  ['7h', 'Theo quốc lộ 32 lên thị trấn', 'Khoảng 19 km, chừng 40 phút.'],
+  ['7h45', 'Đồi Móng Ngựa', 'Điểm đẹp nhất dịp này, vé 20k, có bục đứng chụp. Đường bê tông hẹp và dốc, đi xe ôm từ chân dốc. Rời đi lúc 9h45.'],
+  ['10h', 'Trung tâm xã, đường vào bản Thái', 'Hàng cây ven đường dự kiến vừa nở đúng dịp Tết Dương.'],
+  ['10h30', 'Nest Hill Retreat', 'Vé 10k, nhiều hoa, nhìn xuống thị trấn; ngày 28/12 gần như không có khách. Trễ giờ thì bỏ điểm này.'],
+  ['11h', 'Về Ngã Ba Kim', 'Khoảng 18 km, chừng 40 phút.'],
+  ['11h45', 'Trả xe máy, ăn trưa, lấy đồ', 'Ăn quanh ngã ba, ngay cạnh homestay.'],
+  ['12h30', 'Đợi xe trước homestay', 'Xe về 13h00, hẹn nhà xe đón ngay cửa. Tới Hà Nội khoảng 18h–20h (ước tính).']
+]};
+const DAYS_LEAD = 'Đi La Pán Tẩn ngay ngày đầu vì hoa ở đó tàn trước; sáng thứ Bảy dành cho Móng Ngựa đang rộ. Xe tới lúc trời còn tối, nghỉ ở homestay tới 7h rồi mới đi chơi. Trời tối nhanh sau 17h30.';
+const dayHtml = d => `<article class="day" style="--c:${d.c}"><h3>${d.h}</h3><p class="meta">${d.s}</p><ol class="tl">${d.r.map(([t, b, p]) => `<li><time>${t}</time><div><b>${b}</b>${p ? `<p>${p}</p>` : ''}</div></li>`).join('')}</ol></article>`;
+
+const bus = r => `<li><time>${r.t}</time><div><div class="n"><b>${r.n}</b>${r.rec ? `<span class="chip" style="--cc:var(--yel)">${r.rec}</span>` : ''}</div><p class="pr">${r.p}</p><p>${r.a}</p>${r.note ? `<p>${r.note}</p>` : ''}<p>Gọi: ${r.ph.map(tel).join(' · ')}</p></div></li>`;
+const GO = [
+  {t: '21h00', n: 'Giường nằm Đăng Linh', rec: 'Đã chốt', p: 'Tối thứ Năm 31/12', a: 'Đón ở số 2 Phạm Văn Đồng, chạy quốc lộ 32. Qua điểm dù lượn khoảng 5h, tới Ngã Ba Kim khoảng 5h30–6h (ước tính).', note: 'Tới lúc gần sáng; đường nhiều cua hơn cao tốc.', ph: ['0358 411 444', '0846 824 555']}
+];
+const GO_NOTE = 'Xe chạy từ Bắc Giang, qua Gia Lâm khoảng 20h30 rồi mới sang Mỹ Đình, nên đêm giao thừa có thể tới trễ.';
+
+const ROUTE = [['21h00 T5 31/12', 'Số 2 Phạm Văn Đồng', 'Giường nằm Đăng Linh, có mặt 20h30'], ['ban đêm', 'Quốc lộ 32', 'Qua Sơn Tây, Thanh Sơn, Nghĩa Lộ'], ['khoảng 5h', 'Tú Lệ, đèo Khau Phạ', 'Qua lúc trời còn tối'], ['5h30–6h T6 1/1', 'King Barber Homestay', 'Xuống xe trước cửa, gửi đồ, nghỉ tới 7h'], ['8h · +5,7 km', 'Trống Tông', 'Hơn 2 km cuối dốc và xóc, đi xe ôm']];
+const HS = [
+  'Homestay ở mặt quốc lộ 32, tầng dưới là quán cắt tóc King Barber. Nói với lái xe “King Barber, Ngã Ba Kim” để dừng đúng cửa.',
+  'Có khách kể chủ nhà mở cửa đón lúc 4h sáng, nhưng vẫn nên nhắn trước giờ xe tới.',
+  'Từ homestay đi hai hướng: lên La Pán Tẩn 5,7 km, hoặc theo quốc lộ 32 lên thị trấn khoảng 19 km.',
+  'Đường lên Trống Tông có xe tải chở đất chạy cùng, theo bài review ngày 22/12.'
+];
+
+const COST = [
+  ['Xe Đăng Linh hai chiều, 4 vé, tạm tính', '1–1,6tr'],
+  ['Phòng 1 đêm, tạm tính', '600–830k'],
+  ['Một xe máy 2 ngày và xăng', '400–600k'],
+  ['Xe ôm lên Trống Tông và Móng Ngựa', '400–700k'],
+  ['Vé vườn hoa, 2 người', '150–300k'],
+  ['Ăn uống từ sáng 1/1 tới trưa 2/1, 2 người', '750–900k']
+];
+
+const PACK = [
+  'Áo khoác dày chắn gió, áo giữ nhiệt',
+  'Mũ len, găng tay, khăn, tất dày',
+  'Giày đế bám cho đường dốc và bùn',
+  'Áo mưa mỏng, nhất là cho thứ Bảy',
+  'Thuốc say xe: quốc lộ 32 và đèo Khau Phạ nhiều cua',
+  'Gối cổ, bịt mắt, nút tai cho đêm trên xe',
+  'Sạc dự phòng, kem chống nắng, son dưỡng',
+  'Tiền mặt tờ nhỏ, CCCD, bằng lái xe máy',
+  'Quần áo màu sặc sỡ để chụp với hoa'
+];
+const SAFE = [
+  `Chỉ đặt vé qua số chính thức của nhà xe. <a href="${grp('1649272836350318')}">Quản trị nhóm cảnh báo ngày 21/12</a>: có người giả nhà xe, biết cả giờ đi và số điện thoại của khách, rồi giục chuyển cọc. Đừng để số điện thoại trong bài hỏi xe.`,
+  'Vé xe dịp này hay bán quá chỗ. Xin số giường khi đặt và ra điểm đón sớm.',
+  'Không chạy xe máy sau 17h30: trời tối nhanh, trên đèo hay có sương mù.',
+  'Hai người một xe trên dốc: đi số thấp, phanh đều cả hai phanh. Tay lái chưa vững thì đi xe ôm.',
+  'Hỏi giá xe ôm trước khi lên xe, và hỏi rõ là giá một lượt hay khứ hồi.',
+  'Trong nhóm có người rao bán chỗ xếp hàng ở cây cổ thụ, 50.000đ một chỗ. Đi sớm hoặc chọn vườn khác thì không cần mua.',
+  'Ngủ trên xe đêm: để giấy tờ, tiền và điện thoại trong túi đeo sát người.',
+  'Gửi lịch trình, số nhà xe và số chỗ ở cho người nhà.',
+  'Đăng Linh và Thế Anh Mỹ Đình là hai nhà xe khác nhau (Đăng Linh trước đây tên là Thế Anh Bắc Giang). Đọc lại đúng tên và số trước khi chuyển cọc.'
+];
+
+$('#sub').innerHTML = SUB;
+$('#cap').textContent = CAP;
+$('#nums').innerHTML = NUMS.map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
+checklist('#todo', 'kb4', TODO);
+$('#days-lead').textContent = DAYS_LEAD;
+$('#days').innerHTML = [DAY1, DAY2].map(dayHtml).join('');
+$('#go').innerHTML = GO.map(bus).join('');
+$('#go-note').textContent = GO_NOTE;
+$('#route').innerHTML = ROUTE.map(([t, b, s], i, a) => `<li${i === a.length - 1 ? ' class="end"' : ''}><time>${t}</time><b>${b}</b><span>${s}</span></li>`).join('');
+$('#cost').innerHTML = COST.map(([t, v]) => `<tr><td>${t}</td><td>${v}</td></tr>`).join('') + '<tr class="sum"><td>Tổng 2 người</td><td>3,3–4,9tr</td></tr>';
+$('#safe').innerHTML = SAFE.map(t => `<li>${t}</li>`).join('');
+$('#todo-lead').textContent = TODO_LEAD;
+$('#hsl').innerHTML = HS.map(t => `<li>${t}</li>`).join('');
+checklist('#pack', 'tet-pack', PACK);
+
+const flowers = [
+  ['Đồi Móng Ngựa', 'Đang rộ', 'var(--pink)', 'Quản trị nhóm báo ngày 27/12 là nở rộ, tới Tết Dương vẫn rất đẹp nếu không mưa. Vé 20.000đ.', [['Bài 27/12', '1654750129135922'], ['bài 28/12', '1656258002318468'], ['bài 22/12', '1650587036218898']]],
+  ['Trống Tông và La Pán Tẩn', 'Đẹp, đang ra lá', 'var(--pink)', 'Vẫn được khen đẹp nhất ngày 28/12, dự kiến giữ được hết dịp nghỉ lễ. Cây cổ thụ phải xếp hàng rất lâu.', [['Bài 28/12', '1656258002318468'], ['bài 27/12', '1654750129135922']]],
+  ['Sống lưng khủng long', 'Nhiều hoa', 'var(--pink)', 'Góc nhìn sang Garrya kín hoa trong ảnh ngày 28/12, đăng trong nhóm.', []],
+  ['Nest Hill Retreat, thị trấn', 'Nhiều hoa, vắng', 'var(--mint)', 'Vé 10.000đ, ngay trong thị trấn, nhìn xuống phố.', [['Bài 28/12', '1656258002318468']]],
+  ['Trung tâm xã, đường vào bản Thái', 'Sắp nở', 'var(--yel)', 'Ngày 27/12 còn nụ, dự kiến nở đúng Tết Dương. Ô tô vào được.', [['Bài 27/12', '1654750129135922']]],
+  ['Garrya', 'Nở 40–50%', 'var(--yel)', 'Con đường hoa hay thấy trên mạng chưa nở hết.', [['Bài 27/12', '1654750129135922']]],
+  ['Háng Gàng', 'Hỏi trước khi đi', '#c9c1b6', 'Đang chớm nở, đường xa và đang sửa. Có người nói năm nay không mở cửa, trái với tin của quản trị nhóm.', [['Bài 27/12', '1654750129135922']]],
+  ['Mồ Dề, Mý Háng, Trống Páo Sang', 'Đang tàn', '#c9c1b6', 'Nở sớm nhất nên đã ra lá nhiều. Riêng cây cô đơn mới ở Háng Sung (Mồ Dề cũ) được giới thiệu là ít phải chờ.', [['Bài 28/12', '1656258002318468']]]
+];
+$('#flowers').innerHTML = flowers.map(([n, c, cc, p, l]) => `<li><div class="r"><b>${n}</b><span class="chip" style="--cc:${cc}">${c}</span></div><p>${p} ${l.map(([t, u]) => `<a href="${grp(u)}">${t}</a>`).join(', ')}</p></li>`).join('');
+
+const fmt = n => String(n).replace('.', ',');
+$('#wx').innerHTML = [
+  ['T6 1/1', 11.3, 18.6, 'Sáng tới đầu chiều mù trên núi, cuối chiều quang dần. Khả năng mưa 10%.'],
+  ['T7 2/1', 11.6, 17.8, 'Nhiều mây, có thể mưa phùn (40%, dưới 1 mm). Chiều nhìn xa tốt.']
+].map(([d, lo, hi, n]) => `<li><span class="d">${d}</span><div class="track"><div class="bar" style="left:${lo / 20 * 100}%;width:${(hi - lo) / 20 * 100}%"><span>${fmt(lo)}°</span><span>${fmt(hi)}°</span></div></div><p>${n}</p></li>`).join('');
+
+$('#back').innerHTML = [
+  {t: '13h00', n: 'Giường nằm Đăng Linh', rec: 'Cần xác nhận giờ', p: 'Trưa thứ Bảy 2/1', a: 'Đón trước King Barber Homestay, Ngã Ba Kim. Tới Hà Nội khoảng 18h–20h (ước tính).', note: 'Bảng giờ trên mạng không có chuyến 13h của Đăng Linh, chỉ ghi chuyến tối 19h00 và một chuyến qua Nghĩa Lộ lúc 10h sáng.', ph: ['0358 411 444', '0846 824 555']}
+].map(bus).join('');
+
+$('#opts').innerHTML = [
+  ['Thuê một xe máy', '200k/ngày', 'Theo bài 28/12, thêm khoảng 50k xăng mỗi ngày là đi hết các điểm; nơi khác báo 150–250k. Thử phanh và lốp trước khi nhận.'],
+  ['Xe ôm lên điểm dốc', '100–200k', 'Mỗi người, khứ hồi một điểm. Nên dùng cho Trống Tông và Móng Ngựa.'],
+  ['Xe ôm kèm chụp ảnh', 'khoảng 1,5tr/ngày', 'Giá trong bài 23/11/2026; hỏi rõ là cho một hay hai người.']
+].map(([h, p, d]) => `<div class="opt"><h3>${h}</h3><p class="p">${p}</p><p>${d}</p></div>`).join('');
+
+$('#src').innerHTML = [
+  ['Gợi ý điểm chụp, đi lại, ăn uống mùa hoa, 28/12/2026', grp('1656258002318468')],
+  ['Quản trị nhóm cập nhật hoa từng khu, 27/12/2026', grp('1654750129135922')],
+  ['Tắc đường ở Ngã Ba Kim, 27/12/2026', grp('1655081135769488')],
+  ['Vé vào bản và vé từng vườn, 27/12/2026', grp('1655515639059371')],
+  ['Review ở thị trấn, hoa kéo sang tháng 1, 27/12/2026', grp('1655396199071315')],
+  ['Lịch trình 2N1Đ có giá vé và khoảng cách, 26/12/2026', grp('1653788975898704')],
+  ['Dự báo hoa từng khu tới 2/1, 23/12/2026', fb + 'lynh.hoa.966/posts/2700476037055721/'],
+  ['Hoa tớ dày bung nở, VnExpress, 23/12/2026', 'https://vnexpress.net/hoa-to-day-bung-no-ruc-ro-o-mu-cang-chai-5158961.html'],
+  ['Review 2 người, đường lên La Pán Tẩn, 22/12/2026', grp('1649413246336277')],
+  ['Cây cổ thụ ở Móng Ngựa, 22/12/2026', grp('1650587036218898')],
+  ['Kinh nghiệm đặt xe và cảnh báo lừa cọc, 21/12/2026', grp('1649272836350318')],
+  ['Tổng hợp xe đi Mù Cang Chải, Mebayluon', 'https://www.mebayluon.com/blog/xe-di-mu-cang-chai'],
+  ['King Barber Homestay Cảnh Vinh, đánh giá trên Google Maps', 'https://www.google.com/maps?q=King+Barber+Homestay+C%E1%BA%A3nh+Vinh&ftid=0x3132da350135aa55:0xc77f36a58d281501'],
+  ['Giá phòng, thuê xe máy ở Suối Kim 2', 'https://suoikim2homestay.com/twin-roomhong-danh-cho-2-khach-lp1-49'],
+  ['Dự báo thời tiết Open-Meteo', 'https://open-meteo.com/']
+].map(([t, u]) => `<li><a href="${u}">${t}</a></li>`).join('');
+
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const msg = document.getElementById('mmsg');
+const side = document.getElementById('mside');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const P = {
+  md: [21.02827, 105.77752, 'Mỹ Đình', 'left'],
+  dl: [21.039294, 105.781671, 'Số 2 Phạm Văn Đồng', 'left'],
+  tc: [21.276705, 104.906387, 'Thu Cúc', 'bottom'],
+  nbk: [21.7673704, 104.1723293, 'King Barber Homestay', 'right'],
+  tro: [21.792059, 104.183652, 'Trống Tông', 'right'],
+  mx: [21.79408, 104.15191, 'Đồi Mâm Xôi', 'bottom'],
+  mn: [21.849401, 104.102957, 'Đồi Móng Ngựa', 'right'],
+  tt: [21.84948, 104.09256, 'Trung tâm thị trấn', 'top'],
+  nh: [21.848028, 104.086289, 'Nest Hill Retreat', 'bottom'],
+  slk: [21.801063, 104.129388, 'Sống lưng khủng long', 'bottom']
+};
+const VIA = [[21.21719, 105.18148, 'Thanh Sơn', 'bottom', 1], [21.276705, 104.906387, 'Thu Cúc', 'bottom', 1], [21.56558, 104.57894, 'Văn Chấn'], [21.59607, 104.51354, 'Nghĩa Lộ'], [21.79017, 104.30013, 'Tú Lệ'], [21.75094, 104.23901, 'Đèo Khau Phạ', 'bottom'], [21.755, 104.26459, 'Điểm bay dù lượn', 'top']];
+const SKIP = new Set(['Thanh Sơn', 'Thu Cúc', 'Ngã Ba Kim', 'Dế Xu Phình', 'Mù Cang Chải', 'Tú Lệ', 'Văn Chấn', 'Nghĩa Lộ', 'Cầu Thia', 'Trung Tâm']);
+const LOCAL = [[21.745, 104.075], [21.86, 104.31]];
+const FRI = [['nbk', '12h–15h', 'King Barber Homestay', 'Ăn trưa, nhận phòng, ngủ bù.'],
+  ['mx', '15h30–17h', 'Đồi Mâm Xôi', 'Cuối chiều quang dần; rời đi lúc 17h.'],
+  ['nbk', '17h30', 'Về homestay', 'Ăn tối gần chỗ ở.']];
+const TRO = 'Gửi xe gần trường THCS La Pán Tẩn, đi xe ôm lên. Vé 20k, thêm 20k nếu vào cây cổ thụ.';
+const L1 = ['nbk-tro', 'nbk-tro', 'mx-nbk', 'mx-nbk'];
+const DAYS = [null,
+  {n: 'Tối 31/12 → thứ Sáu 1/1: Mỹ Đình → Ngã Ba Kim', c: '#1a73e8', via: 1,
+   s: [['dl', '21h00 T5 31/12', 'Số 2 Phạm Văn Đồng', 'Giường nằm Đăng Linh, đón ở cổng Đại học Ngoại ngữ. Có mặt từ 20h30.'],
+       ['nbk', '5h30–6h', 'King Barber Homestay', 'Xuống xe trước cửa, ngay Ngã Ba Kim (giờ ước tính). Nghỉ tới 7h, ăn sáng và nhận xe máy.'],
+       ['tro', '8h–11h30', 'Vườn hoa Trống Tông', TRO], ...FRI],
+   l: ['dl-nbk', ...L1], g: ['dl', ['tc', 'nbk', 'tro'], 'mx']},
+  {n: 'Sáng thứ Bảy 2/1: Móng Ngựa và thị trấn', c: '#e8710a',
+   s: [['nbk', '7h', 'King Barber Homestay', 'Ăn sáng, trả phòng rồi theo quốc lộ 32 lên thị trấn.'],
+       ['mn', '7h45–9h45', 'Đồi Móng Ngựa', 'Vé 20k. Đi xe ôm từ chân dốc.'],
+       ['tt', '10h', 'Trung tâm thị trấn', 'Hàng cây ở trung tâm xã và đường vào bản Thái.'],
+       ['nh', '10h30–11h', 'Nest Hill Retreat', 'Vé 10k, nhìn xuống thị trấn.'],
+       ['nbk', '11h45', 'Về homestay', 'Trả xe máy, ăn trưa, lấy đồ.']],
+   l: ['nbk-mn', 'mn-tt', 'tt-nh', 'nh-nbk'],
+   g: ['nbk', ['mn', 'nh'], 'nbk']},
+  {n: 'Trưa thứ Bảy 2/1: Ngã Ba Kim → Hà Nội', c: '#c2185b', via: 1,
+   s: [['nbk', '13h00', 'King Barber Homestay', 'Đợi xe từ 12h30. Giờ xe cần xác nhận lại với Đăng Linh.'],
+       ['md', 'khoảng 18h–20h', 'Hà Nội', 'Giờ ước tính. Hỏi nhà xe điểm trả khách.']],
+   l: ['md-nbk'],
+   g: ['nbk', [], 'md']}
+];
+const day = i => DAYS[i];
+const dec = (a, s) => { let x = 0, y = 0; const o = []; for (let i = s; i < a.length; i += 2) { x += a[i]; y += a[i + 1]; o.push([y / 1e5, x / 1e5]); } return o; };
+const ll = k => P[k][0] + ',' + P[k][1];
+const gdir = ([o, w, d]) => `https://www.google.com/maps/dir/?api=1&origin=${ll(o)}&destination=${ll(d)}${w.length ? '&waypoints=' + w.map(ll).join('%7C') : ''}&travelmode=driving`;
+const gq = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+const fmtKm = k => String(k).replace('.', ',') + ' km';
+let D = null, map = null, view = null, RR = null, legLine = {}, markers = {}, cur = 0;
+const km = x => D ? Math.round(x.l.reduce((s, k) => s + D.routes[k].km, 0)) : 0;
+
+function renderSide(d) {
+  if (!d) {
+    side.innerHTML = `<h3>Cả chuyến 31/12–2/1</h3><p class="sum">Nét liền là chiều đi, nét đứt hồng là chiều về. Bấm một ngày để xem tuyến và điểm dừng.</p>` +
+      [1, 2, 3].map(i => { const x = day(i), k = km(x); return `<button type="button" class="day" data-d="${i}" style="--c:${x.c}"><b><i></i>${x.n}</b><p>${k ? 'Khoảng ' + k + ' km đường xe · ' : ''}${x.s.length} điểm dừng</p></button>`; }).join('') +
+      '<div class="mbtns"><button type="button" class="gm o" data-local="1">Xem vùng Mù Cang Chải</button></div>';
+    return;
+  }
+  const x = day(d), k = km(x);
+  let h = `<h3>${x.n}</h3><p class="sum">${k ? 'Khoảng ' + k + ' km đường xe' : ''}</p><ol class="stops" style="--c:${x.c}">`;
+  x.s.forEach(([key, t, n, note], i) => {
+    h += `<li><button type="button" class="s" data-k="${key}"><span class="no">${i + 1}</span><span><time>${t}</time><b>${n}</b>${note ? `<p>${note}</p>` : ''}</span></button></li>`;
+    if (i < x.l.length) h += `<li class="leg">${D ? fmtKm(D.routes[x.l[i]].km) : ''}</li>`;
+  });
+  h += `</ol><div class="mbtns"><a class="gm" href="${gdir(x.g)}">Mở trong Google Maps</a>${x.via ? '<button type="button" class="gm o" data-local="1">Xem vùng Mù Cang Chải</button>' : ''}${(x.x || []).map(([q, t]) => `<a class="gm o" href="${gq(q)}">${t}</a>`).join('')}</div>`;
+  side.innerHTML = h;
+}
+
+function drawDay(d) {
+  view.clearLayers(); markers = {};
+  const pts = [];
+  (d ? [d] : [1, 2, 3]).forEach(i => {
+    const x = day(i), seen = new Set(), thin = !d && i === 3;
+    x.l.forEach(k => {
+      if (seen.has(k)) return; seen.add(k);
+      const line = legLine[k]; pts.push(...line);
+      if (!thin) L.polyline(line, {renderer: RR, color: '#fff', weight: 9, opacity: .95, interactive: false}).addTo(view);
+      L.polyline(line, {renderer: RR, color: x.c, weight: thin ? 3.5 : 5.5, dashArray: thin ? '8 7' : null, interactive: false}).addTo(view);
+    });
+  });
+  const marks = {};
+  if (d) day(d).s.forEach(([k, t, n, note], i) => (marks[k] = marks[k] || {n, items: []}).items.push([i + 1, t, n, note]));
+  else [1, 2, 3].forEach(i => day(i).s.forEach(([k]) => { marks[k] = marks[k] || {n: P[k][2], items: []}; }));
+  if (!d || day(d).via) VIA.filter(v => !d || !v[4] || v[4] === d).forEach(([a, b, n, dir = 'right']) => L.marker([a, b], {icon: L.divIcon({className: '', iconSize: [0, 0], html: '<div class="via"></div>'}), keyboard: false, interactive: false}).bindTooltip(esc(n), {permanent: true, direction: dir, offset: dir === 'right' ? [8, 0] : [0, dir === 'top' ? -8 : 8], className: 'tag vt'}).addTo(view));
+  Object.entries(marks).forEach(([k, m]) => {
+    const lab = m.items.map(it => it[0]).join('·');
+    const html = d ? `<div class="pin${lab.length > 2 ? ' w' : ''}" style="--c:${day(d).c}">${lab}</div>` : `<div class="pin dot" style="--c:${k === 'nbk' ? '#c2185b' : '#3c4043'}"></div>`;
+    const mk = L.marker([P[k][0], P[k][1]], {icon: L.divIcon({className: '', iconSize: [0, 0], html}), keyboard: false, riseOnHover: true});
+    const far = k === 'md' || k === 'dl' || k === 'nbk';
+    const dir = d === 2 && k === 'nbk' ? 'left' : P[k][3], w = 14 + (d ? Math.max(0, lab.length - 1) * 2 : 0), off = {left: [-w, 0], right: [w, 0], top: [0, -14], bottom: [0, 14]}[dir];
+    if (d || k !== 'dl') mk.bindTooltip(esc(m.n), {permanent: true, direction: dir, offset: off, className: 'tag' + (far ? '' : ' st')});
+    mk.bindPopup(m.items.length ? m.items.map(([no, t, n, note]) => `<b>${no}. ${t}</b> · ${n}${note ? '<br>' + note : ''}`).join('<hr>') : `<b>${esc(m.n)}</b>`);
+    mk.addTo(view); markers[k] = mk;
+  });
+  const narrow = map.getSize().x < 520;
+  map.fitBounds(L.latLngBounds(pts), {paddingTopLeft: narrow ? (d === 2 ? [58, 34] : [20, 20]) : [40, 30], paddingBottomRight: narrow ? [70, 20] : [120, 30]});
+}
+
+function select(d) {
+  cur = d;
+  document.querySelectorAll('#mtabs button').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === d)));
+  renderSide(d);
+  if (map) drawDay(d);
+}
+
+document.getElementById('mtabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) select(+b.dataset.d); });
+side.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.d) { select(+b.dataset.d); return; }
+  if (!map) return;
+  if (b.dataset.local) map.flyToBounds(LOCAL, {duration: .8});
+  else if (b.dataset.k && markers[b.dataset.k]) {
+    const m = markers[b.dataset.k];
+    map.once('moveend', () => m.openPopup());
+    map.flyTo(m.getLatLng(), 15, {duration: .8});
+  }
+});
+
+function build() {
+  msg.remove();
+  map = L.map('map', {scrollWheelZoom: false, zoomSnap: .5, minZoom: 7, maxZoom: 17, maxBounds: [[20.4, 103.4], [22.4, 106.4]]}).setView([21.79, 104.17], 12);
+  map.attributionControl.setPrefix(false).addAttribution('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://openmaptiles.org/">OpenMapTiles</a> · <a href="https://openfreemap.org/">OpenFreeMap</a> · tuyến <a href="https://project-osrm.org/">OSRM</a>');
+  map.on('click', () => map.scrollWheelZoom.enable());
+  map.on('mouseout', () => map.scrollWheelZoom.disable());
+  const R = L.canvas({padding: .4});
+  const base = L.layerGroup().addTo(map), hi = L.layerGroup(), trk = L.layerGroup();
+  const LAND = ['#cde3bd', '#efe9cf', '#e2ddd3'], land = [[], [], []];
+  D.land.forEach(a => land[a[0]].push(dec(a, 1)));
+  land.forEach((p, i) => p.length && L.polygon(p, {renderer: R, stroke: false, fillColor: LAND[i], fillOpacity: 1, interactive: false}).addTo(hi));
+  const water = {10: [], 14: []};
+  D.water.forEach(a => water[a[0]].push(dec(a, 1)));
+  const wopt = {renderer: R, stroke: false, fillColor: '#a8d4f2', fillOpacity: 1, interactive: false};
+  if (water[10].length) L.polygon(water[10], wopt).addTo(base);
+  if (water[14].length) L.polygon(water[14], wopt).addTo(hi);
+  const riv = {};
+  D.rivers.forEach(a => (riv[a[0] + '_' + a[1]] = riv[a[0] + '_' + a[1]] || []).push(dec(a, 2)));
+  Object.entries(riv).forEach(([k, p]) => { const [big, z] = k.split('_').map(Number); L.polyline(p, {renderer: R, color: '#8cc3ea', weight: big ? 3 : 1.4, interactive: false}).addTo(z === 10 ? base : hi); });
+  const RS = {motorway: [5, '#f2a33a', '#c47a1a'], trunk: [4.5, '#fcd669', '#d39f33'], primary: [4, '#fde9a6', '#cdb06a'], secondary: [3.5, '#fff', '#c6bdaf'], tertiary: [3, '#fff', '#c6bdaf'], minor: [2.4, '#fff', '#cbc3b5'], service: [2, '#fff', '#cbc3b5'], track: [1.6, '#a1906f', null, '5 4'], path: [1.2, '#ad9f84', null, '2 4']};
+  const rd = {};
+  D.roads.forEach(a => (rd[a[0] + '_' + a[1]] = rd[a[0] + '_' + a[1]] || []).push(dec(a, 2)));
+  const keys = Object.keys(rd).sort((a, b) => b.split('_')[0] - a.split('_')[0]);
+  for (const pass of [0, 1]) for (const k of keys) {
+    const [ci, z] = k.split('_').map(Number), cls = D.cls[ci], [w, fill, cas, dash] = RS[cls];
+    const grp = z === 10 ? base : (cls === 'track' || cls === 'path') ? trk : hi;
+    if (pass === 0 && cas) L.polyline(rd[k], {renderer: R, color: cas, weight: w + 2, interactive: false}).addTo(grp);
+    if (pass === 1) L.polyline(rd[k], {renderer: R, color: fill, weight: w, dashArray: dash || null, interactive: false}).addTo(grp);
+  }
+  const MINOR = new Set(['Vĩnh Yên', 'Phúc Yên', 'Phú Thọ', 'Yên Phong', 'Từ Sơn', 'Sông Công', 'Việt Trì', 'Sơn Tây']);
+  const lab = {minor: L.layerGroup(), city: L.layerGroup(), town: L.layerGroup(), village: L.layerGroup()};
+  const label = (lat, lon, cls, text, g) => L.marker([lat, lon], {interactive: false, keyboard: false, icon: L.divIcon({className: '', iconSize: [0, 0], html: `<span class="pl ${cls}">${esc(text)}</span>`})}).addTo(lab[g]);
+  D.places.forEach(([n, c, lon, lat]) => { if (SKIP.has(n)) return; const g = c === 'city' ? 'city' : c === 'town' ? 'town' : 'village'; label(lat, lon, g, n, MINOR.has(n) ? 'minor' : g); });
+  D.peaks.forEach(([n, e, lon, lat]) => label(lat, lon, 'peak', '▲ ' + n, 'village'));
+  map.createPane('rt').style.zIndex = 450;
+  RR = L.canvas({pane: 'rt', padding: .4});
+  Object.entries(D.routes).forEach(([k, r]) => legLine[k] = dec(r.c, 0));
+  view = L.layerGroup().addTo(map);
+  const vis = () => {
+    const z = map.getZoom();
+    const show = (l, on) => on ? (map.hasLayer(l) || l.addTo(map)) : map.removeLayer(l);
+    show(hi, z >= 11); show(trk, z >= 13);
+    show(lab.city, z >= 7); show(lab.minor, z >= 9); show(lab.town, z >= 10); show(lab.village, z >= 12);
+    map.getContainer().classList.toggle('z-lo', z < 11);
+  };
+  map.on('zoomend', vis);
+  drawDay(cur);
+  vis();
+}
+
+
+renderSide(0);
+(async () => {
+  try {
+    const r = await fetch('map-data.json');
+    if (!r.ok) throw new Error(r.status);
+    if (r.body && r.body.getReader) {
+      const rd = r.body.getReader(), parts = [];
+      let got = 0;
+      for (;;) {
+        const {done, value} = await rd.read();
+        if (done) break;
+        parts.push(value); got += value.length;
+        msg.textContent = `Đang tải bản đồ… ${Math.round(got / 1024)} KB`;
+      }
+      D = JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));
+    } else D = await r.json();
+    renderSide(cur);
+    if (!window.L) throw new Error('leaflet');
+    build();
+  } catch (err) {
+    msg.textContent = 'Không tải được bản đồ. Kiểm tra mạng rồi tải lại trang; danh sách điểm dừng bên cạnh vẫn dùng được.';
+  }
+})();
+}
+</script>
+</body>
+</html>
